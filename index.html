@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family map: where each generation was born, lived and died</title>
+<meta name="description" content="An interactive map of one family's ancestors: where each generation was born, lived and died, and how the family moved over three centuries.">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%276%27 fill=%27%231fa187%27 stroke=%27%2314262e%27 stroke-width=%272%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app">
+<a class="skip" href="#people-search">Skip to the list of people</a>
+
+<header class="top">
+  <h1>Family map</h1>
+  <p class="tagline">Where each generation was born, lived and died</p>
+  <nav aria-label="Pages">
+    <a href="index.html" aria-current="page">Map</a>
+    <a href="gaps.html">Gaps<span class="wide"> and questions</span></a>
+    <a href="#about" id="about-link">About the data</a>
+  </nav>
+  <button type="button" id="toggle-controls" class="only-small" aria-expanded="false" aria-controls="controls">Filters</button>
+</header>
+
+<main class="layout">
+  <aside id="controls" class="controls" aria-label="Map controls">
+    <section>
+      <h2>Find a person</h2>
+      <label class="visually-hidden" for="people-search">Type a name</label>
+      <input id="people-search" type="search" placeholder="Type a name" autocomplete="off" aria-controls="people-list">
+      <ul id="people-list" class="people-list" aria-label="People matching your search"></ul>
+    </section>
+
+    <section>
+      <h2>Show</h2>
+      <div class="segmented" role="group" aria-label="What the map shows">
+        <button type="button" id="mode-all" aria-pressed="true">Every recorded event</button>
+        <button type="button" id="mode-year" aria-pressed="false">One year at a time</button>
+      </div>
+      <p class="hint" id="mode-hint"></p>
+    </section>
+
+    <section>
+      <h2>Generation</h2>
+      <p class="hint">Colour shows the generation. Generation 3 is the grandparents of the person the tree starts from. Select a colour to hide or show it.</p>
+      <ul id="legend" class="legend"></ul>
+    </section>
+
+    <section>
+      <h2>Family line</h2>
+      <fieldset>
+        <legend>Side of the family</legend>
+        <label><input type="radio" name="side" value="all" checked> Both</label>
+        <label><input type="radio" name="side" value="paternal"> Father's side</label>
+        <label><input type="radio" name="side" value="maternal"> Mother's side</label>
+      </fieldset>
+      <label for="branch">Great-grandparent's surname</label>
+      <select id="branch"><option value="all">All eight lines</option></select>
+    </section>
+
+    <section>
+      <h2>Layers</h2>
+      <label><input type="checkbox" id="show-lines" checked> Lines from a parent's birthplace to a child's</label>
+      <label><input type="checkbox" id="show-approx" checked> Places known only to a county or region</label>
+      <label><input type="checkbox" id="show-country"> Places known only to a country</label>
+      <ul class="key">
+        <li><span class="dot solid"></span> placed at the exact town</li>
+        <li><span class="dot ring"></span> county, region or country only</li>
+        <li><span class="line"></span> parent's birthplace to child's birthplace</li>
+      </ul>
+    </section>
+  </aside>
+
+  <div class="mapwrap">
+    <div id="map" role="application" aria-label="Map of family events. Use the list of people to reach the same information by keyboard."></div>
+
+    <section class="timeline" aria-label="Timeline">
+      <button type="button" id="play" aria-label="Play through the years">Play</button>
+      <output id="year-out" for="year" class="year">1850</output>
+      <div class="slider">
+        <label for="year" class="visually-hidden">Year</label>
+        <input type="range" id="year" min="1695" max="2011" value="1850" step="1">
+        <div class="ticks" aria-hidden="true"><span>1700</span><span>1750</span><span>1800</span><span>1850</span><span>1900</span><span>1950</span><span>2000</span></div>
+      </div>
+      <p id="year-summary" class="year-summary" aria-live="polite"></p>
+    </section>
+    <p id="status" class="status" role="status"></p>
+  </div>
+
+  <aside id="panel" class="panel" aria-label="Person details" hidden tabindex="-1">
+    <button type="button" id="panel-close" class="close">Close</button>
+    <div id="panel-body"></div>
+  </aside>
+</main>
+
+<dialog id="about" aria-labelledby="about-title">
+  <h2 id="about-title">About the data</h2>
+  <p>Everything here comes from the FamilySearch Family Tree, a shared tree that anyone can edit. Dates and places are shown as that tree records them, mistakes included. The <a href="gaps.html">Gaps<span class="wide"> and questions</span></a> page lists what is missing or doubtful.</p>
+  <p>Places were located with OpenStreetMap. Each one is marked as an exact town, a county or region, or a country only. Old country names (for example "Kingdom of Württemberg") are worked out from the date of each event.</p>
+  <p>The history notes are general background with a source for each. A note such as "this may explain" is a suggestion, not a finding. Nothing here says an ancestor took part in an event unless the tree records it.</p>
+  <p>Living people, and anyone born in the last 100 years with no recorded death date, are left out.</p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

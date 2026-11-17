@@ -1,0 +1,3681 @@
+{
+ "adair-co-ky": {
+  "id": "adair-co-ky",
+  "modern_name": "Adair County, Kentucky, USA",
+  "lat": 37.0955,
+  "lon": -85.2899,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Adair, Kentucky, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "adams-co-in": {
+  "id": "adams-co-in",
+  "modern_name": "Adams County, Indiana, USA",
+  "lat": 40.7372,
+  "lon": -84.9347,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Adams, Indiana, United States",
+   "Washington Township, Adams, Indiana, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "adams-co-pa": {
+  "id": "adams-co-pa",
+  "modern_name": "Adams County, Pennsylvania, USA",
+  "lat": 39.8709,
+  "lon": -77.2396,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Adams, Pennsylvania, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "albia-ia": {
+  "id": "albia-ia",
+  "modern_name": "Albia, Monroe County, Iowa, USA",
+  "lat": 41.0265,
+  "lon": -92.8075,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Albia, Monroe, Iowa, United States"
+  ],
+  "countries_at_time": [],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "allegan-co-mi": {
+  "id": "allegan-co-mi",
+  "modern_name": "Allegan County, Michigan, USA",
+  "lat": 42.5867,
+  "lon": -85.8861,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Allegan, Michigan, United States",
+   "Monterey, Allegan, Michigan, United States",
+   "Trowbridge, Allegan, Michigan, United States",
+   "Watson, Allegan, Michigan, United States",
+   "Trowbridge Township, Allegan, Michigan, United States",
+   "Heath Township, Allegan, Michigan, United States",
+   "Martin Township, Allegan, Michigan, United States",
+   "Poplar Hill Cemetery, Monterey Center, Allegan, Michigan, United States",
+   "Monterey Township, Allegan, Michigan, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "allegan-mi": {
+  "id": "allegan-mi",
+  "modern_name": "Allegan, Allegan County, Michigan, USA",
+  "lat": 42.5284,
+  "lon": -85.8516,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Allegan, Allegan, Michigan, United States",
+   "Mallory Cemetery, Allegan, Allegan, Michigan, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "allen-co-oh": {
+  "id": "allen-co-oh",
+  "modern_name": "Allen County, Ohio, USA",
+  "lat": 40.8078,
+  "lon": -84.0572,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Bath, Allen, Ohio, United States",
+   "Bath, Allen, Ohio",
+   "Sugar Creek Township, Allen, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "alliance-ne": {
+  "id": "alliance-ne",
+  "modern_name": "Alliance, Box Butte County, Nebraska, USA",
+  "lat": 42.0972,
+  "lon": -102.8707,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Alliance, Box Butte, Nebraska, United States",
+   "Alliance"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "appanoose-co-ia": {
+  "id": "appanoose-co-ia",
+  "modern_name": "Appanoose County, Iowa, USA",
+  "lat": 40.7456,
+  "lon": -92.8649,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Union Township, Appanoose, Iowa, United States",
+   "Appanoose, Iowa, United States",
+   "Taylor, Appanoose, Iowa, United States",
+   "Taylor Township, Appanoose, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "arapahoe-co": {
+  "id": "arapahoe-co",
+  "modern_name": "Arapahoe County, Colorado, USA",
+  "lat": 39.6417,
+  "lon": -104.3629,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Arapahoe, Colorado, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "arapahoe-ne": {
+  "id": "arapahoe-ne",
+  "modern_name": "Arapahoe, Furnas County, Nebraska, USA",
+  "lat": 40.3034,
+  "lon": -99.8977,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Arapahoe, Furnas, Nebraska, United States",
+   "Arapahoe, Furnas, Nebraska"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "ashe-co-nc": {
+  "id": "ashe-co-nc",
+  "modern_name": "Ashe County, North Carolina, USA",
+  "lat": 36.4394,
+  "lon": -81.5077,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Ashe, North Carolina, United States",
+   "Reeves Cemetery, Ashe, North Carolina, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "ashfield-ma": {
+  "id": "ashfield-ma",
+  "modern_name": "Ashfield, Massachusetts, USA",
+  "lat": 42.526,
+  "lon": -72.7909,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Ashfield, Franklin, Massachusetts, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "auerbach-baden": {
+  "id": "auerbach-baden",
+  "modern_name": "Auerbach, Karlsbad, Germany",
+  "lat": 48.9141,
+  "lon": 8.5318,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Oberauerbach, Karlsruhe, Baden, Germany",
+   "Ober-Auerbach, Karlsruhe, Baden, Germany"
+  ],
+  "countries_at_time": [
+   "Grand Duchy of Baden",
+   "Margraviate of Baden (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Read as Auerbach near Langensteinbach (now part of Karlsbad)"
+ },
+ "augusta-co-va": {
+  "id": "augusta-co-va",
+  "modern_name": "Augusta County, Virginia, USA",
+  "lat": 38.1794,
+  "lon": -79.1526,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Augusta, Virginia, British Colonial America"
+  ],
+  "countries_at_time": [
+   "British colonial America (Virginia)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "aurora-ny": {
+  "id": "aurora-ny",
+  "modern_name": "Aurora, Cayuga County, New York, USA",
+  "lat": 42.754,
+  "lon": -76.7024,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Prob. Aurora, Cayuga, New York"
+  ],
+  "countries_at_time": [],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded as \"Prob. Aurora\""
+ },
+ "baden": {
+  "id": "baden",
+  "modern_name": "Baden-Württemberg, Germany",
+  "lat": 48.5378,
+  "lon": 9.0412,
+  "confidence": "county or region",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Baden, Germany",
+   "Baden, Holy Roman Empire"
+  ],
+  "countries_at_time": [
+   "Margraviate of Baden (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded only as \"Baden\"; mapped to the modern state"
+ },
+ "bavaria": {
+  "id": "bavaria",
+  "modern_name": "Bavaria, Germany",
+  "lat": 48.9468,
+  "lon": 11.4039,
+  "confidence": "county or region",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Bayern, Deutschland",
+   "Bavaria, Germany",
+   "Bavaria"
+  ],
+  "countries_at_time": [
+   "German states",
+   "Holy Roman Empire"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded as Bavaria, which conflicts with the person's other records in Württemberg"
+ },
+ "beavercity-ne": {
+  "id": "beavercity-ne",
+  "modern_name": "Beaver City, Furnas County, Nebraska, USA",
+  "lat": 40.1354,
+  "lon": -99.8285,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Beaver City, Furnas, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "bellevue-ia": {
+  "id": "bellevue-ia",
+  "modern_name": "Bellevue, Jackson County, Iowa, USA",
+  "lat": 42.2587,
+  "lon": -90.4231,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Bellevue Township, Jackson, Iowa, United States",
+   "Saint Joseph's Catholic Cemetery, Bellevue, Jackson, Iowa, United States",
+   "Bellevue, Jackson, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "berlin-ct": {
+  "id": "berlin-ct",
+  "modern_name": "Berlin, Hartford County, Connecticut, USA",
+  "lat": 41.6215,
+  "lon": -72.7457,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Berlin, Hartford, Connecticut, United States",
+   "Kensington, Berlin, Hartford, Connecticut, United States",
+   "West Lane Cemetery, Kensington, Farmington, Hartford, Connecticut, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Kensington is a village in the town of Berlin"
+ },
+ "breckinridge-co-ky": {
+  "id": "breckinridge-co-ky",
+  "modern_name": "Breckinridge County, Kentucky, USA",
+  "lat": 37.7406,
+  "lon": -86.4109,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Breckinridge, Kentucky, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "breitenstein": {
+  "id": "breitenstein",
+  "modern_name": "Breitenstein, Weil im Schönbuch, Germany",
+  "lat": 48.6318,
+  "lon": 9.0471,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Breitenstein, Weil im Schönbuch, Böblingen, Baden-Württemberg, Germany",
+   "Breitenstein, Breitenstein, Böblingen, Königreich Württemberg, Deutsches Reich",
+   "Breitenstein/Württ, Weil im Schönbuch, DE-BW",
+   "Breitenstein, Breitenstein, Böblingen, Württemberg, Deutschland",
+   "Breitenstein, Wuerttemberg, Germany"
+  ],
+  "countries_at_time": [
+   "Duchy of Württemberg (Holy Roman Empire)",
+   "Kingdom of Württemberg"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "bristol-ct": {
+  "id": "bristol-ct",
+  "modern_name": "Bristol, Connecticut, USA",
+  "lat": 41.6712,
+  "lon": -72.943,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Bristol, Hartford, Connecticut, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "bristolville-oh": {
+  "id": "bristolville-oh",
+  "modern_name": "Bristolville, Trumbull County, Ohio, USA",
+  "lat": 41.3875,
+  "lon": -80.8693,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Bristolville, Bristol Township, Trumbull, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "burlington-ct": {
+  "id": "burlington-ct",
+  "modern_name": "Burlington, Hartford County, Connecticut, USA",
+  "lat": 41.7693,
+  "lon": -72.9645,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Burlington, Burlington, Hartford, Connecticut, United States",
+   "Burlington, Hartford, Connecticut, United States",
+   "Milford Street Cemetery, Burlington, Hartford, Connecticut, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "cairncastle": {
+  "id": "cairncastle",
+  "modern_name": "Cairncastle, County Antrim, Northern Ireland",
+  "lat": 54.901,
+  "lon": -5.8472,
+  "confidence": "exact town",
+  "modern_country": "United Kingdom",
+  "recorded_names": [
+   "Carncastle, Antrim, Ireland",
+   "Lisnhay, Carncastle, Antrim, Ireland",
+   "of Carncastle, Antrim, Ireland",
+   "Carncastle, County Antrim, Ireland"
+  ],
+  "countries_at_time": [
+   "United Kingdom of Great Britain and Ireland"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "canaan-ct": {
+  "id": "canaan-ct",
+  "modern_name": "Canaan, Litchfield County, Connecticut, USA",
+  "lat": 41.9595,
+  "lon": -73.3118,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Caanan, Litchfield, Conn.",
+   "Canaan, Litchfield, Connecticut Colony, British Colonial America",
+   "Canaan, Litchfield, Connecticut, United States",
+   "Grassy Hill Cemetery, Falls Village, Canaan, Litchfield, Connecticut, United States",
+   "Falls Village, Canaan, Litchfield, Connecticut, United States"
+  ],
+  "countries_at_time": [
+   "United States",
+   "British colonial America (Connecticut)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "canada": {
+  "id": "canada",
+  "modern_name": "Canada",
+  "lat": 61.0667,
+  "lon": -107.9917,
+  "confidence": "country only",
+  "modern_country": "Canada",
+  "recorded_names": [
+   "Canada"
+  ],
+  "countries_at_time": [
+   "British North America"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "caswell-co-nc": {
+  "id": "caswell-co-nc",
+  "modern_name": "Caswell County, North Carolina, USA",
+  "lat": 36.4035,
+  "lon": -79.3357,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Caswell, North Carolina, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "cedarbluffs-ne": {
+  "id": "cedarbluffs-ne",
+  "modern_name": "Cedar Bluffs, Saunders County, Nebraska, USA",
+  "lat": 41.3971,
+  "lon": -96.6125,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Cedar Bluffs, Saunders, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "ceresco-ne": {
+  "id": "ceresco-ne",
+  "modern_name": "Ceresco, Saunders County, Nebraska, USA",
+  "lat": 41.0572,
+  "lon": -96.6447,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Ceresco, Saunders, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "chickasaw-co-ia": {
+  "id": "chickasaw-co-ia",
+  "modern_name": "Chickasaw County, Iowa, USA",
+  "lat": 43.0599,
+  "lon": -92.3167,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Deerfield, Chickasaw, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "cincinnati-oh": {
+  "id": "cincinnati-oh",
+  "modern_name": "Cincinnati, Ohio, USA",
+  "lat": 39.1013,
+  "lon": -84.5127,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Cincinnati, Hamilton, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "clinton-ia": {
+  "id": "clinton-ia",
+  "modern_name": "Clinton, Clinton County, Iowa, USA",
+  "lat": 41.8503,
+  "lon": -90.1877,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Clinton, Clinton, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "clymer-ny": {
+  "id": "clymer-ny",
+  "modern_name": "Clymer, Chautauqua County, New York, USA",
+  "lat": 42.0209,
+  "lon": -79.63,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Clymer, Chautauqua, New York, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "comstock-ne": {
+  "id": "comstock-ne",
+  "modern_name": "Comstock, Custer County, Nebraska, USA",
+  "lat": 41.5567,
+  "lon": -99.2421,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Comstock, Custer, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "connecticut": {
+  "id": "connecticut",
+  "modern_name": "Connecticut, USA",
+  "lat": 41.65,
+  "lon": -72.7342,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Connecticut, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "corleone": {
+  "id": "corleone",
+  "modern_name": "Corleone, Sicily, Italy",
+  "lat": 37.8121,
+  "lon": 13.3015,
+  "confidence": "exact town",
+  "modern_country": "Italy",
+  "recorded_names": [
+   "Corleone, Palermo, Sicily, Italy"
+  ],
+  "countries_at_time": [
+   "Kingdom of Italy"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "councilbluffs-ia": {
+  "id": "councilbluffs-ia",
+  "modern_name": "Council Bluffs, Iowa, USA",
+  "lat": 41.2588,
+  "lon": -95.8519,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Council Bluffs, Pottawattamie, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "cumberland-co-pa": {
+  "id": "cumberland-co-pa",
+  "modern_name": "Cumberland County, Pennsylvania, USA",
+  "lat": 40.1542,
+  "lon": -77.2804,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Cumberland, Pennsylvania, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "davis-co-ia": {
+  "id": "davis-co-ia",
+  "modern_name": "Davis County, Iowa, USA",
+  "lat": 40.7475,
+  "lon": -92.3965,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Marion, Davis, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "desmoines-ia": {
+  "id": "desmoines-ia",
+  "modern_name": "Des Moines, Iowa, USA",
+  "lat": 41.5869,
+  "lon": -93.6249,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Des Moines, Polk, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "dodge-co-ne": {
+  "id": "dodge-co-ne",
+  "modern_name": "Dodge County, Nebraska, USA",
+  "lat": 41.5858,
+  "lon": -96.679,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Dixon County, Dodge County, Douglas County, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Draft-board area covering several counties; mapped to Dodge County, where he lived"
+ },
+ "douglas-co-ne": {
+  "id": "douglas-co-ne",
+  "modern_name": "Douglas County, Nebraska, USA",
+  "lat": 41.2954,
+  "lon": -96.1416,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Douglas, Nebraska, United States",
+   "Douglas, Nebraska Territory, United States",
+   "Douglas Election Precinct, Douglas, Nebraska, United States",
+   "Chicago, Douglas, Nebraska, United States",
+   ", Douglas, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States",
+   "United States (before Nebraska became a state in 1867)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "dreifaltigkeitsberg": {
+  "id": "dreifaltigkeitsberg",
+  "modern_name": "Dreifaltigkeitsberg, Spaichingen, Germany",
+  "lat": 48.0825,
+  "lon": 8.7619,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Driefaltigkeitsb,,,Germany",
+   "Dreifaltigkeitsb,,, Germany"
+  ],
+  "countries_at_time": [
+   "Further Austria (Habsburg lands in the Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded as \"Dreifaltigkeitsb\"; read as the Dreifaltigkeitsberg pilgrimage church above Spaichingen"
+ },
+ "dublin": {
+  "id": "dublin",
+  "modern_name": "Dublin, Ireland",
+  "lat": 53.3494,
+  "lon": -6.2606,
+  "confidence": "exact town",
+  "modern_country": "Ireland",
+  "recorded_names": [
+   "Dublin, County Dublin, Ireland"
+  ],
+  "countries_at_time": [
+   "United Kingdom of Great Britain and Ireland"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "dundy-co-ne": {
+  "id": "dundy-co-ne",
+  "modern_name": "Dundy County, Nebraska, USA",
+  "lat": 40.185,
+  "lon": -101.6959,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Highland Cemetery, Dundy, Nebraska, United States",
+   "Rural, Dundy, Nebraska",
+   "Township 3 Range 36, Dundy, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "durbheim": {
+  "id": "durbheim",
+  "modern_name": "Dürbheim, Germany",
+  "lat": 48.0561,
+  "lon": 8.792,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Dürbheim, Spaichingen, Württemberg, Germany",
+   "Dürbheim, Württemberg, Germany"
+  ],
+  "countries_at_time": [
+   "Further Austria (Habsburg lands in the Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "easthaddam-ct": {
+  "id": "easthaddam-ct",
+  "modern_name": "East Haddam, Connecticut, USA",
+  "lat": 41.4529,
+  "lon": -72.4613,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "East Haddam, Middlesex, Connecticut, United States"
+  ],
+  "countries_at_time": [
+   "British colonial America (Connecticut)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "eldon-ia": {
+  "id": "eldon-ia",
+  "modern_name": "Eldon, Wapello County, Iowa, USA",
+  "lat": 40.9181,
+  "lon": -92.222,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Eldon, Wapello, Iowa, United States",
+   "Eldon Cemetery, Wapello, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "elkhorn-ne": {
+  "id": "elkhorn-ne",
+  "modern_name": "Elkhorn, Douglas County, Nebraska, USA",
+  "lat": 41.2861,
+  "lon": -96.2346,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Elkhorn, Omaha, Douglas, Nebraska, United States",
+   "Elkhorn, Douglas, Nebraska, United States",
+   "Brittin Cemetery, Elkhorn, Douglas, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "ellery-ny": {
+  "id": "ellery-ny",
+  "modern_name": "Ellery, Chautauqua County, New York, USA",
+  "lat": 42.2073,
+  "lon": -79.3559,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Ellery, Chautauqua, New York, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "england": {
+  "id": "england",
+  "modern_name": "England, United Kingdom",
+  "lat": 52.531,
+  "lon": -1.2649,
+  "confidence": "country only",
+  "modern_country": "United Kingdom",
+  "recorded_names": [
+   "England"
+  ],
+  "countries_at_time": [
+   "Kingdom of Great Britain"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "fairfield-co-oh": {
+  "id": "fairfield-co-oh",
+  "modern_name": "Fairfield County, Ohio, USA",
+  "lat": 39.7886,
+  "lon": -82.6419,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Fairfield, Ohio, United States",
+   "Berne Township, Fairfield, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "fairfield-miami": {
+  "id": "fairfield-miami",
+  "modern_name": "Ohio, USA",
+  "lat": 40.2254,
+  "lon": -82.6881,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Fairfield, Miami, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded as \"Fairfield, Miami, Ohio\"; the family lived in Fairfield County, so the county is uncertain and only the state is mapped"
+ },
+ "fillmore-co-ne": {
+  "id": "fillmore-co-ne",
+  "modern_name": "Fillmore County, Nebraska, USA",
+  "lat": 40.5293,
+  "lon": -97.5998,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Fillmore, Nebraska, United States",
+   "Bryant, Fillmore, Nebraska, United States",
+   "Bryant Township, Fillmore, Nebraska, United States",
+   "Hamilton Township, Fillmore, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "fortmeigs-oh": {
+  "id": "fortmeigs-oh",
+  "modern_name": "Perrysburg, Wood County, Ohio, USA",
+  "lat": 41.5571,
+  "lon": -83.6279,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Fort Meigs, Wood, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Fort Meigs stood at present-day Perrysburg"
+ },
+ "france": {
+  "id": "france",
+  "modern_name": "France",
+  "lat": 46.6034,
+  "lon": 1.8883,
+  "confidence": "country only",
+  "modern_country": "France",
+  "recorded_names": [
+   "France"
+  ],
+  "countries_at_time": [
+   "France"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "fremont-ne": {
+  "id": "fremont-ne",
+  "modern_name": "Fremont, Dodge County, Nebraska, USA",
+  "lat": 41.4338,
+  "lon": -96.496,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Fremont, Dodge, Nebraska, United States",
+   "Calvary Cemetery, Fremont, Dodge, Nebraska, United States",
+   "Fremont city Ward 1, Dodge, Nebraska, United States",
+   "Ward 1, Fremont, Fremont City, Dodge, Nebraska, United States",
+   "Fremont, Dodge, Nebraska, USA"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "frontier-co-ne": {
+  "id": "frontier-co-ne",
+  "modern_name": "Frontier County, Nebraska, USA",
+  "lat": 40.552,
+  "lon": -100.423,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Frontier, Nebraska, United States",
+   "Earl & Grant Precincts, Frontier, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "galesburg-il": {
+  "id": "galesburg-il",
+  "modern_name": "Galesburg, Knox County, Illinois, USA",
+  "lat": 40.9476,
+  "lon": -90.3712,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Galesburg, Knox, Illinois, United States",
+   "Galesburg Township, Knox, Illinois, United States",
+   "Galesburg, Knox County, Illinois, USA"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "gamleby": {
+  "id": "gamleby",
+  "modern_name": "Gamleby, Västervik, Sweden",
+  "lat": 57.8998,
+  "lon": 16.4083,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Gamleby, Kalmar, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "geauga-co-oh": {
+  "id": "geauga-co-oh",
+  "modern_name": "Geauga County, Ohio, USA",
+  "lat": 41.4768,
+  "lon": -81.185,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Geauga, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "germany": {
+  "id": "germany",
+  "modern_name": "Germany",
+  "lat": 51.1638,
+  "lon": 10.4478,
+  "confidence": "country only",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Germany"
+  ],
+  "countries_at_time": [
+   "Holy Roman Empire"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "glenwood-ia": {
+  "id": "glenwood-ia",
+  "modern_name": "Glenwood, Mills County, Iowa, USA",
+  "lat": 41.0469,
+  "lon": -95.7425,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Glenwood, Mills, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "gloucester-co-nj": {
+  "id": "gloucester-co-nj",
+  "modern_name": "Gloucester County, New Jersey, USA",
+  "lat": 39.7267,
+  "lon": -75.1535,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Gloucester, Gloucester, New Jersey, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded as \"Gloucester, Gloucester\"; mapped to the county"
+ },
+ "gobrichen": {
+  "id": "gobrichen",
+  "modern_name": "Göbrichen, Neulingen, Germany",
+  "lat": 48.9565,
+  "lon": 8.7072,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Göbrichen, Bezirksamt Pforzheim, Karlsruhe, Baden, German Empire",
+   "Göbrichen, Pforzheim, Baden, Deutschland",
+   "Göbrichen, Pforzheim, Karlsruhe, Baden, Germany",
+   "Göbrichen, Pforzheim, Baden, Germany",
+   "Göbrichen, Bezirksamt Pforzheim, Kreis Karlsruhe, Großherzogtum Baden, Deutsches Reich"
+  ],
+  "countries_at_time": [
+   "Margraviate of Baden (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "gosper-co-ne": {
+  "id": "gosper-co-ne",
+  "modern_name": "Gosper County, Nebraska, USA",
+  "lat": 40.5145,
+  "lon": -99.8186,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "West Muddy, Gosper, Nebraska, United States",
+   "West Muddy Precinct, Gosper, Nebraska, United States",
+   "Gosper, Nebraska, United States",
+   "East Muddy Cemetery, Gosper, Nebraska, United States",
+   ", , West Muddy, Gosper, Nebraska"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "grayson-co-va": {
+  "id": "grayson-co-va",
+  "modern_name": "Grayson County, Virginia, USA",
+  "lat": 36.6512,
+  "lon": -81.2114,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   ", Grayson, Virginia, United States",
+   "Grayson, Virginia, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "greenfield-oh": {
+  "id": "greenfield-oh",
+  "modern_name": "Greenfield Township, Huron County, Ohio, USA",
+  "lat": 41.0904,
+  "lon": -82.6852,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Greenfield Twp, Huron County, Ohio, USA"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "gretna-ne": {
+  "id": "gretna-ne",
+  "modern_name": "Gretna, Sarpy County, Nebraska, USA",
+  "lat": 41.1469,
+  "lon": -96.239,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Holy Sepulcher Cemetery, Gretna, Sarpy, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "hagelloch": {
+  "id": "hagelloch",
+  "modern_name": "Hagelloch, Tübingen, Germany",
+  "lat": 48.5408,
+  "lon": 9.0118,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Hagelloch, Wuerttemberg, Germany",
+   "Hagelloch, Hagelloch, Tübingen, Württemberg, Deutschland"
+  ],
+  "countries_at_time": [
+   "Duchy of Württemberg (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "haigler-ne": {
+  "id": "haigler-ne",
+  "modern_name": "Haigler, Dundy County, Nebraska, USA",
+  "lat": 40.0139,
+  "lon": -101.9396,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Haigler, Dundy, Nebraska, United States",
+   "Haigler Township, Dundy, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "hakarp": {
+  "id": "hakarp",
+  "modern_name": "Hakarp, Jönköping, Sweden",
+  "lat": 57.7955,
+  "lon": 14.3127,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Hakarp, Jonkoping, Sweden",
+   "Hakarp, Jönköping, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "hardin-co-ky": {
+  "id": "hardin-co-ky",
+  "modern_name": "Hardin County, Kentucky, USA",
+  "lat": 37.6646,
+  "lon": -85.9635,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Hardin, Kentucky, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "hocking-co-oh": {
+  "id": "hocking-co-oh",
+  "modern_name": "Hocking County, Ohio, USA",
+  "lat": 39.4644,
+  "lon": -82.547,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Marion Township, Hocking, Ohio, United States",
+   "Saint Jacobus Evangelical Lutheran Cemetery, Hideaway Hills, Hocking, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "hofen": {
+  "id": "hofen",
+  "modern_name": "Hofen, Spaichingen, Germany",
+  "lat": 48.0826,
+  "lon": 8.7319,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Hofen, Spaichingen, Spaichingen, Württemberg, Germany",
+   "Hofen, Spaichingen, Tuttlingen, Baden-Württemberg, Germany",
+   "Hofen, Spaichingen, Oberamt Spaichingen, Württemberg, Deutschland",
+   "Hofen, Spaichingen, , Germany"
+  ],
+  "countries_at_time": [
+   "Kingdom of Württemberg",
+   "German Empire (Kingdom of Württemberg)",
+   "Further Austria (Habsburg lands in the Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "holbrook-ne": {
+  "id": "holbrook-ne",
+  "modern_name": "Holbrook, Furnas County, Nebraska, USA",
+  "lat": 40.3035,
+  "lon": -100.0101,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Holbrook, Furnas, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "horn-se": {
+  "id": "horn-se",
+  "modern_name": "Horn, Kinda, Sweden",
+  "lat": 57.9004,
+  "lon": 15.8427,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Horn, Östergötland, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "huskvarna": {
+  "id": "huskvarna",
+  "modern_name": "Huskvarna, Sweden",
+  "lat": 57.7919,
+  "lon": 14.2739,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Huskvarna, Jönköping, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "illinois": {
+  "id": "illinois",
+  "modern_name": "Illinois, USA",
+  "lat": 40.0797,
+  "lon": -89.4337,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Illinois, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "imperial-ne": {
+  "id": "imperial-ne",
+  "modern_name": "Imperial, Chase County, Nebraska, USA",
+  "lat": 40.517,
+  "lon": -101.6431,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Imperial, Chase, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "indiana": {
+  "id": "indiana",
+  "modern_name": "Indiana, USA",
+  "lat": 40.327,
+  "lon": -86.1747,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Indiana, United States"
+  ],
+  "countries_at_time": [
+   "United States",
+   "United States (before Indiana became a state in 1816)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "iowa": {
+  "id": "iowa",
+  "modern_name": "Iowa, USA",
+  "lat": 41.9217,
+  "lon": -93.3123,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "iowa-co-ia": {
+  "id": "iowa-co-ia",
+  "modern_name": "Iowa County, Iowa, USA",
+  "lat": 41.684,
+  "lon": -92.0612,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Iowa, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "ireland": {
+  "id": "ireland",
+  "modern_name": "Ireland",
+  "lat": 52.8652,
+  "lon": -7.9795,
+  "confidence": "country only",
+  "modern_country": "Ireland",
+  "recorded_names": [
+   "Ireland"
+  ],
+  "countries_at_time": [
+   "United Kingdom of Great Britain and Ireland"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "italy": {
+  "id": "italy",
+  "modern_name": "Italy",
+  "lat": 42.6384,
+  "lon": 12.6743,
+  "confidence": "country only",
+  "modern_country": "Italy",
+  "recorded_names": [
+   "Italy"
+  ],
+  "countries_at_time": [
+   "Kingdom of Italy"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "jackson-co-ia": {
+  "id": "jackson-co-ia",
+  "modern_name": "Jackson County, Iowa, USA",
+  "lat": 42.142,
+  "lon": -90.548,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Jackson, Iowa, United States",
+   "Richland Township, Jackson, Iowa, United States",
+   "Jackson Township, Jackson, Iowa, United States",
+   "Otter Creek, Jackson, Iowa, United States",
+   "Otter Creek, Jackson County, Iowa, USA",
+   "Richland, Jackson, Iowa, United States",
+   "Cottonville, Jackson, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "jay-co-in": {
+  "id": "jay-co-in",
+  "modern_name": "Jay County, Indiana, USA",
+  "lat": 40.4371,
+  "lon": -85.0212,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Wayne Township, Jay, Indiana, United States",
+   "Liber Cemetery, Wayne Township, Jay, Indiana, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "jonkoping": {
+  "id": "jonkoping",
+  "modern_name": "Jönköpings län, Sweden",
+  "lat": 57.5356,
+  "lon": 14.6415,
+  "confidence": "county or region",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Jönköping, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "kaneville-il": {
+  "id": "kaneville-il",
+  "modern_name": "Kaneville, Kane County, Illinois, USA",
+  "lat": 41.835,
+  "lon": -88.5219,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Kaneville, Kane, Illinois, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "karlsruhe": {
+  "id": "karlsruhe",
+  "modern_name": "Karlsruhe, Germany",
+  "lat": 49.0069,
+  "lon": 8.4034,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Karlsruhe, Baden, Deutschland"
+  ],
+  "countries_at_time": [
+   "Margraviate of Baden (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "kentucky": {
+  "id": "kentucky",
+  "modern_name": "Kentucky, USA",
+  "lat": 37.5726,
+  "lon": -85.1551,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Kentucky, United States"
+  ],
+  "countries_at_time": [
+   "United States",
+   "United States (Kentucky was part of Virginia until 1792)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "keokuk-ia": {
+  "id": "keokuk-ia",
+  "modern_name": "Keokuk, Lee County, Iowa, USA",
+  "lat": 40.3973,
+  "lon": -91.3852,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Keokuk, Lee, Iowa, United States",
+   "Keokuk National Cemetery, Keokuk, Lee Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "kisa": {
+  "id": "kisa",
+  "modern_name": "Kisa, Östergötland, Sweden",
+  "lat": 57.9875,
+  "lon": 15.6228,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Kisa, Östergötland, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "knox-co-il": {
+  "id": "knox-co-il",
+  "modern_name": "Knox County, Illinois, USA",
+  "lat": 40.9209,
+  "lon": -90.2202,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Knox, Illinois, United States",
+   "Sparta Township, Knox, Illinois, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "kralltown-pa": {
+  "id": "kralltown-pa",
+  "modern_name": "Kralltown, York County, Pennsylvania, USA",
+  "lat": 40.0198,
+  "lon": -76.9828,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Kralltown, Washington Township, York, Pennsylvania, United States",
+   "Red Mount Church Cemetery, Kralltown, Washington Township, York, Pennsylvania, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "lamotte-ia": {
+  "id": "lamotte-ia",
+  "modern_name": "La Motte, Jackson County, Iowa, USA",
+  "lat": 42.2955,
+  "lon": -90.6209,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Richland Township LaMotte town (pt.), Jackson, Iowa, United States",
+   "La Motte, Jackson, Iowa, United States",
+   "Saint Theresa Cemetery, La Motte, Jackson, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "lancaster-co-ne": {
+  "id": "lancaster-co-ne",
+  "modern_name": "Lancaster County, Nebraska, USA",
+  "lat": 40.9516,
+  "lon": -96.691,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Rock Creek, Lancaster, Nebraska, United States",
+   ", , Rock Creek, Lancaster, Nebraska",
+   "Rock Creek Precinct, Lancaster, Nebraska, United States",
+   "Lancaster, Nebraska, United States",
+   "Free Church Cemetery, Lancaster, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "langensteinbach": {
+  "id": "langensteinbach",
+  "modern_name": "Langensteinbach, Karlsbad, Germany",
+  "lat": 48.9133,
+  "lon": 8.5049,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Langensteinbach, Karlsbad, Karlsruhe, Baden-Württemberg, Germany",
+   "Langensteinbach, Bezirksamt Durlach, Karlsruhe, Grand Duchy of Baden, German Empire",
+   "Langensteinbach, Baden, Germany",
+   "Langensteinbach, Bezirksamt Durlach, Karlsruhe, Baden, German Empire",
+   "Langensteinbach, Durlach, Baden, Deutschland",
+   "Evangelisch, Langensteinbach, Karlsruhe, Baden"
+  ],
+  "countries_at_time": [
+   "Grand Duchy of Baden",
+   "Margraviate of Baden (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "lasalle-co-il": {
+  "id": "lasalle-co-il",
+  "modern_name": "LaSalle County, Illinois, USA",
+  "lat": 41.3475,
+  "lon": -88.9012,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "LaSalle, Illinois, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "leopold-in": {
+  "id": "leopold-in",
+  "modern_name": "Leopold, Perry County, Indiana, USA",
+  "lat": 38.1039,
+  "lon": -86.5833,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Leopold, Leopold Township, Perry, Indiana, United States",
+   "Vandiver Farm Cemetery, Leopold, Leopold Township, Perry, Indiana, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "lincoln-co-ky": {
+  "id": "lincoln-co-ky",
+  "modern_name": "Lincoln County, Kentucky, USA",
+  "lat": 37.4658,
+  "lon": -84.6574,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Lincoln, Virginia, United States"
+  ],
+  "countries_at_time": [
+   "United States (Kentucky was part of Virginia until 1792)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded as Lincoln (County), Virginia in 1788; that county became part of Kentucky in 1792"
+ },
+ "lincoln-ne": {
+  "id": "lincoln-ne",
+  "modern_name": "Lincoln, Nebraska, USA",
+  "lat": 40.8089,
+  "lon": -96.7078,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Lincoln, Lancaster, Nebraska, United States",
+   "Lincoln Ward 3, Lancaster, Nebraska, United States",
+   "Lincoln Ward 1, Lancaster, Nebraska, United States",
+   "Lancaster County, Lincoln City no 1, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "littlevalley-ny": {
+  "id": "littlevalley-ny",
+  "modern_name": "Little Valley, Cattaraugus County, New York, USA",
+  "lat": 42.2526,
+  "lon": -78.8056,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Little Valley, Cattaraugus, New York, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "logan-co-ky": {
+  "id": "logan-co-ky",
+  "modern_name": "Logan County, Kentucky, USA",
+  "lat": 36.8237,
+  "lon": -86.8834,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Logan, Kentucky, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "longisland-ny": {
+  "id": "longisland-ny",
+  "modern_name": "Long Island, New York, USA",
+  "lat": 40.8515,
+  "lon": -73.0994,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Long Island, New York, United States"
+  ],
+  "countries_at_time": [
+   "British colonial America (New York)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "losangeles-ca": {
+  "id": "losangeles-ca",
+  "modern_name": "Los Angeles, California, USA",
+  "lat": 34.0537,
+  "lon": -118.2428,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Los Angeles, California, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "madison-co-ia": {
+  "id": "madison-co-ia",
+  "modern_name": "Madison County, Iowa, USA",
+  "lat": 41.3133,
+  "lon": -94.0168,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Madison, Iowa, United States",
+   "Madison Township, Madison, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "madison-co-ny": {
+  "id": "madison-co-ny",
+  "modern_name": "Madison County, New York, USA",
+  "lat": 42.8759,
+  "lon": -75.6803,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Madison, New York, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "maine": {
+  "id": "maine",
+  "modern_name": "Maine, USA",
+  "lat": 45.7091,
+  "lon": -68.859,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Maine, United States"
+  ],
+  "countries_at_time": [
+   "United States (Maine was part of Massachusetts until 1820)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "manteca-ca": {
+  "id": "manteca-ca",
+  "modern_name": "Manteca, San Joaquin County, California, USA",
+  "lat": 37.7986,
+  "lon": -121.2117,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Manteca, San Joaquin, California, United States of America"
+  ],
+  "countries_at_time": [],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "massachusetts": {
+  "id": "massachusetts",
+  "modern_name": "Massachusetts, USA",
+  "lat": 42.3789,
+  "lon": -72.0324,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Massachusetts, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "max-ne": {
+  "id": "max-ne",
+  "modern_name": "Max, Dundy County, Nebraska, USA",
+  "lat": 40.1138,
+  "lon": -101.403,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Max, Dundy, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "mccook-ne": {
+  "id": "mccook-ne",
+  "modern_name": "McCook, Nebraska, USA",
+  "lat": 40.2007,
+  "lon": -100.6258,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "McCook, Red Willow, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "mesopotamia-oh": {
+  "id": "mesopotamia-oh",
+  "modern_name": "Mesopotamia, Trumbull County, Ohio, USA",
+  "lat": 41.4584,
+  "lon": -80.9551,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Mesopotamia, Trumbull, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "michigan": {
+  "id": "michigan",
+  "modern_name": "Michigan, USA",
+  "lat": 43.6212,
+  "lon": -84.6824,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Michigan, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "middlefield-oh": {
+  "id": "middlefield-oh",
+  "modern_name": "Middlefield, Geauga County, Ohio, USA",
+  "lat": 41.4638,
+  "lon": -81.0735,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Middlefield Township, Geauga, Ohio, United States",
+   "Middlefield, Geauga, Ohio, United States",
+   "Middlefield twp., Geauga County, Ohio",
+   "Middlefield, Geauga, Ohio, United States of America"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "middlesex-co-nj": {
+  "id": "middlesex-co-nj",
+  "modern_name": "Middlesex County, New Jersey, USA",
+  "lat": 40.428,
+  "lon": -74.3963,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Middlesex, New Jersey, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "milazzo": {
+  "id": "milazzo",
+  "modern_name": "Milazzo, Sicily, Italy",
+  "lat": 38.2208,
+  "lon": 15.2415,
+  "confidence": "exact town",
+  "modern_country": "Italy",
+  "recorded_names": [
+   "Milazzo, Messina, Sicily, Italy",
+   "Milazzo, Messina, Sicily, Two Sicilies"
+  ],
+  "countries_at_time": [
+   "Kingdom of Italy",
+   "Kingdom of the Two Sicilies"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "mitchell-co-ia": {
+  "id": "mitchell-co-ia",
+  "modern_name": "Mitchell County, Iowa, USA",
+  "lat": 43.342,
+  "lon": -92.784,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Mitchell, Iowa, United States",
+   "Burr Oak, Mitchell, Iowa, United States",
+   "Burr Oak Township, Mitchell, Iowa, United States",
+   "Brownville Cemetery, Brownville, Mitchell, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "mobile-al": {
+  "id": "mobile-al",
+  "modern_name": "Mobile, Alabama, USA",
+  "lat": 30.6913,
+  "lon": -88.0438,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Mobile, Mobile, Alabama, United States",
+   "Magnolia Cemetery, Mobile, Mobile, Alabama, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "monona-co-ia": {
+  "id": "monona-co-ia",
+  "modern_name": "Monona County, Iowa, USA",
+  "lat": 42.0219,
+  "lon": -95.9357,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "St. Clair Township, Monona, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "monroe-co-ia": {
+  "id": "monroe-co-ia",
+  "modern_name": "Monroe County, Iowa, USA",
+  "lat": 41.0143,
+  "lon": -92.8793,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Monroe Township, Monroe, Iowa, United States",
+   "Monroe, Monroe, Iowa, United States",
+   "Urbana Township, Monroe, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "montgomery-co-ia": {
+  "id": "montgomery-co-ia",
+  "modern_name": "Montgomery County, Iowa, USA",
+  "lat": 41.0167,
+  "lon": -95.1753,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Washington Township, Montgomery, Iowa, United States",
+   "Montgomery, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "montgomery-co-md": {
+  "id": "montgomery-co-md",
+  "modern_name": "Montgomery County, Maryland, USA",
+  "lat": 39.1406,
+  "lon": -77.2076,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Montgomery, Maryland, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "moravia-ia": {
+  "id": "moravia-ia",
+  "modern_name": "Moravia, Appanoose County, Iowa, USA",
+  "lat": 40.8912,
+  "lon": -92.8145,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Moravia, Appanoose, Iowa, United States",
+   "Moravia, Taylor Township, Appanoose, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "nebraska": {
+  "id": "nebraska",
+  "modern_name": "Nebraska, USA",
+  "lat": 41.737,
+  "lon": -99.5874,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "newalbion-ny": {
+  "id": "newalbion-ny",
+  "modern_name": "New Albion, Cattaraugus County, New York, USA",
+  "lat": 42.2895,
+  "lon": -78.8895,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Cattaraugus, New Albion, Cattaraugus, New York, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "newamsterdam-in": {
+  "id": "newamsterdam-in",
+  "modern_name": "New Amsterdam, Harrison County, Indiana, USA",
+  "lat": 38.1023,
+  "lon": -86.2749,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "New Amsterdam, Washington Township, Harrison, Indiana, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "newburgh-ny": {
+  "id": "newburgh-ny",
+  "modern_name": "Newburgh, Orange County, New York, USA",
+  "lat": 41.5001,
+  "lon": -74.0098,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Newburgh, Orange, New York, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "newhaven-ct": {
+  "id": "newhaven-ct",
+  "modern_name": "New Haven, Connecticut, USA",
+  "lat": 41.3082,
+  "lon": -72.9251,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "New Haven, New Haven, Connecticut, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "newmilford-ct": {
+  "id": "newmilford-ct",
+  "modern_name": "New Milford, Connecticut, USA",
+  "lat": 41.5771,
+  "lon": -73.4106,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "New Milford, Litchfield, Connecticut, United States"
+  ],
+  "countries_at_time": [
+   "British colonial America (Connecticut)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "newyork": {
+  "id": "newyork",
+  "modern_name": "New York State, USA",
+  "lat": 43.1562,
+  "lon": -75.845,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "New York, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "nodaway": {
+  "id": "nodaway",
+  "modern_name": "Iowa, USA",
+  "lat": 41.9217,
+  "lon": -93.3123,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Nodaway Co, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded as \"Nodaway Co, Iowa\"; Nodaway County is in Missouri, so only the state is mapped"
+ },
+ "nordodal": {
+  "id": "nordodal",
+  "modern_name": "Nord-Odal, Norway",
+  "lat": 60.4399,
+  "lon": 11.5849,
+  "confidence": "exact town",
+  "modern_country": "Norway",
+  "recorded_names": [
+   "Nord-Odal, Hedmark, Norway",
+   "Nord-Odal, Hedmark, Norge",
+   "Trøbråten, Trøsi, Nord-Odal, Hedmark, Norway",
+   "Nedre Trøbråten, u. Trøsi, Mo sogn, Nord-Odal, Hedmark, Norway",
+   "Nordre Krogsrud, Nord-Odal, Hedmark, Norway",
+   "Nordstua Kroksrud, Størjebygda, N-Odal, Hedmark, Norge",
+   "Helgedagsrud, Sand, Hedmark, Norway"
+  ],
+  "countries_at_time": [
+   "Norway (in union with Sweden)",
+   "Denmark–Norway"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Farms are mapped to the parish (Nord-Odal)"
+ },
+ "nordodal-farm": {
+  "id": "nordodal-farm",
+  "modern_name": "Nord-Odal, Norway",
+  "lat": 60.4399,
+  "lon": 11.5849,
+  "confidence": "county or region",
+  "modern_country": "Norway",
+  "recorded_names": [
+   "Trobraaten",
+   "Frøbraaten",
+   "Frøbraaten Trøset",
+   "Trøbraaten Trosed",
+   "Trosei"
+  ],
+  "countries_at_time": [],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Farm name only; placed in Nord-Odal parish because the family's other records are there"
+ },
+ "northloup-ne": {
+  "id": "northloup-ne",
+  "modern_name": "North Loup, Valley County, Nebraska, USA",
+  "lat": 41.4953,
+  "lon": -98.7731,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "North Loup, Valley, Nebraska, United States",
+   "Independent & North Loup Townships North Loup village, Valley, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "norwalk-oh": {
+  "id": "norwalk-oh",
+  "modern_name": "Norwalk, Huron County, Ohio, USA",
+  "lat": 41.2424,
+  "lon": -82.6156,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Norwalk, Huron, Ohio, USA"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "novascotia": {
+  "id": "novascotia",
+  "modern_name": "Nova Scotia, Canada",
+  "lat": 45.196,
+  "lon": -63.1654,
+  "confidence": "county or region",
+  "modern_country": "Canada",
+  "recorded_names": [
+   "Nova Scotia, Canada"
+  ],
+  "countries_at_time": [
+   "British North America"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "nyc-ny": {
+  "id": "nyc-ny",
+  "modern_name": "New York City, New York, USA",
+  "lat": 40.7127,
+  "lon": -74.006,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Manhattan, New York City, New York, United States",
+   "New York City, New York, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "odensvi": {
+  "id": "odensvi",
+  "modern_name": "Odensvi, Västervik, Sweden",
+  "lat": 57.8921,
+  "lon": 16.1692,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Odensvi,Kalmar,Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "ohio": {
+  "id": "ohio",
+  "modern_name": "Ohio, USA",
+  "lat": 40.2254,
+  "lon": -82.6881,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "omaha-ne": {
+  "id": "omaha-ne",
+  "modern_name": "Omaha, Nebraska, USA",
+  "lat": 41.2587,
+  "lon": -95.9384,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Holy Sepulchre Cemetery, Omaha, Douglas, Nebraska, United States of America",
+   "Omaha, Douglas, Nebraska, United States",
+   "Omaha, Douglas, Nebraska, United States of America",
+   "Ward 9, Omaha, Omaha City, Douglas, Nebraska, United States",
+   "Omaha, Nebraska 68127, USA",
+   "Douglas, Nebraska, Omaha",
+   "Ward 11, Omaha, Omaha City, Douglas, Nebraska, United States",
+   "Westlawn-Hillcrest Memorial Park, Omaha, Douglas, Nebraska, United States",
+   "Omaha Ward 4, Douglas, Nebraska, United States",
+   "Calvary Cemetery, Omaha, Douglas, Nebraska, United States",
+   "Benson Election Precinct, Douglas, Nebraska, United States",
+   "Omaha, Nebraska",
+   "Westlawn-Hillcrest Memorial Park Omaha, Douglas County, Nebraska, USA",
+   "Holy Sepulchre Cemetery , Omaha, Nebraska, United States",
+   "Omaha City no 3, Omaha City no 4, Nebraska, United States",
+   "Ward 8, Omaha, Omaha City, Douglas, Nebraska, United States",
+   "Holy Sepulchre Cemetery, Omaha, Douglas, Nebraska, United States",
+   "Omaha, Douglas, Nebraska Territory, United States",
+   "Prospect Hill Cemetery, Omaha, Douglas, Nebraska, United States",
+   "Ward 4, Omaha, Douglas, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States",
+   "United States (before Nebraska became a state in 1867)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "ord-ne": {
+  "id": "ord-ne",
+  "modern_name": "Ord, Valley County, Nebraska, USA",
+  "lat": 41.6033,
+  "lon": -98.9262,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Ord, Valley, Nebraska, United States",
+   "Ord, Valley, Nebraska, United States of America",
+   "Ord Cemetery, Ord, Valley, Nebraska, United States",
+   "Ord Ward 1, Valley, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "osage-ia": {
+  "id": "osage-ia",
+  "modern_name": "Osage, Mitchell County, Iowa, USA",
+  "lat": 43.2841,
+  "lon": -92.8112,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Osage, Mitchell, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "otoe-co-ne": {
+  "id": "otoe-co-ne",
+  "modern_name": "Otoe County, Nebraska, USA",
+  "lat": 40.6567,
+  "lon": -96.1445,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Four Mile Township, Otoe, Nebraska, United States",
+   "Four Mile Precinct (excl. Nebraska city), Otoe, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "page-co-ia": {
+  "id": "page-co-ia",
+  "modern_name": "Page County, Iowa, USA",
+  "lat": 40.7363,
+  "lon": -95.1602,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Amity, Page, Iowa, United States",
+   "Bradlyville, Page, Iowa, United States",
+   "Page, Iowa, United States",
+   "Harlan Township, Page, Iowa, United States",
+   "Amity Township, Page, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "pennsylvania": {
+  "id": "pennsylvania",
+  "modern_name": "Pennsylvania, USA",
+  "lat": 40.97,
+  "lon": -77.7279,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Pennsylvania, United States"
+  ],
+  "countries_at_time": [
+   "United States",
+   "British colonial America (Pennsylvania)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "perry-co-in": {
+  "id": "perry-co-in",
+  "modern_name": "Perry County, Indiana, USA",
+  "lat": 38.0893,
+  "lon": -86.6329,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Perry, Indiana, United States",
+   "Anderson Twp, Perry, Indiana, United States",
+   "Anderson, Perry, Indiana, United States",
+   "Anderson Township, Perry, Indiana, United States",
+   "Clark Township, Perry, Indiana, United States"
+  ],
+  "countries_at_time": [
+   "United States",
+   "United States (before Indiana became a state in 1816)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "perry-co-oh": {
+  "id": "perry-co-oh",
+  "modern_name": "Perry County, Ohio, USA",
+  "lat": 39.637,
+  "lon": -82.2044,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Reading Township, Perry, Ohio, United States",
+   "Perry, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "piscataway-nj": {
+  "id": "piscataway-nj",
+  "modern_name": "Piscataway, New Jersey, USA",
+  "lat": 40.5464,
+  "lon": -74.4661,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Piscataway, Middlesex, New Jersey, British Colonial America"
+  ],
+  "countries_at_time": [
+   "British colonial America (New Jersey)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "pleasanthill-ia": {
+  "id": "pleasanthill-ia",
+  "modern_name": "Pleasant Hill, Polk County, Iowa, USA",
+  "lat": 41.5965,
+  "lon": -93.5149,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Oakwood Cemetery, Pleasant Hill, Polk, Iowa, United States",
+   "Oakwood Cemetery,Polk County,Iowa"
+  ],
+  "countries_at_time": [],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "polk-co-ia": {
+  "id": "polk-co-ia",
+  "modern_name": "Polk County, Iowa, USA",
+  "lat": 41.6766,
+  "lon": -93.5921,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Polk county, part of, Polk, Iowa, United States",
+   ", Polk, Iowa, United States",
+   "Polk, Iowa, United States",
+   ", Polk County, Iowa",
+   "Lee Township, Polk, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "rochdale": {
+  "id": "rochdale",
+  "modern_name": "Rochdale, England",
+  "lat": 53.6154,
+  "lon": -2.1558,
+  "confidence": "exact town",
+  "modern_country": "United Kingdom",
+  "recorded_names": [
+   "Rochdale, Lancashire, England"
+  ],
+  "countries_at_time": [
+   "United Kingdom"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "ruppurr": {
+  "id": "ruppurr",
+  "modern_name": "Rüppurr, Karlsruhe, Germany",
+  "lat": 48.9746,
+  "lon": 8.4044,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Rueppur, Karlsruhe, Baden",
+   "Rüppurr, Karlsruhe, Baden, Germany",
+   "Karlsruhe-Rueppurr,Karlsruhe,Baden"
+  ],
+  "countries_at_time": [
+   "Margraviate of Baden (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "salem-wv": {
+  "id": "salem-wv",
+  "modern_name": "Salem, Harrison County, West Virginia, USA",
+  "lat": 39.2829,
+  "lon": -80.559,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Salem, Harrison, Virginia, United States"
+  ],
+  "countries_at_time": [
+   "United States (part of Virginia until 1863)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded as Virginia; Harrison County has been in West Virginia since 1863"
+ },
+ "sanjoaquin-ca": {
+  "id": "sanjoaquin-ca",
+  "modern_name": "San Joaquin, Fresno County, California, USA",
+  "lat": 36.6066,
+  "lon": -120.189,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "San Joaquin, Fresno, California, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "sarpy-co-ne": {
+  "id": "sarpy-co-ne",
+  "modern_name": "Sarpy County, Nebraska, USA",
+  "lat": 41.0923,
+  "lon": -96.1008,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Sarpy, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "saunders-co-ne": {
+  "id": "saunders-co-ne",
+  "modern_name": "Saunders County, Nebraska, USA",
+  "lat": 41.226,
+  "lon": -96.6521,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   ", Center, Saunders, Nebraska, United States",
+   "Cedar Election Precinct, Saunders, Nebraska, United States",
+   "Center Township, Saunders, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "scipio-ny": {
+  "id": "scipio-ny",
+  "modern_name": "Scipio, Cayuga County, New York, USA",
+  "lat": 42.7948,
+  "lon": -76.5614,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Scipio, Cayuga, New York, USA"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "shambaugh-ia": {
+  "id": "shambaugh-ia",
+  "modern_name": "Shambaugh, Page County, Iowa, USA",
+  "lat": 40.6587,
+  "lon": -95.0338,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Butler Cemetery, Shambaugh, Page, Iowa, United States",
+   "Butler Cemetery, Shambaugh, Page, Iowa, USA"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "shelby-co-in": {
+  "id": "shelby-co-in",
+  "modern_name": "Shelby County, Indiana, USA",
+  "lat": 39.4935,
+  "lon": -85.8191,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Jackson Township, Shelby, Indiana, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "sheridan-wy": {
+  "id": "sheridan-wy",
+  "modern_name": "Sheridan, Wyoming, USA",
+  "lat": 44.7972,
+  "lon": -106.9562,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Sheridan Ward 1, Sheridan, Wyoming, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "shickley-ne": {
+  "id": "shickley-ne",
+  "modern_name": "Shickley, Fillmore County, Nebraska, USA",
+  "lat": 40.4167,
+  "lon": -97.7225,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Shickley, Fillmore, Nebraska, United States",
+   "Shickley Cemetery Shickley, Fillmore County, Nebraska, USA"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "shrewsbury-nj": {
+  "id": "shrewsbury-nj",
+  "modern_name": "Shrewsbury, Monmouth County, New Jersey, USA",
+  "lat": 40.3296,
+  "lon": -74.0615,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Shrewsbury, Monmouth Co., NJ",
+   "Shrewsbury, British America",
+   "Shrewsbury, Monmouth, New Jersey, USA",
+   "Shrewsbury Township, Monmouth, New Jersey, United States",
+   "Shrewsbury, Monmouth, New Jersey, United States"
+  ],
+  "countries_at_time": [
+   "United States",
+   "British colonial America (New Jersey)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "sicily": {
+  "id": "sicily",
+  "modern_name": "Sicily, Italy",
+  "lat": 37.5878,
+  "lon": 14.155,
+  "confidence": "county or region",
+  "modern_country": "Italy",
+  "recorded_names": [
+   "Sicily, Kingdom of Sicily",
+   "Sicily, Two Sicilies"
+  ],
+  "countries_at_time": [
+   "Kingdom of Sicily",
+   "Kingdom of the Two Sicilies"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "sodravi": {
+  "id": "sodravi",
+  "modern_name": "Södra Vi, Vimmerby, Sweden",
+  "lat": 57.7415,
+  "lon": 15.7961,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Södra Vi, Kalmar, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "sorodal": {
+  "id": "sorodal",
+  "modern_name": "Sør-Odal, Norway",
+  "lat": 60.2123,
+  "lon": 11.7481,
+  "confidence": "exact town",
+  "modern_country": "Norway",
+  "recorded_names": [
+   "Frisvold,Sor-Odal,Hedmark,NORWAY",
+   "Mangbakken, Enered, Sør-Odal, Hedmark, Norway",
+   "Opstad,Sor Odal,Hedmark,Norway",
+   "Kroksrud, Seim, Odalen, Hedmark, Norw.",
+   "Fresvollykkja, S-Odal, Hedmark, Norge",
+   "Sør Odal, Hedmark, Norway",
+   "Strøm Kirke, Sør-Odal, Hedmark, Norway",
+   "Strøm, Hedemarkens Amt, Norway",
+   "Einerud, Strøm, Hedmark, Norway",
+   "Kvernhaugen under Mangset, Strøm, Hedmark, Norway",
+   "Mangbakken, S-Odal, Hedmark, Norge",
+   "Strom,Hedmark,Norway",
+   "Mangbakken,Sor Odal,Hedmark,Norway",
+   "Strøm (Odalen), Hedmark, Norge",
+   "Mangbakken, Bruk I, S-Odal, Hedmark, Norge",
+   "Seim, Strøm, Hedmark, Norway",
+   ",Sor-Odal,Hedmark,NORWAY",
+   "Søndre Kogsrud, Strøm, Hedmark, Norge",
+   "Sor Odal,Hedmark,Norway",
+   "Seim, Opstad sogn, S-Odal, Hedmark, Norge",
+   "Ytre Hærnes, Strøm (Odalen), Hedmark, Norge",
+   "Strom, Sor-Odal, Hedmark, Norway",
+   "Hornes, Opstad sogn, Strøm (Odalen), Hedmark, Norge",
+   "Skarnes, Strøm (Odalen), Hedmark, Norge",
+   "Sør-Odal, Hedmark, Norge",
+   "Skarnes, Hedmark, Norway",
+   "Greaakerivinger,Sor Odal,Hedmark,Norway"
+  ],
+  "countries_at_time": [
+   "Denmark–Norway",
+   "Norway (in union with Sweden)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Farms and churches are mapped to the parish (Sør-Odal, formerly Strøm)"
+ },
+ "spaichingen": {
+  "id": "spaichingen",
+  "modern_name": "Spaichingen, Germany",
+  "lat": 48.0731,
+  "lon": 8.7392,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Spaichingen, Württemberg, Germany",
+   "Spaichingen, Tuttlingen, Baden-Württemberg, Germany",
+   "Spaichingen, Wurttemberg, Germany",
+   "Spaichingen, Freiburg, Baden-Wurttemberg, Germany",
+   "Spaichingen, Oberamt Spaichingen, Württemberg, Deutschland",
+   "Spaichingen, Wurtenburg, Germany",
+   "Hofen,Spaichingen,Wurtenburg,Germany",
+   "Spaichingen, Spaichingen, Württemberg",
+   "Spaichingen, Württemberg",
+   "Spaichingen, Baden-Württemberg, Germany",
+   "Spaichingen, Bayern, Germany",
+   "<Spaichingen, Wurtenburg, Germany>"
+  ],
+  "countries_at_time": [
+   "Kingdom of Württemberg",
+   "Further Austria (Habsburg lands in the Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "sparta-nc": {
+  "id": "sparta-nc",
+  "modern_name": "Sparta, Alleghany County, North Carolina, USA",
+  "lat": 36.5055,
+  "lon": -81.1208,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Shiloh Cemetery, Sparta, Alleghany, North Carolina, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "spencer-co-in": {
+  "id": "spencer-co-in",
+  "modern_name": "Spencer County, Indiana, USA",
+  "lat": 38.0289,
+  "lon": -86.9976,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Spencer, Indiana, United States",
+   "Hammond Township, Spencer, Indiana, United States",
+   "Carter, Spencer, Indiana, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "spielberg": {
+  "id": "spielberg",
+  "modern_name": "Spielberg, Karlsbad, Germany",
+  "lat": 48.8964,
+  "lon": 8.4702,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Spielberg, Durlach, Karlsruhe, Baden, Germany",
+   "Spielberg, Durlach, Baden, Deutschland",
+   "of Spielberg, karlsruhe, Baden",
+   "Spielberg,Krl,Baden",
+   "<Spielberg,Krl,Baden>"
+  ],
+  "countries_at_time": [
+   "Margraviate of Baden (Holy Roman Empire)",
+   "Grand Duchy of Baden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "stanton-ia": {
+  "id": "stanton-ia",
+  "modern_name": "Stanton, Montgomery County, Iowa, USA",
+  "lat": 40.9816,
+  "lon": -95.1042,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Stanton, Montgomery, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "steinenbronn": {
+  "id": "steinenbronn",
+  "modern_name": "Steinenbronn, Germany",
+  "lat": 48.66,
+  "lon": 9.1195,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Steinenbronn, Wurtenburg, Germany",
+   "Steinenbronn, Wurtenburg,, Germany",
+   "Steinenbronn, Neuhausen auf den Fildern, Eßlingen, Württemberg, Germany",
+   "Steinenbronn, Stuttgart, Württemberg, Germany",
+   "Steinenbronn, Steinenbronn, Steinenbronn, Stuttgart, Württemberg, Deutschland",
+   "Steinenbronn, Stuttgart, Neckarkreis, Württemberg, Germany",
+   "Steinenbronn, Stuttgart, Württemberg, Deutschland",
+   "Steinenbronn,Neckarkreis,Wuerttemberg",
+   "Steinenbronn, Wurtenburg, Baden, Germany",
+   "Steinenbronn, Neckarkreis, Wuerttemberg, Germany"
+  ],
+  "countries_at_time": [
+   "Kingdom of Württemberg",
+   "German Empire (Kingdom of Württemberg)",
+   "Duchy of Württemberg (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "steuben-oh": {
+  "id": "steuben-oh",
+  "modern_name": "Steuben, Huron County, Ohio, USA",
+  "lat": 41.1051,
+  "lon": -82.6852,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Steuben Cemetery, Steuben, Huron County, Ohio, USA",
+   "Steuben Cemetery, Steuben, Huron, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "stevenspoint-wi": {
+  "id": "stevenspoint-wi",
+  "modern_name": "Stevens Point, Wisconsin, USA",
+  "lat": 44.5234,
+  "lon": -89.5844,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Stevens Point, Portage, Wisconsin, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "stlouis-mo": {
+  "id": "stlouis-mo",
+  "modern_name": "St. Louis, Missouri, USA",
+  "lat": 38.6254,
+  "lon": -90.19,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "St Louis Ward 4, St Louis (Independent City), Missouri, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "stratton-ne": {
+  "id": "stratton-ne",
+  "modern_name": "Stratton, Hitchcock County, Nebraska, USA",
+  "lat": 40.1482,
+  "lon": -101.2268,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Stratton, Hitchcock, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "stuttgart": {
+  "id": "stuttgart",
+  "modern_name": "Stuttgart, Germany",
+  "lat": 48.7784,
+  "lon": 9.18,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Stuttgart, Wurtenburg, Germany"
+  ],
+  "countries_at_time": [
+   "Duchy of Württemberg (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "sweden": {
+  "id": "sweden",
+  "modern_name": "Sweden",
+  "lat": 59.675,
+  "lon": 14.5209,
+  "confidence": "country only",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "tidersrum": {
+  "id": "tidersrum",
+  "modern_name": "Tidersrum, Kinda, Sweden",
+  "lat": 57.9295,
+  "lon": 15.4988,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Bjärkefall, Tidersrum, Östergötland, Sweden",
+   "Tidersrum, Östergötland, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "tipperary": {
+  "id": "tipperary",
+  "modern_name": "County Tipperary, Ireland",
+  "lat": 52.6848,
+  "lon": -7.8981,
+  "confidence": "county or region",
+  "modern_country": "Ireland",
+  "recorded_names": [
+   "County Tipperary, Ireland"
+  ],
+  "countries_at_time": [
+   "United Kingdom of Great Britain and Ireland",
+   "Kingdom of Ireland"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "tjarstad": {
+  "id": "tjarstad",
+  "modern_name": "Tjärstad, Kinda, Sweden",
+  "lat": 58.1161,
+  "lon": 15.7164,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Målen under Efsinge, Tjärstad, Östergötland, Sweden",
+   "Tjärstad, Östergötland, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "tornsfall": {
+  "id": "tornsfall",
+  "modern_name": "Törnsfall, Västervik, Sweden",
+  "lat": 57.8031,
+  "lon": 16.4642,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Törnsfall, Kalmar, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "union-co-oh": {
+  "id": "union-co-oh",
+  "modern_name": "Union County, Ohio, USA",
+  "lat": 40.3256,
+  "lon": -83.3677,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Allen Township, Union, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "usa": {
+  "id": "usa",
+  "modern_name": "United States",
+  "lat": 39.7837,
+  "lon": -100.4459,
+  "confidence": "country only",
+  "modern_country": "United States",
+  "recorded_names": [
+   "United States",
+   ",,, USA"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "ute-ia": {
+  "id": "ute-ia",
+  "modern_name": "Ute, Monona County, Iowa, USA",
+  "lat": 42.0504,
+  "lon": -95.7064,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Ute, Monona, Iowa, United States",
+   "Saint Clair Cemetery, Ute, Monona, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "valley-co-ne": {
+  "id": "valley-co-ne",
+  "modern_name": "Valley County, Nebraska, USA",
+  "lat": 41.5596,
+  "lon": -98.9805,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Liberty & Vinton Townships, Valley, Nebraska, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "vastraeneby": {
+  "id": "vastraeneby",
+  "modern_name": "Västra Eneby, Kinda, Sweden",
+  "lat": 58.01,
+  "lon": 15.7064,
+  "confidence": "exact town",
+  "modern_country": "Sweden",
+  "recorded_names": [
+   "Greverum, Vestra Eneby, Östergötland, Sweden",
+   "Västra Eneby, Östergötland, Sweden"
+  ],
+  "countries_at_time": [
+   "Sweden"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "victoria-il": {
+  "id": "victoria-il",
+  "modern_name": "Victoria, Knox County, Illinois, USA",
+  "lat": 41.0336,
+  "lon": -90.0985,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Victoria, Knox, Illinois, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "virginia": {
+  "id": "virginia",
+  "modern_name": "Virginia, USA",
+  "lat": 37.1232,
+  "lon": -78.4928,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Virginia, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "waldenbuch": {
+  "id": "waldenbuch",
+  "modern_name": "Waldenbuch, Germany",
+  "lat": 48.6374,
+  "lon": 9.1312,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Waldenbuch, Waldenbuch, Waldenbuch, Stuttgart, Württemberg, Deutschland",
+   "Waldenbuch, Wurtenburg, Baden, Germany",
+   "Waldenbuch, Waldenbuch, Stuttgart, Württemberg, Deutschland",
+   "Waldenbuch, Neckarkreis, Wuerttemberg, Germany",
+   "Waldenbuch, Stuttgart, Württemberg, Germany",
+   "Waldenbuch, Stuttgart, Württemberg, Deutschland"
+  ],
+  "countries_at_time": [
+   "Kingdom of Württemberg",
+   "Duchy of Württemberg (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "wallingford-ct": {
+  "id": "wallingford-ct",
+  "modern_name": "Wallingford, Connecticut, USA",
+  "lat": 41.4564,
+  "lon": -72.8239,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Wallingford, New Haven, Connecticut, United States",
+   "Wallingford, New Haven, Connecticut Colony, British Colonial America"
+  ],
+  "countries_at_time": [
+   "United States",
+   "British colonial America (Connecticut)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "wapello-co-ia": {
+  "id": "wapello-co-ia",
+  "modern_name": "Wapello County, Iowa, USA",
+  "lat": 41.0138,
+  "lon": -92.414,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Wapello, Iowa, United States",
+   "Wapello county, Wapello, Iowa, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "warren-co-oh": {
+  "id": "warren-co-oh",
+  "modern_name": "Warren County, Ohio, USA",
+  "lat": 39.4204,
+  "lon": -84.1809,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Union, Warren, Ohio, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "washington-co-ky": {
+  "id": "washington-co-ky",
+  "modern_name": "Washington County, Kentucky, USA",
+  "lat": 37.7311,
+  "lon": -85.175,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Washington, Kentucky, United States"
+  ],
+  "countries_at_time": [
+   "United States",
+   "United States (Kentucky was part of Virginia until 1792)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "washington-dc": {
+  "id": "washington-dc",
+  "modern_name": "Washington, District of Columbia, USA",
+  "lat": 38.8951,
+  "lon": -77.0364,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "District of Columbia, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "waterford-ie": {
+  "id": "waterford-ie",
+  "modern_name": "Waterford, Ireland",
+  "lat": 52.261,
+  "lon": -7.1119,
+  "confidence": "exact town",
+  "modern_country": "Ireland",
+  "recorded_names": [
+   "Waterford, County Waterford, Ireland"
+  ],
+  "countries_at_time": [
+   "Kingdom of Ireland"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "weil-schonbuch": {
+  "id": "weil-schonbuch",
+  "modern_name": "Weil im Schönbuch, Germany",
+  "lat": 48.6212,
+  "lon": 9.061,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Weil im Schönbuch, Böblingen, Württemberg, Deutschland",
+   "Weil im Schönbuch, DE-BW",
+   "Wiel im Schonbuch, Wurttemberg, Germany",
+   "Weil im Schönbuch, Oberamt Böblingen, Württemberg, Germany",
+   "Weil (im Schönbuch), Württemberg, Germany",
+   "Weil im Schoenbuch, Neckarkreis, Wuerttemberg, Germany",
+   "of WeilimSchoenbuch, Wuerttemberg, Germany",
+   "Weil im Schönbuch, Böblingen, Württemberg, Germany",
+   "Weil (im Schönbuch), Wuerttemberg, Germany"
+  ],
+  "countries_at_time": [
+   "Duchy of Württemberg (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "weilimdorf": {
+  "id": "weilimdorf",
+  "modern_name": "Weilimdorf, Stuttgart, Germany",
+  "lat": 48.8153,
+  "lon": 9.1124,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Weil im Dorf, Leonberg, Württemberg, Deutschland"
+  ],
+  "countries_at_time": [
+   "Duchy of Württemberg (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Recorded as Weil im Dorf (Leonberg); the family lived at Weil im Schönbuch, so this may be a mix-up of the two Weils"
+ },
+ "westjefferson-nc": {
+  "id": "westjefferson-nc",
+  "modern_name": "West Jefferson, North Carolina, USA",
+  "lat": 36.4037,
+  "lon": -81.4929,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "West Jefferson, Ashe, North Carolina, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "wethersfield-ct": {
+  "id": "wethersfield-ct",
+  "modern_name": "Wethersfield, Connecticut, USA",
+  "lat": 41.7143,
+  "lon": -72.6526,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Wethersfield, Hartford, Connecticut Colony, British Colonial America"
+  ],
+  "countries_at_time": [
+   "British colonial America (Connecticut)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "whately-ma": {
+  "id": "whately-ma",
+  "modern_name": "Whately, Massachusetts, USA",
+  "lat": 42.4399,
+  "lon": -72.6349,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Whately, Franklin, Massachusetts, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "wilkes-co-nc": {
+  "id": "wilkes-co-nc",
+  "modern_name": "Wilkes County, North Carolina, USA",
+  "lat": 36.1998,
+  "lon": -81.1341,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Morgan, Wilkes, North Carolina, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "williamsburg-ma": {
+  "id": "williamsburg-ma",
+  "modern_name": "Williamsburg, Massachusetts, USA",
+  "lat": 42.3926,
+  "lon": -72.7302,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Williamsburg, Hampshire, Massachusetts Bay Colony, British Colonial America",
+   "Williamsburg"
+  ],
+  "countries_at_time": [
+   "British colonial America (Massachusetts)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "willowsprings-mo": {
+  "id": "willowsprings-mo",
+  "modern_name": "Willow Springs, Howell County, Missouri, USA",
+  "lat": 36.9923,
+  "lon": -91.9699,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Willow Springs, Howell, Missouri, United States",
+   "Willow Springs City Cemetery, Willow Springs, Howell, Missouri, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "wittlingen": {
+  "id": "wittlingen",
+  "modern_name": "Wittlingen, Bad Urach, Germany",
+  "lat": 48.4681,
+  "lon": 9.4428,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Wittlingen, Wurttemberg, Germany"
+  ],
+  "countries_at_time": [
+   "Duchy of Württemberg (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": "Two places are called Wittlingen; the Württemberg one (near Bad Urach) is used because the record says Württemberg"
+ },
+ "woolwich-nj": {
+  "id": "woolwich-nj",
+  "modern_name": "Woolwich Township, Gloucester County, New Jersey, USA",
+  "lat": 39.7382,
+  "lon": -75.3254,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Woolwich Township, Gloucester, Colony of New Jersey, British Colonial America"
+  ],
+  "countries_at_time": [
+   "British colonial America (New Jersey)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "worcester-ma": {
+  "id": "worcester-ma",
+  "modern_name": "Worcester, Massachusetts, USA",
+  "lat": 42.2626,
+  "lon": -71.8019,
+  "confidence": "exact town",
+  "modern_country": "United States",
+  "recorded_names": [
+   "Worcester, Worcester, Massachusetts, United States"
+  ],
+  "countries_at_time": [
+   "United States"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "wossingen": {
+  "id": "wossingen",
+  "modern_name": "Wössingen, Walzbachtal, Germany",
+  "lat": 49.0109,
+  "lon": 8.6104,
+  "confidence": "exact town",
+  "modern_country": "Germany",
+  "recorded_names": [
+   "Oberwoessingen, Karlsruhe, Baden, Germany",
+   "Ober-Wössingen, Karlsruhe, Baden, Germany",
+   "Wössingen, Bezirksamt Bretten, Karlsruhe, Baden, German Empire",
+   "Wössingen, Bretten, Baden, Deutschland"
+  ],
+  "countries_at_time": [
+   "Margraviate of Baden (Holy Roman Empire)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ },
+ "york-co-pa": {
+  "id": "york-co-pa",
+  "modern_name": "York County, Pennsylvania, USA",
+  "lat": 39.9735,
+  "lon": -76.7425,
+  "confidence": "county or region",
+  "modern_country": "United States",
+  "recorded_names": [
+   "York, Pennsylvania, United States",
+   "York, Pennsylvania, British Colonial America"
+  ],
+  "countries_at_time": [
+   "United States",
+   "British colonial America (Pennsylvania)"
+  ],
+  "source": "OpenStreetMap Nominatim",
+  "note": null
+ }
+}

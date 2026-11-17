@@ -1,0 +1,223 @@
+# key | level | polity | Nominatim query (blank = do not geocode) | match patterns (any substring, ';'-separated) | note
+# Order matters: the first row whose pattern occurs in the recorded place string wins.
+# level: town = exact town/parish; county = county or district; region = state/province; country; none = not a place / unresolved
+# Rows are grouped: special cases first, then towns, counties, regions, countries, then "too vague" rows.
+skip|none|||Same House;Same Place;Married;Separated;Single;about 80 years;about 82 years;Held lpromissory;36th Iowa Infantry|Not a place (text FamilySearch stored in the place field)
+skip2|none|||82501263;Memorial #;Tree entry:;Washington, United States|Not a place, or too ambiguous to place (text stored in the place field)
+hitchcock-mi|none|us||HItchcock, Antrim, Michigan|Recorded as Hitchcock, Antrim, Michigan, but no such town is known and the family lived in Hitchcock County, Nebraska; left unplaced
+fairfield-miami|region|us|Ohio, USA|Fairfield, Miami, Ohio|Recorded as "Fairfield, Miami, Ohio"; the family lived in Fairfield County, so the county is uncertain and only the state is mapped
+nodaway|region|us-ia|Iowa, USA|Nodaway Co, Iowa|Recorded as "Nodaway Co, Iowa"; Nodaway County is in Missouri, so only the state is mapped
+dodge-co-ne|county|us-ne|Dodge County, Nebraska, USA|Dixon County, Dodge County|Draft-board area covering several counties; mapped to Dodge County, where he lived
+arapahoe-co|county|us|Arapahoe County, Colorado, USA|Arapahoe, Colorado|
+breitenstein|town|de-wurtt|Breitenstein, Weil im Schönbuch, Germany|Breitenstein|
+canaan-ct|town|us|Canaan, Litchfield County, Connecticut, USA|Canaan, Litchfield;Caanan, Litchfield;Falls Village|
+newmilford-ct|town|us|New Milford, Connecticut, USA|New Milford|
+wallingford-ct|town|us|Wallingford, Connecticut, USA|Wallingford|
+burlington-ct|town|us|Burlington, Hartford County, Connecticut, USA|Burlington, Hartford;Burlington, Burlington|
+berlin-ct|town|us|Berlin, Hartford County, Connecticut, USA|Berlin, Hartford;Kensington, Farmington|Kensington is a village in the town of Berlin
+bristol-ct|town|us|Bristol, Connecticut, USA|Bristol, Hartford|
+easthaddam-ct|town|us|East Haddam, Connecticut, USA|East Haddam|
+newhaven-ct|town|us|New Haven, Connecticut, USA|New Haven, New Haven|
+wethersfield-ct|town|us|Wethersfield, Connecticut, USA|Wethersfield|
+ashfield-ma|town|us|Ashfield, Massachusetts, USA|Ashfield|
+whately-ma|town|us|Whately, Massachusetts, USA|Whately|
+williamsburg-ma|town|us|Williamsburg, Massachusetts, USA|Williamsburg|
+kralltown-pa|town|us|Kralltown, York County, Pennsylvania, USA|Kralltown|
+shrewsbury-nj|town|us|Shrewsbury, Monmouth County, New Jersey, USA|Shrewsbury|
+piscataway-nj|town|us|Piscataway, New Jersey, USA|Piscataway|
+woolwich-nj|town|us|Woolwich Township, Gloucester County, New Jersey, USA|Woolwich|
+westjefferson-nc|town|us|West Jefferson, North Carolina, USA|West Jefferson|
+sparta-nc|town|us|Sparta, Alleghany County, North Carolina, USA|Sparta, Alleghany|
+salem-wv|town|us|Salem, Harrison County, West Virginia, USA|Salem, Harrison|Recorded as Virginia; Harrison County has been in West Virginia since 1863
+newamsterdam-in|town|us|New Amsterdam, Harrison County, Indiana, USA|New Amsterdam|
+leopold-in|town|us|Leopold, Perry County, Indiana, USA|Leopold|
+eldon-ia|town|us-ia|Eldon, Wapello County, Iowa, USA|Eldon|
+ute-ia|town|us-ia|Ute, Monona County, Iowa, USA|Ute, Monona|
+desmoines-ia|town|us-ia|Des Moines, Iowa, USA|Des Moines|
+pleasanthill-ia|town|us-ia|Pleasant Hill, Polk County, Iowa, USA|Pleasant Hill, Polk;Oakwood Cemetery,Polk|
+albia-ia|town|us-ia|Albia, Monroe County, Iowa, USA|Albia|
+cincinnati-oh|town|us|Cincinnati, Ohio, USA|Cincinnati|
+mesopotamia-oh|town|us|Mesopotamia, Trumbull County, Ohio, USA|Mesopotamia|
+bristolville-oh|town|us|Bristolville, Trumbull County, Ohio, USA|Bristolville|
+fortmeigs-oh|town|us|Perrysburg, Wood County, Ohio, USA|Fort Meigs|Fort Meigs stood at present-day Perrysburg
+steuben-oh|town|us|Steuben, Huron County, Ohio, USA|Steuben, Huron|
+greenfield-oh|town|us|Greenfield Township, Huron County, Ohio, USA|Greenfield Twp, Huron|
+norwalk-oh|town|us|Norwalk, Huron County, Ohio, USA|Norwalk, Huron|
+scipio-ny|town|us|Scipio, Cayuga County, New York, USA|Scipio|
+aurora-ny|town|us|Aurora, Cayuga County, New York, USA|Aurora, Cayuga|Recorded as "Prob. Aurora"
+gamleby|town|se|Gamleby, Västervik, Sweden|Gamleby|
+tornsfall|town|se|Törnsfall, Västervik, Sweden|Törnsfall|
+odensvi|town|se|Odensvi, Västervik, Sweden|Odensvi|
+sodravi|town|se|Södra Vi, Vimmerby, Sweden|Södra Vi|
+vastraeneby|town|se|Västra Eneby, Kinda, Sweden|Västra Eneby;Vestra Eneby|
+horn-se|town|se|Horn, Kinda, Sweden|Horn, Östergötland|
+tidersrum|town|se|Tidersrum, Kinda, Sweden|Tidersrum|
+durbheim|town|de-spaichingen|Dürbheim, Germany|Dürbheim|
+dreifaltigkeitsberg|town|de-spaichingen|Dreifaltigkeitsberg, Spaichingen, Germany|Dreifaltigkeitsb;Driefaltigkeitsb|Recorded as "Dreifaltigkeitsb"; read as the Dreifaltigkeitsberg pilgrimage church above Spaichingen
+weilimdorf|town|de-wurtt|Weilimdorf, Stuttgart, Germany|Weil im Dorf|Recorded as Weil im Dorf (Leonberg); the family lived at Weil im Schönbuch, so this may be a mix-up of the two Weils
+weil-schonbuch|town|de-wurtt|Weil im Schönbuch, Germany|Weil im Sch;Weil (im Sch;Wiel im Sch;WeilimSch;Weilimsch|
+hagelloch|town|de-wurtt|Hagelloch, Tübingen, Germany|Hagelloch|
+stuttgart|town|de-wurtt|Stuttgart, Germany|Stuttgart, Wurtenburg|
+wittlingen|town|de-wurtt|Wittlingen, Bad Urach, Germany|Wittlingen|Two places are called Wittlingen; the Württemberg one (near Bad Urach) is used because the record says Württemberg
+gobrichen|town|de-baden|Göbrichen, Neulingen, Germany|Göbrichen|
+wossingen|town|de-baden|Wössingen, Walzbachtal, Germany|Wössingen;Woessingen;woessingen|
+auerbach-baden|town|de-baden|Auerbach, Karlsbad, Germany|Ober-Auerbach;Oberauerbach|Read as Auerbach near Langensteinbach (now part of Karlsbad)
+ruppurr|town|de-baden|Rüppurr, Karlsruhe, Germany|Rüppurr;Rueppur|
+karlsruhe|town|de-baden|Karlsruhe, Germany|Karlsruhe, Baden, Deutschland|
+waterford-ie|town|ie|Waterford, Ireland|Waterford|
+elkhorn-ne|town|us-ne|Elkhorn, Douglas County, Nebraska, USA|Elkhorn|
+gretna-ne|town|us-ne|Gretna, Sarpy County, Nebraska, USA|Gretna, Sarpy|
+omaha-ne|town|us-ne|Omaha, Nebraska, USA|Omaha;Benson Election Precinct, Douglas|
+fremont-ne|town|us-ne|Fremont, Dodge County, Nebraska, USA|Fremont|
+lincoln-ne|town|us-ne|Lincoln, Nebraska, USA|Lincoln Ward;Lincoln City;Lincoln, Lancaster|
+ceresco-ne|town|us-ne|Ceresco, Saunders County, Nebraska, USA|Ceresco|
+cedarbluffs-ne|town|us-ne|Cedar Bluffs, Saunders County, Nebraska, USA|Cedar Bluffs|
+shickley-ne|town|us-ne|Shickley, Fillmore County, Nebraska, USA|Shickley|
+ord-ne|town|us-ne|Ord, Valley County, Nebraska, USA|Ord, Valley;Ord Ward;Ord Cemetery|
+northloup-ne|town|us-ne|North Loup, Valley County, Nebraska, USA|North Loup|
+comstock-ne|town|us-ne|Comstock, Custer County, Nebraska, USA|Comstock|
+haigler-ne|town|us-ne|Haigler, Dundy County, Nebraska, USA|Haigler|
+max-ne|town|us-ne|Max, Dundy County, Nebraska, USA|Max, Dundy|
+stratton-ne|town|us-ne|Stratton, Hitchcock County, Nebraska, USA|Stratton|
+mccook-ne|town|us-ne|McCook, Nebraska, USA|McCook|
+alliance-ne|town|us-ne|Alliance, Box Butte County, Nebraska, USA|Alliance|
+arapahoe-ne|town|us-ne|Arapahoe, Furnas County, Nebraska, USA|Arapahoe|
+beavercity-ne|town|us-ne|Beaver City, Furnas County, Nebraska, USA|Beaver City|
+holbrook-ne|town|us-ne|Holbrook, Furnas County, Nebraska, USA|Holbrook|
+imperial-ne|town|us-ne|Imperial, Chase County, Nebraska, USA|Imperial, Chase|
+glenwood-ia|town|us-ia|Glenwood, Mills County, Iowa, USA|Glenwood|
+clinton-ia|town|us-ia|Clinton, Clinton County, Iowa, USA|Clinton, Clinton|
+councilbluffs-ia|town|us-ia|Council Bluffs, Iowa, USA|Council Bluffs|
+keokuk-ia|town|us-ia|Keokuk, Lee County, Iowa, USA|Keokuk|
+moravia-ia|town|us-ia|Moravia, Appanoose County, Iowa, USA|Moravia|
+osage-ia|town|us-ia|Osage, Mitchell County, Iowa, USA|Osage|
+bellevue-ia|town|us-ia|Bellevue, Jackson County, Iowa, USA|Bellevue|
+lamotte-ia|town|us-ia|La Motte, Jackson County, Iowa, USA|La Motte;LaMotte|
+shambaugh-ia|town|us-ia|Shambaugh, Page County, Iowa, USA|Shambaugh|
+stanton-ia|town|us-ia|Stanton, Montgomery County, Iowa, USA|Stanton, Montgomery|
+galesburg-il|town|us|Galesburg, Knox County, Illinois, USA|Galesburg|
+victoria-il|town|us|Victoria, Knox County, Illinois, USA|Victoria, Knox|
+kaneville-il|town|us|Kaneville, Kane County, Illinois, USA|Kaneville|
+allegan-mi|town|us-mi|Allegan, Allegan County, Michigan, USA|Allegan, Allegan|
+middlefield-oh|town|us|Middlefield, Geauga County, Ohio, USA|Middlefield|
+stevenspoint-wi|town|us-wi|Stevens Point, Wisconsin, USA|Stevens Point|
+sheridan-wy|town|us|Sheridan, Wyoming, USA|Sheridan, Wyoming|
+stlouis-mo|town|us|St. Louis, Missouri, USA|St Louis|
+willowsprings-mo|town|us|Willow Springs, Howell County, Missouri, USA|Willow Springs|
+newburgh-ny|town|us|Newburgh, Orange County, New York, USA|Newburgh|
+nyc-ny|town|us|New York City, New York, USA|New York City|
+littlevalley-ny|town|us|Little Valley, Cattaraugus County, New York, USA|Little Valley|
+newalbion-ny|town|us|New Albion, Cattaraugus County, New York, USA|New Albion|
+ellery-ny|town|us|Ellery, Chautauqua County, New York, USA|Ellery|
+clymer-ny|town|us|Clymer, Chautauqua County, New York, USA|Clymer|
+worcester-ma|town|us|Worcester, Massachusetts, USA|Worcester|
+washington-dc|town|us|Washington, District of Columbia, USA|District of Columbia|
+mobile-al|town|us|Mobile, Alabama, USA|Mobile|
+losangeles-ca|town|us|Los Angeles, California, USA|Los Angeles|
+manteca-ca|town|us|Manteca, San Joaquin County, California, USA|Manteca|
+sanjoaquin-ca|town|us|San Joaquin, Fresno County, California, USA|San Joaquin, Fresno|
+nordodal|town|no|Nord-Odal, Norway|Nord-Odal;N-Odal;Sand, Hedmark|Farms are mapped to the parish (Nord-Odal)
+sorodal|town|no|Sør-Odal, Norway|Sør-Odal;Sor-Odal;Sor Odal;S-Odal;Sør Odal;Strøm (Odalen);Strøm, Hedmark;Strøm, Hedemarkens;Strom,Hedmark;Skarnes;Odalen, Hedmark|Farms and churches are mapped to the parish (Sør-Odal, formerly Strøm)
+huskvarna|town|se|Huskvarna, Sweden|Huskvarna|
+hakarp|town|se|Hakarp, Jönköping, Sweden|Hakarp|
+kisa|town|se|Kisa, Östergötland, Sweden|Kisa|
+tjarstad|town|se|Tjärstad, Kinda, Sweden|Tjärstad|
+hofen|town|de-spaichingen|Hofen, Spaichingen, Germany|Hofen, Spaichingen|
+spaichingen|town|de-spaichingen|Spaichingen, Germany|Spaichingen|
+steinenbronn|town|de-wurtt|Steinenbronn, Germany|Steinenbronn|
+waldenbuch|town|de-wurtt|Waldenbuch, Germany|Waldenbuch|
+langensteinbach|town|de-baden|Langensteinbach, Karlsbad, Germany|Langensteinbach|
+spielberg|town|de-baden|Spielberg, Karlsbad, Germany|Spielberg|
+milazzo|town|it-sicily|Milazzo, Sicily, Italy|Milazzo|
+corleone|town|it-sicily|Corleone, Sicily, Italy|Corleone|
+dublin|town|ie|Dublin, Ireland|Dublin|
+cairncastle|town|ie-north|Cairncastle, County Antrim, Northern Ireland|Carncastle|
+rochdale|town|uk|Rochdale, England|Rochdale|
+york-co-pa|county|us|York County, Pennsylvania, USA|York, Pennsylvania|
+adams-co-pa|county|us|Adams County, Pennsylvania, USA|Adams, Pennsylvania|
+gloucester-co-nj|county|us|Gloucester County, New Jersey, USA|Gloucester, Gloucester, New Jersey|Recorded as "Gloucester, Gloucester"; mapped to the county
+middlesex-co-nj|county|us|Middlesex County, New Jersey, USA|Middlesex, New Jersey|
+ashe-co-nc|county|us|Ashe County, North Carolina, USA|Ashe, North Carolina|
+wilkes-co-nc|county|us|Wilkes County, North Carolina, USA|Wilkes, North Carolina|
+caswell-co-nc|county|us|Caswell County, North Carolina, USA|Caswell, North Carolina|
+augusta-co-va|county|us|Augusta County, Virginia, USA|Augusta, Virginia|
+lincoln-co-ky|county|us|Lincoln County, Kentucky, USA|Lincoln, Virginia|Recorded as Lincoln (County), Virginia in 1788; that county became part of Kentucky in 1792
+adair-co-ky|county|us|Adair County, Kentucky, USA|Adair, Kentucky|
+breckinridge-co-ky|county|us|Breckinridge County, Kentucky, USA|Breckinridge, Kentucky|
+hardin-co-ky|county|us|Hardin County, Kentucky, USA|Hardin, Kentucky|
+logan-co-ky|county|us|Logan County, Kentucky, USA|Logan, Kentucky|
+washington-co-ky|county|us|Washington County, Kentucky, USA|Washington, Kentucky|
+wapello-co-ia|county|us-ia|Wapello County, Iowa, USA|Wapello|
+monona-co-ia|county|us-ia|Monona County, Iowa, USA|Monona, Iowa|
+davis-co-ia|county|us-ia|Davis County, Iowa, USA|Davis, Iowa|
+warren-co-oh|county|us|Warren County, Ohio, USA|Warren, Ohio|
+douglas-co-ne|county|us-ne|Douglas County, Nebraska, USA|Douglas, Nebraska;Douglas Election Precinct;Chicago, Douglas, Nebraska;Douglas County, Nebraska|
+sarpy-co-ne|county|us-ne|Sarpy County, Nebraska, USA|Sarpy, Nebraska|
+lancaster-co-ne|county|us-ne|Lancaster County, Nebraska, USA|Rock Creek;Lancaster, Nebraska|
+saunders-co-ne|county|us-ne|Saunders County, Nebraska, USA|Saunders, Nebraska|
+fillmore-co-ne|county|us-ne|Fillmore County, Nebraska, USA|Fillmore, Nebraska|
+valley-co-ne|county|us-ne|Valley County, Nebraska, USA|Valley, Nebraska|
+dundy-co-ne|county|us-ne|Dundy County, Nebraska, USA|Dundy, Nebraska|
+frontier-co-ne|county|us-ne|Frontier County, Nebraska, USA|Frontier, Nebraska|
+otoe-co-ne|county|us-ne|Otoe County, Nebraska, USA|Otoe, Nebraska|
+gosper-co-ne|county|us-ne|Gosper County, Nebraska, USA|Gosper, Nebraska|
+mitchell-co-ia|county|us-ia|Mitchell County, Iowa, USA|Mitchell, Iowa|
+chickasaw-co-ia|county|us-ia|Chickasaw County, Iowa, USA|Chickasaw, Iowa|
+jackson-co-ia|county|us-ia|Jackson County, Iowa, USA|Jackson, Iowa;Jackson County, Iowa|
+page-co-ia|county|us-ia|Page County, Iowa, USA|Page, Iowa|
+appanoose-co-ia|county|us-ia|Appanoose County, Iowa, USA|Appanoose, Iowa|
+monroe-co-ia|county|us-ia|Monroe County, Iowa, USA|Monroe, Iowa|
+madison-co-ia|county|us-ia|Madison County, Iowa, USA|Madison, Iowa|
+polk-co-ia|county|us-ia|Polk County, Iowa, USA|Polk, Iowa;Polk County, Iowa|
+montgomery-co-ia|county|us-ia|Montgomery County, Iowa, USA|Montgomery, Iowa|
+pottawattamie-co-ia|county|us-ia|Pottawattamie County, Iowa, USA|Pottawattamie, Iowa|
+iowa-co-ia|county|us-ia|Iowa County, Iowa, USA|Iowa, Iowa, United States|
+knox-co-il|county|us|Knox County, Illinois, USA|Knox, Illinois|
+lasalle-co-il|county|us|LaSalle County, Illinois, USA|LaSalle, Illinois|
+allegan-co-mi|county|us-mi|Allegan County, Michigan, USA|Allegan, Michigan|
+geauga-co-oh|county|us|Geauga County, Ohio, USA|Geauga, Ohio|
+allen-co-oh|county|us|Allen County, Ohio, USA|Bath, Allen, Ohio;Allen, Ohio|
+union-co-oh|county|us|Union County, Ohio, USA|Union, Ohio|
+hocking-co-oh|county|us|Hocking County, Ohio, USA|Hocking, Ohio|
+fairfield-co-oh|county|us|Fairfield County, Ohio, USA|Fairfield, Ohio|
+perry-co-oh|county|us|Perry County, Ohio, USA|Perry, Ohio|
+adams-co-in|county|us|Adams County, Indiana, USA|Adams, Indiana|
+perry-co-in|county|us|Perry County, Indiana, USA|Perry, Indiana|
+spencer-co-in|county|us|Spencer County, Indiana, USA|Spencer, Indiana|
+shelby-co-in|county|us|Shelby County, Indiana, USA|Shelby, Indiana|
+jay-co-in|county|us|Jay County, Indiana, USA|Jay, Indiana|
+madison-co-ny|county|us|Madison County, New York, USA|Madison, New York|
+montgomery-co-md|county|us|Montgomery County, Maryland, USA|Montgomery, Maryland|
+cumberland-co-pa|county|us|Cumberland County, Pennsylvania, USA|Cumberland, Pennsylvania|
+grayson-co-va|county|us|Grayson County, Virginia, USA|Grayson, Virginia|
+nordodal-farm|county|no|Nord-Odal, Norway|Trobraaten;Frøbraaten;Trosei;Trøbraaten|Farm name only; placed in Nord-Odal parish because the family's other records are there
+jonkoping|county|se|Jönköpings län, Sweden|Jönköping, Sweden|
+tipperary|county|ie|County Tipperary, Ireland|Tipperary|
+connecticut|region|us|Connecticut, USA|Connecticut, United States|
+massachusetts|region|us|Massachusetts, USA|Massachusetts, United States|
+maine|region|us|Maine, USA|Maine, United States|
+pennsylvania|region|us|Pennsylvania, USA|Pennsylvania, United States|
+virginia|region|us|Virginia, USA|Virginia, United States|
+kentucky|region|us|Kentucky, USA|Kentucky, United States|
+indiana|region|us|Indiana, USA|Indiana, United States|
+longisland-ny|region|us|Long Island, New York, USA|Long Island|
+nebraska|region|us-ne|Nebraska, USA|Nebraska, United States;Nebraska Territory|
+iowa|region|us-ia|Iowa, USA|Iowa, United States|
+illinois|region|us|Illinois, USA|Illinois, United States|
+michigan|region|us-mi|Michigan, USA|Michigan, United States|
+ohio|region|us|Ohio, USA|Ohio, United States|
+newyork|region|us|New York State, USA|New York, United States|
+novascotia|region|bna|Nova Scotia, Canada|Nova Scotia|
+baden|region|de-baden|Baden-Württemberg, Germany|Baden, Germany;Baden, Holy Roman Empire|Recorded only as "Baden"; mapped to the modern state
+bavaria|region|de-other|Bavaria, Germany|Bavaria;Bayern|Recorded as Bavaria, which conflicts with the person's other records in Württemberg
+sicily|region|it-sicily|Sicily, Italy|Sicily|
+england|country|uk|England, United Kingdom|England|
+france|country|fr|France|France|
+canada|country|bna|Canada|Canada|
+usa|country|us|United States|,,, USA;United States|
+sweden|country|se|Sweden|Sweden|
+germany|country|de-other|Germany|Germany|
+italy|country|it-sicily|Italy|Italy|
+ireland|country|ie|Ireland|Ireland|
+bca|none|us||British Colonial America|Recorded only as "British Colonial America"; too vague to place
+indiana-bca|none|us||Indiana, British Colonial America|Recorded as "Indiana, British Colonial America" for a 1774 birth, which is doubtful; left unplaced

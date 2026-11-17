@@ -1,0 +1,3961 @@
+{
+ "generated": "2026-11-16",
+ "how_to_read": "Event summaries are general history with sources. Notes on people say only what the family tree records; \"may explain\" marks a suggestion, not a finding.",
+ "events": [
+  {
+   "id": "no-1814",
+   "kind": "war and borders",
+   "title": "Norway passes from Denmark to a union with Sweden",
+   "years": [
+    1807,
+    1814
+   ],
+   "regions": [
+    "odalen"
+   ],
+   "summary": "During the Napoleonic Wars Norway, then ruled from Denmark, was cut off by a British naval blockade. In January 1814 the Treaty of Kiel made Denmark give Norway up to the King of Sweden. Norwegians wrote their own constitution that May, and by the end of the year the country was in a union with Sweden that lasted until 1905.",
+   "sources": [
+    {
+     "title": "Treaty of Kiel",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/event/Treaty-of-Kiel",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    },
+    {
+     "title": "Kingdom of Norway (1814)",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Norway_in_1814",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "nordodal",
+    "nordodal-farm",
+    "sorodal"
+   ],
+   "region_labels": [
+    "Odalen (Nord-Odal and Sør-Odal), Norway"
+   ]
+  },
+  {
+   "id": "no-emigration",
+   "kind": "emigration",
+   "title": "The first great wave of Norwegian emigration",
+   "years": [
+    1866,
+    1873
+   ],
+   "regions": [
+    "odalen"
+   ],
+   "summary": "Norwegians had been leaving for America in small numbers since 1825. Emigration became a mass movement in the mid-1860s: the first big wave ran from 1866 to 1873, when about 111,000 people left.",
+   "sources": [
+    {
+     "title": "Emigration from Norway, 1830-1920",
+     "publisher": "nordics.info, Aarhus University",
+     "url": "https://nordics.info/show/artikel/emigration-from-norway-1830-1920",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    },
+    {
+     "title": "The connection between Norway and North America",
+     "publisher": "Vestnorsk utvandringssenter (West Norway Emigration Centre), Museum Hordaland",
+     "url": "https://muho.no/vestnorskutvandringssenter/en/the-connection-between-norway-and-north-america",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "nordodal",
+    "nordodal-farm",
+    "sorodal"
+   ],
+   "region_labels": [
+    "Odalen (Nord-Odal and Sør-Odal), Norway"
+   ]
+  },
+  {
+   "id": "se-kisa-1845",
+   "kind": "emigration",
+   "title": "Peter Cassel leads the first emigrant group out of Kisa",
+   "years": [
+    1845,
+    1860
+   ],
+   "regions": [
+    "kinda"
+   ],
+   "summary": "In 1845 Peter Cassel, a miller and farmer from Kisa, led a group of local farm families to Iowa, where they founded the New Sweden settlement. It was the first Swedish settlement in Iowa, and Cassel's letters home started a lasting tradition of emigration from Kisa and the parishes around it.",
+   "sources": [
+    {
+     "title": "Peter Cassel and Iowa's New Sweden",
+     "publisher": "Swedish-American Historical Society",
+     "url": "https://www.swedishamericanhist.org/?p=94",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    },
+    {
+     "title": "First Swedish emigrant farmer",
+     "publisher": "Nordstjernan (Swedish-American newspaper)",
+     "url": "https://nordstjernan.com/news/emigration/5276",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "horn-se",
+    "kisa",
+    "tidersrum",
+    "tjarstad",
+    "vastraeneby"
+   ],
+   "region_labels": [
+    "Kisa and the neighbouring parishes, Östergötland, Sweden"
+   ]
+  },
+  {
+   "id": "se-famine",
+   "kind": "famine",
+   "title": "Sweden's last famine",
+   "years": [
+    1867,
+    1869
+   ],
+   "regions": [
+    "sweden"
+   ],
+   "summary": "Cold weather, drought and failed harvests brought famine to Sweden in 1867-1869, the last famine in the country. It is counted among the causes of the great rush of Swedish emigration to the United States that followed.",
+   "sources": [
+    {
+     "title": "Swedish famine of 1867-1869",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Swedish_famine_of_1867%E2%80%931869",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "gamleby",
+    "hakarp",
+    "horn-se",
+    "huskvarna",
+    "jonkoping",
+    "kisa",
+    "odensvi",
+    "sodravi",
+    "sweden",
+    "tidersrum",
+    "tjarstad",
+    "tornsfall",
+    "vastraeneby"
+   ],
+   "region_labels": [
+    "Sweden"
+   ]
+  },
+  {
+   "id": "de-spaichingen-1805",
+   "kind": "war and borders",
+   "title": "Spaichingen under Austrian rule, then handed to Württemberg",
+   "years": [
+    1690,
+    1806
+   ],
+   "regions": [
+    "spaichingen"
+   ],
+   "summary": "Spaichingen belonged to the County of Hohenberg, which was sold to Austria in 1381. For more than 400 years its people were subjects of the Habsburgs. After Napoleon defeated Austria, the Peace of Pressburg handed Hohenberg to Württemberg, Napoleon's ally, and Spaichingen became the seat of a Württemberg district in 1806. Families did not move; the border moved over them.",
+   "sources": [
+    {
+     "title": "Die Grafschaft Hohenberg wird 1806 württembergisch (article in Schwäbische Heimat)",
+     "publisher": "Württembergische Landesbibliothek Stuttgart, journal archive",
+     "url": "https://journals.wlb-stuttgart.de/index.php/sh/article/download/15040/15074/29101",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    },
+    {
+     "title": "Spaichingen kann 400 Jahre Marktrecht feiern",
+     "publisher": "Schwäbische Zeitung",
+     "url": "https://www.schwaebische.de/regional/tuttlingen/spaichingen/spaichingen-kann-400-jahre-marktrecht-feiern-1286440",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "dreifaltigkeitsberg",
+    "durbheim",
+    "hofen",
+    "spaichingen"
+   ],
+   "region_labels": [
+    "Spaichingen and Hofen, south-west Germany"
+   ]
+  },
+  {
+   "id": "de-1816",
+   "kind": "famine",
+   "title": "The \"year without a summer\" in south-west Germany",
+   "years": [
+    1816,
+    1817
+   ],
+   "regions": [
+    "sw_germany"
+   ],
+   "summary": "A volcanic eruption in Indonesia in 1815 cooled the weather across the northern hemisphere. In 1816 the harvest failed in south-west Germany; Württemberg and Baden, already poor and worn down by the Napoleonic wars, were hit especially hard. In Württemberg deaths outnumbered births in 1816-17, and large numbers of people emigrated.",
+   "sources": [
+    {
+     "title": "The Year Without a Summer: how Europe descended into climate chaos",
+     "publisher": "Deutsches Historisches Museum, Berlin",
+     "url": "https://www.dhm.de/blog/?p=399",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    },
+    {
+     "title": "Freiburg researchers publish study into emigration from Southern Germany in the 19th century",
+     "publisher": "University of Freiburg press release (idw)",
+     "url": "https://idw-online.de/en/news684853",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "auerbach-baden",
+    "baden",
+    "bavaria",
+    "breitenstein",
+    "dreifaltigkeitsberg",
+    "durbheim",
+    "germany",
+    "gobrichen",
+    "hagelloch",
+    "hofen",
+    "karlsruhe",
+    "langensteinbach",
+    "ruppurr",
+    "spaichingen",
+    "spielberg",
+    "steinenbronn",
+    "stuttgart",
+    "waldenbuch",
+    "weil-schonbuch",
+    "weilimdorf",
+    "wittlingen",
+    "wossingen"
+   ],
+   "region_labels": [
+    "Württemberg and Baden, south-west Germany"
+   ]
+  },
+  {
+   "id": "de-emigration",
+   "kind": "emigration",
+   "title": "Mass emigration from Baden and Württemberg",
+   "years": [
+    1816,
+    1890
+   ],
+   "regions": [
+    "sw_germany"
+   ],
+   "summary": "More than five million Germans moved to North America in the 19th century. A University of Freiburg study of the region that is now Baden-Württemberg found emigration peaks after bad harvests in 1816-17 and 1846, and the largest wave of all between 1850 and 1855. In hard years the Baden authorities even paid the poorest people to leave.",
+   "sources": [
+    {
+     "title": "Freiburg researchers publish study into emigration from Southern Germany in the 19th century",
+     "publisher": "University of Freiburg press release (idw)",
+     "url": "https://idw-online.de/en/news684853",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    },
+    {
+     "title": "Climate changes triggered immigration to America in the 19th century",
+     "publisher": "European Geosciences Union press release",
+     "url": "https://egu.eu/7LZAF4",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "auerbach-baden",
+    "baden",
+    "bavaria",
+    "breitenstein",
+    "dreifaltigkeitsberg",
+    "durbheim",
+    "germany",
+    "gobrichen",
+    "hagelloch",
+    "hofen",
+    "karlsruhe",
+    "langensteinbach",
+    "ruppurr",
+    "spaichingen",
+    "spielberg",
+    "steinenbronn",
+    "stuttgart",
+    "waldenbuch",
+    "weil-schonbuch",
+    "weilimdorf",
+    "wittlingen",
+    "wossingen"
+   ],
+   "region_labels": [
+    "Württemberg and Baden, south-west Germany"
+   ]
+  },
+  {
+   "id": "de-1848",
+   "kind": "war and borders",
+   "title": "Revolution in Baden",
+   "years": [
+    1848,
+    1849
+   ],
+   "regions": [
+    "baden"
+   ],
+   "summary": "Revolts against Europe's monarchies spread across the German states in 1848. In Baden the uprising was put down by the Prussian army in 1849.",
+   "sources": [
+    {
+     "title": "Revolutions of 1848",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/event/Revolutions-of-1848",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "auerbach-baden",
+    "baden",
+    "gobrichen",
+    "karlsruhe",
+    "langensteinbach",
+    "ruppurr",
+    "spielberg",
+    "wossingen"
+   ],
+   "region_labels": [
+    "Baden (villages around Karlsruhe and Pforzheim)"
+   ]
+  },
+  {
+   "id": "it-1860",
+   "kind": "war and borders",
+   "title": "Garibaldi takes Sicily; the Battle of Milazzo",
+   "years": [
+    1860,
+    1861
+   ],
+   "regions": [
+    "sicily"
+   ],
+   "summary": "In 1860 Giuseppe Garibaldi and his volunteers landed in Sicily, then part of the Bourbon Kingdom of the Two Sicilies. After taking Palermo they won control of almost the whole island at the Battle of Milazzo on 20 July. A vote that October joined the south to what became the Kingdom of Italy.",
+   "sources": [
+    {
+     "title": "Expedition of the Thousand",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/event/Expedition-of-the-Thousand",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "corleone",
+    "italy",
+    "milazzo",
+    "sicily"
+   ],
+   "region_labels": [
+    "Sicily"
+   ]
+  },
+  {
+   "id": "it-emigration",
+   "kind": "emigration",
+   "title": "The great emigration from southern Italy and Sicily",
+   "years": [
+    1880,
+    1920
+   ],
+   "regions": [
+    "sicily"
+   ],
+   "summary": "More than four million Italians entered the United States between 1880 and 1920. Most were landless country people from the south, including Sicily, driven by poverty and the lack of work at home.",
+   "sources": [
+    {
+     "title": "Italians (chapter 8 of Exploring American Identities)",
+     "publisher": "Utah Education Network open textbook",
+     "url": "https://uen.pressbooks.pub/exploringamericanidentities/chapter/italians-2/",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "corleone",
+    "italy",
+    "milazzo",
+    "sicily"
+   ],
+   "region_labels": [
+    "Sicily"
+   ]
+  },
+  {
+   "id": "ie-famine",
+   "kind": "famine",
+   "title": "The Great Famine in Ireland",
+   "years": [
+    1845,
+    1852
+   ],
+   "regions": [
+    "ireland"
+   ],
+   "summary": "Potato blight reached Ireland in 1845 and the crop failed year after year. The Great Famine killed great numbers of people and drove a huge emigration, much of it to North America and Britain.",
+   "sources": [
+    {
+     "title": "Great Famine (Ireland)",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/event/Great-Famine-Irish-history",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "cairncastle",
+    "dublin",
+    "ireland",
+    "tipperary",
+    "waterford-ie"
+   ],
+   "region_labels": [
+    "Ireland"
+   ]
+  },
+  {
+   "id": "uk-rochdale",
+   "kind": "economy",
+   "title": "Rochdale, a Lancashire mill town",
+   "years": [
+    1830,
+    1850
+   ],
+   "regions": [
+    "rochdale"
+   ],
+   "summary": "Rochdale was an industrial town in Lancashire. In 1844 working people there founded the Rochdale Equitable Pioneers Society, the starting point of the modern co-operative movement.",
+   "sources": [
+    {
+     "title": "Rochdale Equitable Pioneers Society",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/topic/Rochdale-Equitable-Pioneers-Society",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "rochdale"
+   ],
+   "region_labels": [
+    "Rochdale, Lancashire, England"
+   ]
+  },
+  {
+   "id": "se-1809",
+   "kind": "war and borders",
+   "title": "Sweden loses Finland and gains Norway",
+   "years": [
+    1808,
+    1814
+   ],
+   "regions": [
+    "sweden"
+   ],
+   "summary": "Sweden lost Finland to Russia in 1809. Five years later, under the Treaty of Kiel, it was partly compensated when Denmark gave up Norway.",
+   "sources": [
+    {
+     "title": "Treaty of Kiel",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/event/Treaty-of-Kiel",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "gamleby",
+    "hakarp",
+    "horn-se",
+    "huskvarna",
+    "jonkoping",
+    "kisa",
+    "odensvi",
+    "sodravi",
+    "sweden",
+    "tidersrum",
+    "tjarstad",
+    "tornsfall",
+    "vastraeneby"
+   ],
+   "region_labels": [
+    "Sweden"
+   ]
+  },
+  {
+   "id": "de-1806",
+   "kind": "war and borders",
+   "title": "Württemberg and Baden side with Napoleon",
+   "years": [
+    1805,
+    1813
+   ],
+   "regions": [
+    "sw_germany"
+   ],
+   "summary": "After Napoleon defeated Austria at the end of 1805, his south German allies were rewarded with land and titles: the ruler of Württemberg was crowned king on 1 January 1806, and in the same year Württemberg, Baden and other German states left the Holy Roman Empire to join Napoleon's Confederation of the Rhine.",
+   "sources": [
+    {
+     "title": "Das verflixte Jahr 1806 (article by Casimir Bumiller)",
+     "publisher": "Badische Landesbibliothek Karlsruhe, regional history collection",
+     "url": "https://regionalia.blb-karlsruhe.de/files/22667/BLB_Bumiller_Das_verflixte_Jahr_1806.pdf",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    },
+    {
+     "title": "Die Grafschaft Hohenberg wird 1806 württembergisch (article in Schwäbische Heimat)",
+     "publisher": "Württembergische Landesbibliothek Stuttgart, journal archive",
+     "url": "https://journals.wlb-stuttgart.de/index.php/sh/article/download/15040/15074/29101",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "auerbach-baden",
+    "baden",
+    "bavaria",
+    "breitenstein",
+    "dreifaltigkeitsberg",
+    "durbheim",
+    "germany",
+    "gobrichen",
+    "hagelloch",
+    "hofen",
+    "karlsruhe",
+    "langensteinbach",
+    "ruppurr",
+    "spaichingen",
+    "spielberg",
+    "steinenbronn",
+    "stuttgart",
+    "waldenbuch",
+    "weil-schonbuch",
+    "weilimdorf",
+    "wittlingen",
+    "wossingen"
+   ],
+   "region_labels": [
+    "Württemberg and Baden, south-west Germany"
+   ]
+  },
+  {
+   "id": "us-revolution",
+   "kind": "war and borders",
+   "title": "The American Revolution",
+   "years": [
+    1775,
+    1783
+   ],
+   "regions": [
+    "us_east"
+   ],
+   "summary": "Thirteen of Great Britain's North American colonies rose in revolt in 1775. The war ended with a peace treaty in 1783, and the colonies became the United States.",
+   "sources": [
+    {
+     "title": "American Revolution",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/event/American-Revolution",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "adair-co-ky",
+    "adams-co-pa",
+    "ashe-co-nc",
+    "ashfield-ma",
+    "augusta-co-va",
+    "aurora-ny",
+    "berlin-ct",
+    "breckinridge-co-ky",
+    "bristol-ct",
+    "burlington-ct",
+    "canaan-ct",
+    "caswell-co-nc",
+    "clymer-ny",
+    "connecticut",
+    "cumberland-co-pa",
+    "easthaddam-ct",
+    "ellery-ny",
+    "gloucester-co-nj",
+    "grayson-co-va",
+    "hardin-co-ky",
+    "kentucky",
+    "kralltown-pa",
+    "lincoln-co-ky",
+    "littlevalley-ny",
+    "logan-co-ky",
+    "longisland-ny",
+    "madison-co-ny",
+    "maine",
+    "massachusetts",
+    "middlesex-co-nj",
+    "montgomery-co-md",
+    "newalbion-ny",
+    "newburgh-ny",
+    "newhaven-ct",
+    "newmilford-ct",
+    "newyork",
+    "nyc-ny",
+    "pennsylvania",
+    "piscataway-nj",
+    "salem-wv",
+    "scipio-ny",
+    "shrewsbury-nj",
+    "sparta-nc",
+    "virginia",
+    "wallingford-ct",
+    "washington-co-ky",
+    "westjefferson-nc",
+    "wethersfield-ct",
+    "whately-ma",
+    "wilkes-co-nc",
+    "williamsburg-ma",
+    "woolwich-nj",
+    "worcester-ma",
+    "york-co-pa"
+   ],
+   "region_labels": [
+    "the American colonies and early United States"
+   ]
+  },
+  {
+   "id": "us-northwest",
+   "kind": "migration",
+   "title": "The land north-west of the Ohio River is opened",
+   "years": [
+    1787,
+    1830
+   ],
+   "regions": [
+    "old_northwest"
+   ],
+   "summary": "The Northwest Ordinance of 1787 set up a government for the United States territory north-west of the Ohio River and laid out how its districts could become states. Settlers from the older states and from Kentucky moved in over the following decades.",
+   "sources": [
+    {
+     "title": "Northwest Ordinance (1787)",
+     "publisher": "U.S. National Archives",
+     "url": "https://www.archives.gov/milestone-documents/northwest-ordinance",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "adams-co-in",
+    "allegan-co-mi",
+    "allegan-mi",
+    "allen-co-oh",
+    "bristolville-oh",
+    "cincinnati-oh",
+    "fairfield-co-oh",
+    "fairfield-miami",
+    "fortmeigs-oh",
+    "galesburg-il",
+    "geauga-co-oh",
+    "greenfield-oh",
+    "hocking-co-oh",
+    "illinois",
+    "indiana",
+    "jay-co-in",
+    "kaneville-il",
+    "knox-co-il",
+    "lasalle-co-il",
+    "leopold-in",
+    "mesopotamia-oh",
+    "michigan",
+    "middlefield-oh",
+    "newamsterdam-in",
+    "norwalk-oh",
+    "ohio",
+    "perry-co-in",
+    "perry-co-oh",
+    "shelby-co-in",
+    "spencer-co-in",
+    "steuben-oh",
+    "union-co-oh",
+    "victoria-il",
+    "warren-co-oh"
+   ],
+   "region_labels": [
+    "Ohio, Indiana, Illinois and Michigan"
+   ]
+  },
+  {
+   "id": "us-iowa",
+   "kind": "migration",
+   "title": "Iowa becomes a state",
+   "years": [
+    1846,
+    1860
+   ],
+   "regions": [
+    "iowa"
+   ],
+   "summary": "Iowa was admitted to the Union as the 29th state on 28 December 1846, in the middle of the years when farm families from the states to the east were pouring in.",
+   "sources": [
+    {
+     "title": "Iowa",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/place/Iowa-state",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "albia-ia",
+    "appanoose-co-ia",
+    "bellevue-ia",
+    "chickasaw-co-ia",
+    "clinton-ia",
+    "councilbluffs-ia",
+    "davis-co-ia",
+    "desmoines-ia",
+    "eldon-ia",
+    "glenwood-ia",
+    "iowa",
+    "iowa-co-ia",
+    "jackson-co-ia",
+    "keokuk-ia",
+    "lamotte-ia",
+    "madison-co-ia",
+    "mitchell-co-ia",
+    "monona-co-ia",
+    "monroe-co-ia",
+    "montgomery-co-ia",
+    "moravia-ia",
+    "nodaway",
+    "osage-ia",
+    "page-co-ia",
+    "pleasanthill-ia",
+    "polk-co-ia",
+    "shambaugh-ia",
+    "stanton-ia",
+    "ute-ia",
+    "wapello-co-ia"
+   ],
+   "region_labels": [
+    "Iowa"
+   ]
+  },
+  {
+   "id": "us-civil-war",
+   "kind": "war and borders",
+   "title": "The American Civil War",
+   "years": [
+    1861,
+    1865
+   ],
+   "regions": [
+    "usa"
+   ],
+   "summary": "From 1861 to 1865 the United States fought a four-year war against eleven Southern states that had left the Union.",
+   "sources": [
+    {
+     "title": "American Civil War",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/event/American-Civil-War",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "adair-co-ky",
+    "adams-co-in",
+    "adams-co-pa",
+    "albia-ia",
+    "allegan-co-mi",
+    "allegan-mi",
+    "allen-co-oh",
+    "alliance-ne",
+    "appanoose-co-ia",
+    "arapahoe-co",
+    "arapahoe-ne",
+    "ashe-co-nc",
+    "ashfield-ma",
+    "augusta-co-va",
+    "aurora-ny",
+    "beavercity-ne",
+    "bellevue-ia",
+    "berlin-ct",
+    "breckinridge-co-ky",
+    "bristol-ct",
+    "bristolville-oh",
+    "burlington-ct",
+    "canaan-ct",
+    "caswell-co-nc",
+    "cedarbluffs-ne",
+    "ceresco-ne",
+    "chickasaw-co-ia",
+    "cincinnati-oh",
+    "clinton-ia",
+    "clymer-ny",
+    "comstock-ne",
+    "connecticut",
+    "councilbluffs-ia",
+    "cumberland-co-pa",
+    "davis-co-ia",
+    "desmoines-ia",
+    "dodge-co-ne",
+    "douglas-co-ne",
+    "dundy-co-ne",
+    "easthaddam-ct",
+    "eldon-ia",
+    "elkhorn-ne",
+    "ellery-ny",
+    "fairfield-co-oh",
+    "fairfield-miami",
+    "fillmore-co-ne",
+    "fortmeigs-oh",
+    "fremont-ne",
+    "frontier-co-ne",
+    "galesburg-il",
+    "geauga-co-oh",
+    "glenwood-ia",
+    "gloucester-co-nj",
+    "gosper-co-ne",
+    "grayson-co-va",
+    "greenfield-oh",
+    "gretna-ne",
+    "haigler-ne",
+    "hardin-co-ky",
+    "hocking-co-oh",
+    "holbrook-ne",
+    "illinois",
+    "imperial-ne",
+    "indiana",
+    "iowa",
+    "iowa-co-ia",
+    "jackson-co-ia",
+    "jay-co-in",
+    "kaneville-il",
+    "kentucky",
+    "keokuk-ia",
+    "knox-co-il",
+    "kralltown-pa",
+    "lamotte-ia",
+    "lancaster-co-ne",
+    "lasalle-co-il",
+    "leopold-in",
+    "lincoln-co-ky",
+    "lincoln-ne",
+    "littlevalley-ny",
+    "logan-co-ky",
+    "longisland-ny",
+    "losangeles-ca",
+    "madison-co-ia",
+    "madison-co-ny",
+    "maine",
+    "manteca-ca",
+    "massachusetts",
+    "max-ne",
+    "mccook-ne",
+    "mesopotamia-oh",
+    "michigan",
+    "middlefield-oh",
+    "middlesex-co-nj",
+    "mitchell-co-ia",
+    "mobile-al",
+    "monona-co-ia",
+    "monroe-co-ia",
+    "montgomery-co-ia",
+    "montgomery-co-md",
+    "moravia-ia",
+    "nebraska",
+    "newalbion-ny",
+    "newamsterdam-in",
+    "newburgh-ny",
+    "newhaven-ct",
+    "newmilford-ct",
+    "newyork",
+    "nodaway",
+    "northloup-ne",
+    "norwalk-oh",
+    "nyc-ny",
+    "ohio",
+    "omaha-ne",
+    "ord-ne",
+    "osage-ia",
+    "otoe-co-ne",
+    "page-co-ia",
+    "pennsylvania",
+    "perry-co-in",
+    "perry-co-oh",
+    "piscataway-nj",
+    "pleasanthill-ia",
+    "polk-co-ia",
+    "salem-wv",
+    "sanjoaquin-ca",
+    "sarpy-co-ne",
+    "saunders-co-ne",
+    "scipio-ny",
+    "shambaugh-ia",
+    "shelby-co-in",
+    "sheridan-wy",
+    "shickley-ne",
+    "shrewsbury-nj",
+    "sparta-nc",
+    "spencer-co-in",
+    "stanton-ia",
+    "steuben-oh",
+    "stevenspoint-wi",
+    "stlouis-mo",
+    "stratton-ne",
+    "union-co-oh",
+    "usa",
+    "ute-ia",
+    "valley-co-ne",
+    "victoria-il",
+    "virginia",
+    "wallingford-ct",
+    "wapello-co-ia",
+    "warren-co-oh",
+    "washington-co-ky",
+    "washington-dc",
+    "westjefferson-nc",
+    "wethersfield-ct",
+    "whately-ma",
+    "wilkes-co-nc",
+    "williamsburg-ma",
+    "willowsprings-mo",
+    "woolwich-nj",
+    "worcester-ma",
+    "york-co-pa"
+   ],
+   "region_labels": [
+    "the United States"
+   ]
+  },
+  {
+   "id": "us-boston-1775",
+   "kind": "war and borders",
+   "title": "The Siege of Boston",
+   "years": [
+    1775,
+    1776
+   ],
+   "regions": [
+    "new_england"
+   ],
+   "summary": "After the fighting at Lexington and Concord in April 1775, New England militia surrounded the British army in Boston. The siege lasted until the British left the city in March 1776.",
+   "sources": [
+    {
+     "title": "Siege of Boston",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/event/Siege-of-Boston",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "ashfield-ma",
+    "berlin-ct",
+    "bristol-ct",
+    "burlington-ct",
+    "canaan-ct",
+    "connecticut",
+    "easthaddam-ct",
+    "massachusetts",
+    "newhaven-ct",
+    "newmilford-ct",
+    "wallingford-ct",
+    "wethersfield-ct",
+    "whately-ma",
+    "williamsburg-ma",
+    "worcester-ma"
+   ],
+   "region_labels": [
+    "Connecticut and Massachusetts"
+   ]
+  },
+  {
+   "id": "us-western-reserve",
+   "kind": "migration",
+   "title": "Connecticut's Western Reserve in Ohio",
+   "years": [
+    1796,
+    1850
+   ],
+   "regions": [
+    "western_reserve"
+   ],
+   "summary": "When the states gave up their western land claims, Connecticut kept a strip of north-east Ohio, known as the Western Reserve. A stream of Connecticut families settled there, and the district became an extension of New England in the West.",
+   "sources": [
+    {
+     "title": "Western Reserve",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/place/Western-Reserve",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "bristolville-oh",
+    "geauga-co-oh",
+    "greenfield-oh",
+    "mesopotamia-oh",
+    "middlefield-oh",
+    "norwalk-oh",
+    "steuben-oh"
+   ],
+   "region_labels": [
+    "the Western Reserve, north-east Ohio"
+   ]
+  },
+  {
+   "id": "us-erie-canal",
+   "kind": "migration",
+   "title": "The Erie Canal opens the Great Lakes",
+   "years": [
+    1825,
+    1860
+   ],
+   "regions": [
+    "great_lakes"
+   ],
+   "summary": "The Erie Canal, built between 1817 and 1825, joined the Great Lakes to the Atlantic by way of the Hudson River. It made it far easier for settlers from New York and New England to reach western New York, Ohio and Michigan.",
+   "sources": [
+    {
+     "title": "Erie Canal",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/topic/Erie-Canal",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "allegan-co-mi",
+    "allegan-mi",
+    "aurora-ny",
+    "clymer-ny",
+    "ellery-ny",
+    "geauga-co-oh",
+    "littlevalley-ny",
+    "michigan",
+    "middlefield-oh",
+    "newalbion-ny",
+    "scipio-ny"
+   ],
+   "region_labels": [
+    "western New York, northern Ohio and Michigan"
+   ]
+  },
+  {
+   "id": "us-little-pigeon",
+   "kind": "religion",
+   "title": "Little Pigeon Baptist Church and the Lincolns",
+   "years": [
+    1816,
+    1836
+   ],
+   "regions": [
+    "spencer_in"
+   ],
+   "summary": "Little Pigeon Baptist Church in Spencer County, Indiana was organized in 1816, the year Indiana became a state. Thomas Lincoln, father of Abraham Lincoln, helped build its meeting house and was a member and trustee while the Lincoln family lived nearby in the 1820s.",
+   "sources": [
+    {
+     "title": "Thomas Lincoln",
+     "publisher": "U.S. National Park Service, Lincoln Boyhood National Memorial",
+     "url": "https://www.nps.gov/people/thomas-lincoln.htm",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    },
+    {
+     "title": "Lincoln Boyhood Historic Resource Study, Appendix A",
+     "publisher": "U.S. National Park Service",
+     "url": "https://www.nps.gov/parkhistory/online_books/libo/hrs/appa1.htm",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "spencer-co-in"
+   ],
+   "region_labels": [
+    "Spencer County, Indiana"
+   ]
+  },
+  {
+   "id": "us-keokuk",
+   "kind": "war and borders",
+   "title": "Civil War army hospitals at Keokuk",
+   "years": [
+    1861,
+    1865
+   ],
+   "regions": [
+    "keokuk"
+   ],
+   "summary": "During the Civil War Keokuk, Iowa, on the Mississippi, had five army hospitals that treated thousands of sick and wounded Union soldiers brought upriver. Those who died there were buried in what became Keokuk National Cemetery.",
+   "sources": [
+    {
+     "title": "Keokuk National Cemetery",
+     "publisher": "U.S. National Park Service, Civil War Era National Cemeteries",
+     "url": "https://www.nps.gov/nr/travel/national_cemeteries/iowa/keokuk_national_cemetery.html",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "keokuk-ia"
+   ],
+   "region_labels": [
+    "Keokuk, Iowa"
+   ]
+  },
+  {
+   "id": "us-1854",
+   "kind": "war and borders",
+   "title": "Nebraska Territory and the founding of Omaha",
+   "years": [
+    1854,
+    1867
+   ],
+   "regions": [
+    "omaha"
+   ],
+   "summary": "The Kansas-Nebraska Act of 1854 created Nebraska Territory and opened it to settlers. Omaha was laid out that same year by promoters from Council Bluffs, Iowa, just across the Missouri River.",
+   "sources": [
+    {
+     "title": "Kansas-Nebraska Act (1854)",
+     "publisher": "U.S. National Archives",
+     "url": "https://www.archives.gov/milestone-documents/kansas-nebraska-act",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    },
+    {
+     "title": "Omaha, Nebraska",
+     "publisher": "Encyclopedia of the Great Plains, University of Nebraska-Lincoln",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ct.037.html",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "douglas-co-ne",
+    "elkhorn-ne",
+    "omaha-ne"
+   ],
+   "region_labels": [
+    "Omaha, Nebraska"
+   ]
+  },
+  {
+   "id": "us-homestead",
+   "kind": "economy",
+   "title": "The Homestead Act",
+   "years": [
+    1862,
+    1890
+   ],
+   "regions": [
+    "nebraska"
+   ],
+   "summary": "The Homestead Act of 1862 gave 160 acres of public land to any adult head of a family who paid a small fee and lived on the land for five years. It sped up the settlement of Nebraska and the rest of the West.",
+   "sources": [
+    {
+     "title": "Homestead Act (1862)",
+     "publisher": "U.S. National Archives",
+     "url": "https://www.archives.gov/milestone-documents/homestead-act",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "alliance-ne",
+    "arapahoe-ne",
+    "beavercity-ne",
+    "cedarbluffs-ne",
+    "ceresco-ne",
+    "comstock-ne",
+    "dodge-co-ne",
+    "douglas-co-ne",
+    "dundy-co-ne",
+    "elkhorn-ne",
+    "fillmore-co-ne",
+    "fremont-ne",
+    "frontier-co-ne",
+    "gosper-co-ne",
+    "gretna-ne",
+    "haigler-ne",
+    "holbrook-ne",
+    "imperial-ne",
+    "lancaster-co-ne",
+    "lincoln-ne",
+    "max-ne",
+    "mccook-ne",
+    "nebraska",
+    "northloup-ne",
+    "omaha-ne",
+    "ord-ne",
+    "otoe-co-ne",
+    "sarpy-co-ne",
+    "saunders-co-ne",
+    "shickley-ne",
+    "stratton-ne",
+    "valley-co-ne"
+   ],
+   "region_labels": [
+    "Nebraska"
+   ]
+  },
+  {
+   "id": "us-railroad",
+   "kind": "economy",
+   "title": "The transcontinental railroad",
+   "years": [
+    1862,
+    1869
+   ],
+   "regions": [
+    "omaha"
+   ],
+   "summary": "The Pacific Railway Act of 1862 set in motion a railroad from the Missouri River to the Pacific. The last spike was driven in Utah on 10 May 1869, cutting a journey of months to about a week.",
+   "sources": [
+    {
+     "title": "Pacific Railway Act (1862)",
+     "publisher": "U.S. National Archives",
+     "url": "https://www.archives.gov/milestone-documents/pacific-railway-act",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "douglas-co-ne",
+    "elkhorn-ne",
+    "omaha-ne"
+   ],
+   "region_labels": [
+    "Omaha, Nebraska"
+   ]
+  },
+  {
+   "id": "ne-grasshoppers",
+   "kind": "famine",
+   "title": "The grasshopper years",
+   "years": [
+    1874,
+    1877
+   ],
+   "regions": [
+    "nebraska"
+   ],
+   "summary": "Swarms of Rocky Mountain locusts struck Nebraska several times in the 1860s and 1870s. The worst raid came on 20-22 July 1874, when crops were almost completely destroyed in some areas.",
+   "sources": [
+    {
+     "title": "Samuel Aughey (and the grasshopper raids)",
+     "publisher": "History Nebraska (Nebraska State Historical Society)",
+     "url": "https://history.nebraska.gov/publications/samuel-aughey",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    },
+    {
+     "title": "Clouds of Grasshoppers in 1874",
+     "publisher": "Nebraskaland Magazine, Nebraska Game and Parks Commission",
+     "url": "https://digital.outdoornebraska.gov/nebraskaland-magazine/clouds-of-grasshoppers-in-1874",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "alliance-ne",
+    "arapahoe-ne",
+    "beavercity-ne",
+    "cedarbluffs-ne",
+    "ceresco-ne",
+    "comstock-ne",
+    "dodge-co-ne",
+    "douglas-co-ne",
+    "dundy-co-ne",
+    "elkhorn-ne",
+    "fillmore-co-ne",
+    "fremont-ne",
+    "frontier-co-ne",
+    "gosper-co-ne",
+    "gretna-ne",
+    "haigler-ne",
+    "holbrook-ne",
+    "imperial-ne",
+    "lancaster-co-ne",
+    "lincoln-ne",
+    "max-ne",
+    "mccook-ne",
+    "nebraska",
+    "northloup-ne",
+    "omaha-ne",
+    "ord-ne",
+    "otoe-co-ne",
+    "sarpy-co-ne",
+    "saunders-co-ne",
+    "shickley-ne",
+    "stratton-ne",
+    "valley-co-ne"
+   ],
+   "region_labels": [
+    "Nebraska"
+   ]
+  },
+  {
+   "id": "ne-stockyards",
+   "kind": "economy",
+   "title": "Omaha's stockyards and packing houses",
+   "years": [
+    1883,
+    1960
+   ],
+   "regions": [
+    "omaha"
+   ],
+   "summary": "In 1883 cattlemen and businessmen founded the Union Stockyard Company on farmland in South Omaha. Packing plants followed, and meatpacking became the industry that South Omaha was built on.",
+   "sources": [
+    {
+     "title": "Livestock Exchange Building",
+     "publisher": "U.S. National Park Service",
+     "url": "https://www.nps.gov/places/livestock-exchange-building.htm",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    },
+    {
+     "title": "Omaha, Nebraska",
+     "publisher": "Encyclopedia of the Great Plains, University of Nebraska-Lincoln",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ct.037.html",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "douglas-co-ne",
+    "elkhorn-ne",
+    "omaha-ne"
+   ],
+   "region_labels": [
+    "Omaha, Nebraska"
+   ]
+  },
+  {
+   "id": "ne-1890s",
+   "kind": "economy",
+   "title": "Boom in the 1880s, hard times in the 1890s",
+   "years": [
+    1880,
+    1899
+   ],
+   "regions": [
+    "nebraska"
+   ],
+   "summary": "The 1880s brought the greatest population increase in Nebraska's history, and Omaha more than tripled in size. Hard times in the 1890s brought the boom to a halt.",
+   "sources": [
+    {
+     "title": "Omaha, Nebraska",
+     "publisher": "Encyclopedia of the Great Plains, University of Nebraska-Lincoln",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ct.037.html",
+     "checked": "2026-11-16",
+     "checked_how": "found by web search"
+    }
+   ],
+   "place_ids": [
+    "alliance-ne",
+    "arapahoe-ne",
+    "beavercity-ne",
+    "cedarbluffs-ne",
+    "ceresco-ne",
+    "comstock-ne",
+    "dodge-co-ne",
+    "douglas-co-ne",
+    "dundy-co-ne",
+    "elkhorn-ne",
+    "fillmore-co-ne",
+    "fremont-ne",
+    "frontier-co-ne",
+    "gosper-co-ne",
+    "gretna-ne",
+    "haigler-ne",
+    "holbrook-ne",
+    "imperial-ne",
+    "lancaster-co-ne",
+    "lincoln-ne",
+    "max-ne",
+    "mccook-ne",
+    "nebraska",
+    "northloup-ne",
+    "omaha-ne",
+    "ord-ne",
+    "otoe-co-ne",
+    "sarpy-co-ne",
+    "saunders-co-ne",
+    "shickley-ne",
+    "stratton-ne",
+    "valley-co-ne"
+   ],
+   "region_labels": [
+    "Nebraska"
+   ]
+  },
+  {
+   "id": "us-ww1-draft",
+   "kind": "war and borders",
+   "title": "The First World War draft",
+   "years": [
+    1917,
+    1918
+   ],
+   "regions": [
+    "nebraska"
+   ],
+   "summary": "The Selective Service Act of 18 May 1917 required men to register for the draft; registrations were held in 1917 and 1918.",
+   "sources": [
+    {
+     "title": "World War I Draft Registration Cards",
+     "publisher": "U.S. National Archives",
+     "url": "https://www.archives.gov/research/military/ww1/draft-registration",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "alliance-ne",
+    "arapahoe-ne",
+    "beavercity-ne",
+    "cedarbluffs-ne",
+    "ceresco-ne",
+    "comstock-ne",
+    "dodge-co-ne",
+    "douglas-co-ne",
+    "dundy-co-ne",
+    "elkhorn-ne",
+    "fillmore-co-ne",
+    "fremont-ne",
+    "frontier-co-ne",
+    "gosper-co-ne",
+    "gretna-ne",
+    "haigler-ne",
+    "holbrook-ne",
+    "imperial-ne",
+    "lancaster-co-ne",
+    "lincoln-ne",
+    "max-ne",
+    "mccook-ne",
+    "nebraska",
+    "northloup-ne",
+    "omaha-ne",
+    "ord-ne",
+    "otoe-co-ne",
+    "sarpy-co-ne",
+    "saunders-co-ne",
+    "shickley-ne",
+    "stratton-ne",
+    "valley-co-ne"
+   ],
+   "region_labels": [
+    "Nebraska"
+   ]
+  },
+  {
+   "id": "us-dust-bowl",
+   "kind": "famine",
+   "title": "Drought and the Dust Bowl",
+   "years": [
+    1930,
+    1940
+   ],
+   "regions": [
+    "nebraska"
+   ],
+   "summary": "Catastrophic droughts struck most of the United States in the 1930s, worst in 1934-35, on top of the Great Depression. Nebraska was one of the states most badly affected.",
+   "sources": [
+    {
+     "title": "Dust Bowl",
+     "publisher": "Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/place/Dust-Bowl",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "alliance-ne",
+    "arapahoe-ne",
+    "beavercity-ne",
+    "cedarbluffs-ne",
+    "ceresco-ne",
+    "comstock-ne",
+    "dodge-co-ne",
+    "douglas-co-ne",
+    "dundy-co-ne",
+    "elkhorn-ne",
+    "fillmore-co-ne",
+    "fremont-ne",
+    "frontier-co-ne",
+    "gosper-co-ne",
+    "gretna-ne",
+    "haigler-ne",
+    "holbrook-ne",
+    "imperial-ne",
+    "lancaster-co-ne",
+    "lincoln-ne",
+    "max-ne",
+    "mccook-ne",
+    "nebraska",
+    "northloup-ne",
+    "omaha-ne",
+    "ord-ne",
+    "otoe-co-ne",
+    "sarpy-co-ne",
+    "saunders-co-ne",
+    "shickley-ne",
+    "stratton-ne",
+    "valley-co-ne"
+   ],
+   "region_labels": [
+    "Nebraska"
+   ]
+  },
+  {
+   "id": "ne-flood-1935",
+   "kind": "local event",
+   "title": "The Republican River flood",
+   "years": [
+    1935,
+    1935
+   ],
+   "regions": [
+    "republican_valley"
+   ],
+   "summary": "After heavy rain on 30 May 1935 the Republican River, normally a quiet stream, ran from bluff to bluff through south-west Nebraska. More than 100 people died.",
+   "sources": [
+    {
+     "title": "Republican River Flood of 1935",
+     "publisher": "U.S. National Weather Service, Goodland office",
+     "url": "https://www.weather.gov/gld/1935flood",
+     "checked": "2026-11-16",
+     "checked_how": "opened in browser"
+    }
+   ],
+   "place_ids": [
+    "arapahoe-ne",
+    "beavercity-ne",
+    "dundy-co-ne",
+    "haigler-ne",
+    "holbrook-ne",
+    "max-ne",
+    "mccook-ne",
+    "stratton-ne"
+   ],
+   "region_labels": [
+    "the Republican River valley, south-west Nebraska"
+   ]
+  }
+ ],
+ "links": {
+  "M6GD-1ZG": [
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Knud in Odalen (Nord-Odal and Sør-Odal), Norway between 1805 and 1865, which overlaps these years."
+   }
+  ],
+  "LHCC-S5G": [
+   {
+    "event": "no-emigration",
+    "relation": "may explain",
+    "note": "Mari is recorded as a widow at Trobraaten in Nord-Odal in 1865, and her death is recorded in the United States in 1869. She seems to have left Norway in her sixties during the first emigration wave, perhaps following her son Gilbert. The tree gives no ship or arrival record."
+   },
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Mari in Odalen (Nord-Odal and Sør-Odal), Norway between 1806 and 1865, which overlaps these years."
+   }
+  ],
+  "LH1J-CX4": [
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Anders in Odalen (Nord-Odal and Sør-Odal), Norway between 1771 and 1849, which overlaps these years."
+   }
+  ],
+  "LH1J-CX5": [
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Åse in Odalen (Nord-Odal and Sør-Odal), Norway between 1781 and 1849, which overlaps these years."
+   }
+  ],
+  "KZLJ-784": [
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Gulbrand in Odalen (Nord-Odal and Sør-Odal), Norway between 1782 and 1853, which overlaps these years."
+   }
+  ],
+  "LCRK-8CR": [
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Marte in Odalen (Nord-Odal and Sør-Odal), Norway between 1773 and 1808, which overlaps these years."
+   }
+  ],
+  "L7GJ-WG9": [
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Knud in Odalen (Nord-Odal and Sør-Odal), Norway between 1734 and 1808, which overlaps these years."
+   }
+  ],
+  "L7JD-P64": [
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Berte in Odalen (Nord-Odal and Sør-Odal), Norway between 1753 and 1810, which overlaps these years."
+   }
+  ],
+  "LHCC-3F4": [
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Marie in Odalen (Nord-Odal and Sør-Odal), Norway between 1758 and 1829, which overlaps these years."
+   }
+  ],
+  "LHCC-3SJ": [
+   {
+    "event": "no-1814",
+    "relation": "lived through",
+    "note": "The tree places Nils in Odalen (Nord-Odal and Sør-Odal), Norway between 1748 and 1830, which overlaps these years."
+   }
+  ],
+  "LVSL-HMJ": [
+   {
+    "event": "se-kisa-1845",
+    "relation": "lived through",
+    "note": "The tree places Sara in Kisa and the neighbouring parishes, Östergötland, Sweden between 1854 and 1854, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Sara in the United States between 1856 and 1931, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Sara in Nebraska between 1900 and 1931, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Sara in Nebraska between 1900 and 1931, which overlaps these years."
+   }
+  ],
+  "LVSQ-TFQ": [
+   {
+    "event": "se-kisa-1845",
+    "relation": "lived through",
+    "note": "The tree places Magnus in Kisa and the neighbouring parishes, Östergötland, Sweden between 1795 and 1852, which overlaps these years."
+   },
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Magnus in Sweden between 1795 and 1852, which overlaps these years."
+   }
+  ],
+  "M7LK-QR4": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Matthias in Spaichingen and Hofen, south-west Germany between 1806 and 1898, which overlaps these years."
+   },
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Matthias in Württemberg and Baden, south-west Germany between 1806 and 1898, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Matthias in Württemberg and Baden, south-west Germany between 1806 and 1898, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Matthias in Württemberg and Baden, south-west Germany between 1806 and 1898, which overlaps these years."
+   }
+  ],
+  "M7LK-QRP": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Spaichingen and Hofen, south-west Germany between 1771 and 1816, which overlaps these years."
+   },
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Württemberg and Baden, south-west Germany between 1771 and 1816, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Württemberg and Baden, south-west Germany between 1771 and 1816, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Württemberg and Baden, south-west Germany between 1771 and 1816, which overlaps these years."
+   }
+  ],
+  "M7LK-Q5B": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Judith in Spaichingen and Hofen, south-west Germany between 1772 and 1840, which overlaps these years."
+   },
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Judith in Württemberg and Baden, south-west Germany between 1772 and 1840, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Judith in Württemberg and Baden, south-west Germany between 1772 and 1840, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Judith in Württemberg and Baden, south-west Germany between 1772 and 1840, which overlaps these years."
+   }
+  ],
+  "M7LK-HBB": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Spaichingen and Hofen, south-west Germany between 1780 and 1859, which overlaps these years."
+   },
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Württemberg and Baden, south-west Germany between 1780 and 1859, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Württemberg and Baden, south-west Germany between 1780 and 1859, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Württemberg and Baden, south-west Germany between 1780 and 1859, which overlaps these years."
+   }
+  ],
+  "M7LK-CMN": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Maria in Spaichingen and Hofen, south-west Germany between 1789 and 1819, which overlaps these years."
+   },
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Maria in Württemberg and Baden, south-west Germany between 1789 and 1819, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Maria in Württemberg and Baden, south-west Germany between 1789 and 1819, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Maria in Württemberg and Baden, south-west Germany between 1789 and 1819, which overlaps these years."
+   }
+  ],
+  "M7LK-QTH": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Josef in Spaichingen and Hofen, south-west Germany between 1735 and 1771, which overlaps these years."
+   }
+  ],
+  "M7LK-QRF": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Maria in Spaichingen and Hofen, south-west Germany between 1742 and 1813, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Maria in Württemberg and Baden, south-west Germany between 1742 and 1813, which overlaps these years."
+   }
+  ],
+  "LZLS-DZP": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Matthias in Spaichingen and Hofen, south-west Germany between 1735 and 1805, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Matthias in Württemberg and Baden, south-west Germany between 1735 and 1805, which overlaps these years."
+   }
+  ],
+  "LZLS-DZB": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Franziska in Spaichingen and Hofen, south-west Germany between 1751 and 1832, which overlaps these years."
+   },
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Franziska in Württemberg and Baden, south-west Germany between 1751 and 1832, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Franziska in Württemberg and Baden, south-west Germany between 1751 and 1832, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Franziska in Württemberg and Baden, south-west Germany between 1751 and 1832, which overlaps these years."
+   }
+  ],
+  "M7LK-CQ1": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Thaddäus in Spaichingen and Hofen, south-west Germany between 1745 and 1773, which overlaps these years."
+   },
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Thaddäus in Württemberg and Baden, south-west Germany between 1745 and 1831, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Thaddäus in Württemberg and Baden, south-west Germany between 1745 and 1831, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Thaddäus in Württemberg and Baden, south-west Germany between 1745 and 1831, which overlaps these years."
+   }
+  ],
+  "M7LK-C72": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Franziska in Spaichingen and Hofen, south-west Germany between 1750 and 1795, which overlaps these years."
+   }
+  ],
+  "M7LK-CM7": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Spaichingen and Hofen, south-west Germany between 1730 and 1812, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Württemberg and Baden, south-west Germany between 1730 and 1812, which overlaps these years."
+   }
+  ],
+  "M7LK-CMZ": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Monica in Spaichingen and Hofen, south-west Germany between 1753 and 1806, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Monica in Württemberg and Baden, south-west Germany between 1753 and 1806, which overlaps these years."
+   }
+  ],
+  "M7LK-QTP": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Johann in Spaichingen and Hofen, south-west Germany between 1703 and 1786, which overlaps these years."
+   }
+  ],
+  "M7LK-QTS": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Anna in Spaichingen and Hofen, south-west Germany between 1705 and 1742, which overlaps these years."
+   }
+  ],
+  "LND8-H15": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Michael in Spaichingen and Hofen, south-west Germany between 1714 and 1760, which overlaps these years."
+   }
+  ],
+  "LND8-CR4": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Anna in Spaichingen and Hofen, south-west Germany between 1715 and 1792, which overlaps these years."
+   }
+  ],
+  "LZLS-DZT": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Sebastian in Spaichingen and Hofen, south-west Germany between 1704 and 1743, which overlaps these years."
+   }
+  ],
+  "LZLS-DZ5": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Susanna in Spaichingen and Hofen, south-west Germany between 1732 and 1768, which overlaps these years."
+   }
+  ],
+  "LVQD-G6S": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Mathias in Spaichingen and Hofen, south-west Germany between 1712 and 1786, which overlaps these years."
+   }
+  ],
+  "M7LK-CQP": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Maria in Spaichingen and Hofen, south-west Germany between 1714 and 1764, which overlaps these years."
+   }
+  ],
+  "M7LK-C74": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Stephan in Spaichingen and Hofen, south-west Germany between 1724 and 1724, which overlaps these years."
+   }
+  ],
+  "M7LK-C7N": [
+   {
+    "event": "de-spaichingen-1805",
+    "relation": "lived through",
+    "note": "The tree places Theresia in Spaichingen and Hofen, south-west Germany between 1728 and 1728, which overlaps these years."
+   }
+  ],
+  "M7LK-WKW": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Magdalena in Württemberg and Baden, south-west Germany between 1813 and 1876, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Magdalena in Württemberg and Baden, south-west Germany between 1813 and 1876, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Magdalena in Württemberg and Baden, south-west Germany between 1813 and 1876, which overlaps these years."
+   }
+  ],
+  "K4KC-XFS": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Johann in Württemberg and Baden, south-west Germany between 1794 and 1867, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Johann in Württemberg and Baden, south-west Germany between 1794 and 1867, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Johann in Württemberg and Baden, south-west Germany between 1794 and 1867, which overlaps these years."
+   }
+  ],
+  "KH8B-GWG": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Elisabethe in Württemberg and Baden, south-west Germany between 1795 and 1876, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Elisabethe in Württemberg and Baden, south-west Germany between 1795 and 1876, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Elisabethe in Württemberg and Baden, south-west Germany between 1795 and 1876, which overlaps these years."
+   }
+  ],
+  "LZMW-5Q9": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Georg in Württemberg and Baden, south-west Germany between 1794 and 1843, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Georg in Württemberg and Baden, south-west Germany between 1794 and 1843, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Georg in Württemberg and Baden, south-west Germany between 1794 and 1843, which overlaps these years."
+   }
+  ],
+  "LHFM-W9G": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Anna in Württemberg and Baden, south-west Germany between 1799 and 1859, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Anna in Württemberg and Baden, south-west Germany between 1799 and 1859, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Anna in Württemberg and Baden, south-west Germany between 1799 and 1859, which overlaps these years."
+   }
+  ],
+  "K8KJ-VQV": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Friedrich in Württemberg and Baden, south-west Germany between 1764 and 1828, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Friedrich in Württemberg and Baden, south-west Germany between 1764 and 1828, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Friedrich in Württemberg and Baden, south-west Germany between 1764 and 1828, which overlaps these years."
+   }
+  ],
+  "KHD2-DBP": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Eva in Württemberg and Baden, south-west Germany between 1766 and 1833, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Eva in Württemberg and Baden, south-west Germany between 1766 and 1833, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Eva in Württemberg and Baden, south-west Germany between 1766 and 1833, which overlaps these years."
+   }
+  ],
+  "K86B-WT7": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Georg in Württemberg and Baden, south-west Germany between 1759 and 1836, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Georg in Württemberg and Baden, south-west Germany between 1759 and 1836, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Georg in Württemberg and Baden, south-west Germany between 1759 and 1836, which overlaps these years."
+   }
+  ],
+  "L6HD-6L2": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Sibylla in Württemberg and Baden, south-west Germany between 1765 and 1822, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Sibylla in Württemberg and Baden, south-west Germany between 1765 and 1822, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Sibylla in Württemberg and Baden, south-west Germany between 1765 and 1822, which overlaps these years."
+   }
+  ],
+  "LHFM-7ND": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Christian in Württemberg and Baden, south-west Germany between 1760 and 1816, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Christian in Württemberg and Baden, south-west Germany between 1760 and 1816, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Christian in Württemberg and Baden, south-west Germany between 1760 and 1816, which overlaps these years."
+   }
+  ],
+  "LHLM-PTY": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places David in Württemberg and Baden, south-west Germany between 1772 and 1831, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places David in Württemberg and Baden, south-west Germany between 1772 and 1831, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places David in Württemberg and Baden, south-west Germany between 1772 and 1831, which overlaps these years."
+   }
+  ],
+  "K23T-2X4": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Johann in Württemberg and Baden, south-west Germany between 1751 and 1816, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Johann in Württemberg and Baden, south-west Germany between 1751 and 1816, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Johann in Württemberg and Baden, south-west Germany between 1751 and 1816, which overlaps these years."
+   }
+  ],
+  "G6Y2-8JV": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Barbara in Württemberg and Baden, south-west Germany between 1753 and 1823, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Barbara in Württemberg and Baden, south-west Germany between 1753 and 1823, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Barbara in Württemberg and Baden, south-west Germany between 1753 and 1823, which overlaps these years."
+   }
+  ],
+  "KCYJ-DQC": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Christoph in Württemberg and Baden, south-west Germany between 1751 and 1819, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Christoph in Württemberg and Baden, south-west Germany between 1751 and 1819, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Christoph in Württemberg and Baden, south-west Germany between 1751 and 1819, which overlaps these years."
+   }
+  ],
+  "K23T-2QB": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Margaretha in Württemberg and Baden, south-west Germany between 1764 and 1827, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Margaretha in Württemberg and Baden, south-west Germany between 1764 and 1827, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Margaretha in Württemberg and Baden, south-west Germany between 1764 and 1827, which overlaps these years."
+   }
+  ],
+  "PQ9J-17T": [
+   {
+    "event": "de-1816",
+    "relation": "lived through",
+    "note": "The tree places Johann-Jacob in Württemberg and Baden, south-west Germany between 1734 and 1822, which overlaps these years."
+   },
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Johann-Jacob in Württemberg and Baden, south-west Germany between 1734 and 1822, which overlaps these years."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Johann-Jacob in Württemberg and Baden, south-west Germany between 1734 and 1822, which overlaps these years."
+   }
+  ],
+  "KHB2-DKM": [
+   {
+    "event": "de-emigration",
+    "relation": "lived through",
+    "note": "The tree places Johannes in Württemberg and Baden, south-west Germany between 1827 and 1876, which overlaps these years."
+   }
+  ],
+  "L6JX-GCQ": [
+   {
+    "event": "it-1860",
+    "relation": "lived through",
+    "note": "The tree places Francesca in Sicily between 1840 and 1860, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Francesca in Omaha, Nebraska between 1910 and 1910, which overlaps these years."
+   }
+  ],
+  "L6JX-G5H": [
+   {
+    "event": "it-emigration",
+    "relation": "lived through",
+    "note": "The tree places Rosa in Sicily between 1883 and 1899, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Rosa in Omaha, Nebraska between 1920 and 1950, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Rosa in Nebraska between 1920 and 1950, which overlaps these years."
+   }
+  ],
+  "GPSM-KCZ": [
+   {
+    "event": "it-emigration",
+    "relation": "lived through",
+    "note": "The tree places Antonina in Sicily between 1883 and 1883, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Antonina in Omaha, Nebraska between 1920 and 1949, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Antonina in Nebraska between 1920 and 1949, which overlaps these years."
+   }
+  ],
+  "9K6G-FZS": [
+   {
+    "event": "ie-famine",
+    "relation": "lived through",
+    "note": "The tree places William in Ireland between 1811 and 1851, which overlaps these years."
+   }
+  ],
+  "L2H5-SZ5": [
+   {
+    "event": "ie-famine",
+    "relation": "lived through",
+    "note": "The tree places Martha in Ireland between 1813 and 1851, which overlaps these years."
+   }
+  ],
+  "GSMP-NW2": [
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Magnus in Sweden between 1813 and 1813, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Magnus in Nebraska between 1896 and 1896, which overlaps these years."
+   }
+  ],
+  "GSMP-638": [
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Maja in Sweden between 1809 and 1809, which overlaps these years."
+   }
+  ],
+  "26KF-XMV": [
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Lars in Sweden between 1773 and 1831, which overlaps these years."
+   }
+  ],
+  "K8Z4-N1Z": [
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Mans in Sweden between 1785 and 1865, which overlaps these years."
+   }
+  ],
+  "KHDF-937": [
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Anna in Sweden between 1779 and 1819, which overlaps these years."
+   }
+  ],
+  "LVSQ-YTX": [
+   {
+    "event": "se-kisa-1845",
+    "relation": "may explain",
+    "note": "Catharina was born in Kisa in 1794 and her death is recorded at Galesburg, Illinois in 1875, so she crossed the Atlantic late in life, probably with her son Anders Petter Ekstrand's family."
+   },
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Catharina in Sweden between 1794 and 1817, which overlaps these years."
+   }
+  ],
+  "K4GL-WD8": [
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Jonas in Sweden between 1753 and 1816, which overlaps these years."
+   }
+  ],
+  "G8CH-919": [
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Lars in Sweden between 1727 and 1809, which overlaps these years."
+   }
+  ],
+  "LV7N-RCD": [
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Maja in Sweden between 1759 and 1822, which overlaps these years."
+   }
+  ],
+  "LBH3-1LX": [
+   {
+    "event": "se-1809",
+    "relation": "lived through",
+    "note": "The tree places Elin in Sweden between 1755 and 1813, which overlaps these years."
+   }
+  ],
+  "2WNR-3LQ": [
+   {
+    "event": "de-emigration",
+    "relation": "may explain",
+    "note": "Georg Jacob married at Langensteinbach in Baden in 1813. The tree records his immigration in 1826, and a life sketch on FamilySearch says the family came \"in the spring of 1826\" and settled in a German Lutheran community in Fairfield County, Ohio. The hardship that pushed so many out of Baden in those years may explain the move."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Georg in Württemberg and Baden, south-west Germany between 1787 and 1813, which overlaps these years."
+   }
+  ],
+  "K2Y3-1KM": [
+   {
+    "event": "de-emigration",
+    "relation": "may explain",
+    "note": "Mary Magdalene was born at Spielberg in Baden and died in Iowa. See the note for her husband Georg Jacob Hamm."
+   },
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Mary in Württemberg and Baden, south-west Germany between 1791 and 1813, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Mary in the United States between 1847 and 1870, which overlaps these years."
+   }
+  ],
+  "LZKM-ZRP": [
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Tabitha in Württemberg and Baden, south-west Germany between 1760 and 1814, which overlaps these years."
+   }
+  ],
+  "LZ1C-XNS": [
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Johannes in Württemberg and Baden, south-west Germany between 1728 and 1814, which overlaps these years."
+   }
+  ],
+  "LHJB-PPR": [
+   {
+    "event": "de-1806",
+    "relation": "lived through",
+    "note": "The tree places Anna in Württemberg and Baden, south-west Germany between 1741 and 1805, which overlaps these years."
+   }
+  ],
+  "GZ1S-XQ5": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Solomon in the American colonies and early United States between 1770 and 1833, which overlaps these years."
+   }
+  ],
+  "4YRJ-MBK": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Mary in the American colonies and early United States between 1775 and 1792, which overlaps these years."
+   },
+   {
+    "event": "us-western-reserve",
+    "relation": "lived through",
+    "note": "The tree places Mary in the Western Reserve, north-east Ohio between 1849 and 1849, which overlaps these years."
+   }
+  ],
+  "LH84-6M4": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Charles in the American colonies and early United States between 1754 and 1830, which overlaps these years."
+   },
+   {
+    "event": "us-boston-1775",
+    "relation": "lived through",
+    "note": "The tree places Charles in Connecticut and Massachusetts between 1754 and 1830, which overlaps these years."
+   }
+  ],
+  "LH84-D2S": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Lois in the American colonies and early United States between 1760 and 1841, which overlaps these years."
+   },
+   {
+    "event": "us-boston-1775",
+    "relation": "lived through",
+    "note": "The tree places Lois in Connecticut and Massachusetts between 1760 and 1841, which overlaps these years."
+   }
+  ],
+  "L8RM-6R3": [
+   {
+    "event": "us-boston-1775",
+    "relation": "recorded in the tree",
+    "note": "The tree has a military service entry for Ethan from 4 May to 18 December 1775: a Connecticut regiment that marched to the camps around Boston, with Ethan posted at Roxbury during the siege. This is what the tree says; the sources attached to him were not checked one by one."
+   },
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Ethan in the American colonies and early United States between 1753 and 1815, which overlaps these years."
+   }
+  ],
+  "L8RM-XMW": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in the American colonies and early United States between 1758 and 1810, which overlaps these years."
+   },
+   {
+    "event": "us-boston-1775",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Connecticut and Massachusetts between 1758 and 1810, which overlaps these years."
+   }
+  ],
+  "LX7R-3L6": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Asahel in the American colonies and early United States between 1764 and 1812, which overlaps these years."
+   },
+   {
+    "event": "us-boston-1775",
+    "relation": "lived through",
+    "note": "The tree places Asahel in Connecticut and Massachusetts between 1764 and 1812, which overlaps these years."
+   }
+  ],
+  "KPHM-5HL": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Lydia in the American colonies and early United States between 1769 and 1854, which overlaps these years."
+   },
+   {
+    "event": "us-boston-1775",
+    "relation": "lived through",
+    "note": "The tree places Lydia in Connecticut and Massachusetts between 1769 and 1854, which overlaps these years."
+   }
+  ],
+  "LTP2-VPD": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Captain in the American colonies and early United States between 1760 and 1835, which overlaps these years."
+   }
+  ],
+  "LZP5-DVY": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in the American colonies and early United States between 1774 and 1830, which overlaps these years."
+   }
+  ],
+  "LHBY-H9L": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Joseph in the American colonies and early United States between 1771 and 1832, which overlaps these years."
+   }
+  ],
+  "K82Z-6WF": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places David in the American colonies and early United States between 1770 and 1793, which overlaps these years."
+   },
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places David in Ohio, Indiana, Illinois and Michigan between 1818 and 1818, which overlaps these years."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places David in Iowa between 1849 and 1849, which overlaps these years."
+   }
+  ],
+  "GDV4-S48": [
+   {
+    "event": "us-little-pigeon",
+    "relation": "recorded in the tree",
+    "note": "The tree lists Thomas Sumner as moderator of Little Pigeon Creek Baptist Church in 1829 and as moderator and pastor from 1831 to 1836. This is the congregation Abraham Lincoln's father belonged to. The tree entries were not checked against the church minute book."
+   },
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Rev. in the American colonies and early United States between 1781 and 1810, which overlaps these years."
+   },
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places Rev. in Ohio, Indiana, Illinois and Michigan between 1815 and 1840, which overlaps these years."
+   }
+  ],
+  "LHT2-WTG": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in the American colonies and early United States between 1777 and 1799, which overlaps these years."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Iowa between 1850 and 1865, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in the United States between 1777 and 1865, which overlaps these years."
+   }
+  ],
+  "LLMV-523": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Thomas in the American colonies and early United States between 1780 and 1805, which overlaps these years."
+   },
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places Thomas in Ohio, Indiana, Illinois and Michigan between 1820 and 1838, which overlaps these years."
+   }
+  ],
+  "G8VT-JQ4": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places James in the American colonies and early United States between 1742 and 1806, which overlaps these years."
+   }
+  ],
+  "LWFC-RVP": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Stephen in the American colonies and early United States between 1765 and 1785, which overlaps these years."
+   },
+   {
+    "event": "us-western-reserve",
+    "relation": "lived through",
+    "note": "The tree places Stephen in the Western Reserve, north-east Ohio between 1849 and 1849, which overlaps these years."
+   }
+  ],
+  "KZ45-LRH": [
+   {
+    "event": "us-revolution",
+    "relation": "lived through",
+    "note": "The tree places Anna in the American colonies and early United States between 1761 and 1785, which overlaps these years."
+   },
+   {
+    "event": "us-western-reserve",
+    "relation": "lived through",
+    "note": "The tree places Anna in the Western Reserve, north-east Ohio between 1837 and 1837, which overlaps these years."
+   }
+  ],
+  "L4DR-RQ9": [
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places William in Ohio, Indiana, Illinois and Michigan between 1820 and 1860, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places William in the United States between 1820 and 1910, which overlaps these years."
+   }
+  ],
+  "LQRG-Q1V": [
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places Cyrus in Ohio, Indiana, Illinois and Michigan between 1830 and 1880, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Cyrus in the United States between 1830 and 1898, which overlaps these years."
+   },
+   {
+    "event": "us-western-reserve",
+    "relation": "lived through",
+    "note": "The tree places Cyrus in the Western Reserve, north-east Ohio between 1830 and 1850, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Cyrus in western New York, northern Ohio and Michigan between 1830 and 1880, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Cyrus in Nebraska between 1898 and 1898, which overlaps these years."
+   }
+  ],
+  "24WY-Y8C": [
+   {
+    "event": "us-keokuk",
+    "relation": "recorded in the tree",
+    "note": "The tree records that Luther enlisted in the 36th Iowa Infantry in August 1862, was sent to a military hospital at Keokuk, and died there on 25 January 1863 of measles, typhoid fever and \"inflammation of the brain\", a week after his son was born."
+   },
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places Luther in Ohio, Indiana, Illinois and Michigan between 1830 and 1830, which overlaps these years."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Luther in Iowa between 1850 and 1863, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Luther in the United States between 1830 and 1863, which overlaps these years."
+   },
+   {
+    "event": "us-little-pigeon",
+    "relation": "lived through",
+    "note": "The tree places Luther in Spencer County, Indiana between 1830 and 1830, which overlaps these years."
+   }
+  ],
+  "LVZG-DF8": [
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Ohio, Indiana, Illinois and Michigan between 1822 and 1822, which overlaps these years."
+   }
+  ],
+  "LHZL-SBQ": [
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places Charity in Ohio, Indiana, Illinois and Michigan between 1819 and 1836, which overlaps these years."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Charity in Iowa between 1850 and 1855, which overlaps these years."
+   }
+  ],
+  "K16M-3PD": [
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places Seward in Ohio, Indiana, Illinois and Michigan between 1825 and 1840, which overlaps these years."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Seward in Iowa between 1850 and 1872, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Seward in the United States between 1807 and 1872, which overlaps these years."
+   },
+   {
+    "event": "us-little-pigeon",
+    "relation": "lived through",
+    "note": "The tree places Seward in Spencer County, Indiana between 1830 and 1840, which overlaps these years."
+   }
+  ],
+  "L8R5-F22": [
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Ohio, Indiana, Illinois and Michigan between 1825 and 1825, which overlaps these years."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Iowa between 1850 and 1870, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in the United States between 1804 and 1870, which overlaps these years."
+   }
+  ],
+  "LH2H-QWS": [
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places John in Ohio, Indiana, Illinois and Michigan between 1811 and 1852, which overlaps these years."
+   }
+  ],
+  "2WN5-CGV": [
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places Jemima in Ohio, Indiana, Illinois and Michigan between 1818 and 1818, which overlaps these years."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Jemima in Iowa between 1852 and 1852, which overlaps these years."
+   }
+  ],
+  "L78L-MYB": [
+   {
+    "event": "us-northwest",
+    "relation": "lived through",
+    "note": "The tree places John in Ohio, Indiana, Illinois and Michigan between 1830 and 1830, which overlaps these years."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places John in Iowa between 1850 and 1863, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places John in the United States between 1799 and 1863, which overlaps these years."
+   }
+  ],
+  "GBWS-2QK": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Michael in Iowa between 1850 and 1884, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Michael in the United States between 1850 and 1900, which overlaps these years."
+   }
+  ],
+  "L27Q-X4J": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Iowa between 1859 and 1870, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in the United States between 1859 and 1904, which overlaps these years."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Nebraska between 1877 and 1904, which overlaps these years."
+   },
+   {
+    "event": "ne-grasshoppers",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Nebraska between 1877 and 1904, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Omaha, Nebraska between 1880 and 1904, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Nebraska between 1877 and 1904, which overlaps these years."
+   }
+  ],
+  "L526-44F": [
+   {
+    "event": "ie-famine",
+    "relation": "recorded in the tree",
+    "note": "John Michael was born in Dublin in 1807, but his son Michael was born in Nova Scotia in 1845, so the tree shows the family had already crossed the Atlantic by the time the famine began."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places John in Iowa between 1850 and 1882, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places John in the United States between 1850 and 1882, which overlaps these years."
+   }
+  ],
+  "G8DW-FPY": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Bridget in Iowa between 1850 and 1850, which overlaps these years."
+   }
+  ],
+  "2QJD-D2H": [
+   {
+    "event": "us-homestead",
+    "relation": "may explain",
+    "note": "Byron married in Mitchell County, Iowa in 1862 and is recorded in Nebraska by 1870 and in Gosper County in 1880. Free homestead land may explain the move; no land record is attached to him in the tree."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Byron in Iowa between 1860 and 1862, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Byron in the United States between 1841 and 1912, which overlaps these years."
+   },
+   {
+    "event": "ne-grasshoppers",
+    "relation": "lived through",
+    "note": "The tree places Byron in Nebraska between 1870 and 1900, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Byron in Nebraska between 1870 and 1900, which overlaps these years."
+   }
+  ],
+  "2QJD-D2P": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Emily in Iowa between 1856 and 1862, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Emily in the United States between 1847 and 1923, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Emily in western New York, northern Ohio and Michigan between 1850 and 1850, which overlaps these years."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Emily in Nebraska between 1870 and 1900, which overlaps these years."
+   },
+   {
+    "event": "ne-grasshoppers",
+    "relation": "lived through",
+    "note": "The tree places Emily in Nebraska between 1870 and 1900, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Emily in Nebraska between 1870 and 1900, which overlaps these years."
+   }
+  ],
+  "KZ14-RJH": [
+   {
+    "event": "us-1854",
+    "relation": "may explain",
+    "note": "Jesse was in Madison County, Iowa in 1850 and his son was born in Omaha in October 1854, so the family crossed the Missouri in the very first months of settlement. The opening of Nebraska Territory that year may explain the move."
+   },
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Jesse in Iowa between 1850 and 1851, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Jesse in the United States between 1832 and 1870, which overlaps these years."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Jesse in Nebraska between 1860 and 1870, which overlaps these years."
+   },
+   {
+    "event": "us-railroad",
+    "relation": "lived through",
+    "note": "The tree places Jesse in Omaha, Nebraska between 1860 and 1870, which overlaps these years."
+   }
+  ],
+  "K4XP-HBD": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Iowa between 1850 and 1851, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in the United States between 1838 and 1870, which overlaps these years."
+   },
+   {
+    "event": "us-1854",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Omaha, Nebraska between 1860 and 1870, which overlaps these years."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Nebraska between 1860 and 1870, which overlaps these years."
+   },
+   {
+    "event": "us-railroad",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Omaha, Nebraska between 1860 and 1870, which overlaps these years."
+   }
+  ],
+  "KJZX-VTL": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Huldah in Iowa between 1852 and 1861, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Huldah in the United States between 1836 and 1861, which overlaps these years."
+   }
+  ],
+  "KHN7-WXG": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Iowa between 1856 and 1892, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Joseph in the United States between 1840 and 1892, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Joseph in western New York, northern Ohio and Michigan between 1840 and 1840, which overlaps these years."
+   }
+  ],
+  "KDBG-R95": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Abigail in Iowa between 1856 and 1892, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Abigail in the United States between 1850 and 1892, which overlaps these years."
+   }
+  ],
+  "26KF-R7C": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places John in Iowa between 1856 and 1856, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places John in western New York, northern Ohio and Michigan between 1813 and 1850, which overlaps these years."
+   }
+  ],
+  "LD5X-T4C": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in Iowa between 1856 and 1870, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in the United States between 1830 and 1889, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in western New York, northern Ohio and Michigan between 1830 and 1850, which overlaps these years."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in Nebraska between 1880 and 1889, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in Nebraska between 1880 and 1889, which overlaps these years."
+   }
+  ],
+  "LKBB-M7Y": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Iowa between 1850 and 1850, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in the United States between 1799 and 1893, which overlaps these years."
+   },
+   {
+    "event": "us-1854",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Omaha, Nebraska between 1860 and 1893, which overlaps these years."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Nebraska between 1860 and 1893, which overlaps these years."
+   },
+   {
+    "event": "us-railroad",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Omaha, Nebraska between 1860 and 1893, which overlaps these years."
+   },
+   {
+    "event": "ne-grasshoppers",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Nebraska between 1860 and 1893, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Omaha, Nebraska between 1860 and 1893, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Nebraska between 1860 and 1893, which overlaps these years."
+   }
+  ],
+  "LHZL-SYD": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places George in Iowa between 1848 and 1848, which overlaps these years."
+   }
+  ],
+  "9M4W-SHS": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Lucinda in Iowa between 1856 and 1889, which overlaps these years."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Lucinda in the United States between 1811 and 1889, which overlaps these years."
+   }
+  ],
+  "LZPQ-XXV": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Blewford in Iowa between 1858 and 1858, which overlaps these years."
+   }
+  ],
+  "9WQS-K2Y": [
+   {
+    "event": "us-iowa",
+    "relation": "lived through",
+    "note": "The tree places Elizabeth in Iowa between 1860 and 1860, which overlaps these years."
+   }
+  ],
+  "LZ1V-54H": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Mary in the United States between 1864 and 1920, which overlaps these years."
+   }
+  ],
+  "LD89-B16": [
+   {
+    "event": "ne-flood-1935",
+    "relation": "may explain",
+    "note": "Joseph and Phoebe were living at Max in Dundy County in 1930, and Joseph is still recorded in Dundy County in 1935. The tree does not say how the flood affected them."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Joseph in the United States between 1860 and 1941, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Nebraska between 1893 and 1941, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Nebraska between 1893 and 1941, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Joseph in Nebraska between 1893 and 1941, which overlaps these years."
+   }
+  ],
+  "LHZK-N5F": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Eugene in the United States between 1851 and 1900, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Eugene in western New York, northern Ohio and Michigan between 1860 and 1880, which overlaps these years."
+   }
+  ],
+  "KNBD-MVQ": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Evangeline in the United States between 1855 and 1924, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Evangeline in western New York, northern Ohio and Michigan between 1860 and 1880, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Evangeline in Nebraska between 1900 and 1924, which overlaps these years."
+   }
+  ],
+  "MKQG-MDF": [
+   {
+    "event": "us-1854",
+    "relation": "recorded in the tree",
+    "note": "William Nebraska Reeves was born in Omaha on 2 October 1854, the year the town was founded. A county history quoted on FamilySearch calls him the first settler's child born there, which may be how he came by his middle name."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places William in the United States between 1854 and 1902, which overlaps these years."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places William in Nebraska between 1854 and 1902, which overlaps these years."
+   },
+   {
+    "event": "us-railroad",
+    "relation": "lived through",
+    "note": "The tree places William in Omaha, Nebraska between 1854 and 1902, which overlaps these years."
+   },
+   {
+    "event": "ne-grasshoppers",
+    "relation": "lived through",
+    "note": "The tree places William in Nebraska between 1854 and 1902, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places William in Omaha, Nebraska between 1854 and 1902, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places William in Nebraska between 1854 and 1902, which overlaps these years."
+   }
+  ],
+  "LVZ3-TG3": [
+   {
+    "event": "uk-rochdale",
+    "relation": "recorded in the tree",
+    "note": "John's birth is recorded at Rochdale in 1837, although both his parents were born in County Tipperary. That suggests the family had already left Ireland for the English mill towns before the famine."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places John in the United States between 1854 and 1907, which overlaps these years."
+   }
+  ],
+  "LZ1V-57L": [
+   {
+    "event": "ie-famine",
+    "relation": "may explain",
+    "note": "Mary Catherine is recorded at Cairncastle, County Antrim in 1851 and married in Worcester, Massachusetts in 1854, so she crossed the Atlantic in the years just after the famine. This may explain her move."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Mary in the United States between 1854 and 1879, which overlaps these years."
+   }
+  ],
+  "KVVQ-TJ7": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Sarah in the United States between 1832 and 1913, which overlaps these years."
+   }
+  ],
+  "LVSQ-B6R": [
+   {
+    "event": "se-kisa-1845",
+    "relation": "may explain",
+    "note": "Anders Petter was born in Kisa and married in the next parish, Tjärstad, in 1845, the year Peter Cassel's party left Kisa. The tree dates his own immigration to Illinois between 1854 and 1858. The emigration tradition that began in his home parish may explain why the family went."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Anders in the United States between 1854 and 1909, which overlaps these years."
+   }
+  ],
+  "LQRG-SNR": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Mary in the United States between 1833 and 1914, which overlaps these years."
+   },
+   {
+    "event": "us-western-reserve",
+    "relation": "lived through",
+    "note": "The tree places Mary in the Western Reserve, north-east Ohio between 1850 and 1850, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Mary in western New York, northern Ohio and Michigan between 1850 and 1880, which overlaps these years."
+   }
+  ],
+  "KZTQ-GMF": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Milton in the United States between 1826 and 1888, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Milton in western New York, northern Ohio and Michigan between 1860 and 1888, which overlaps these years."
+   }
+  ],
+  "LH3K-QF7": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Catharine in the United States between 1831 and 1867, which overlaps these years."
+   },
+   {
+    "event": "us-western-reserve",
+    "relation": "lived through",
+    "note": "The tree places Catharine in the Western Reserve, north-east Ohio between 1850 and 1850, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Catharine in western New York, northern Ohio and Michigan between 1850 and 1867, which overlaps these years."
+   }
+  ],
+  "LVJ7-B93": [
+   {
+    "event": "ie-famine",
+    "relation": "may explain",
+    "note": "James was born in Tipperary in 1800, had a son born in Rochdale, England in 1837, and died at La Motte, Iowa in 1861. The family was already in England before the famine; the famine years may explain the second move, to America, but the tree does not date it."
+   },
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places James in the United States between 1861 and 1861, which overlaps these years."
+   }
+  ],
+  "LVJ7-BW8": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Catherine in the United States between 1865 and 1865, which overlaps these years."
+   }
+  ],
+  "L4BR-GX7": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places George in the United States between 1801 and 1886, which overlaps these years."
+   }
+  ],
+  "LYXP-JR7": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Lydia in the United States between 1810 and 1889, which overlaps these years."
+   }
+  ],
+  "K6WN-Z64": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places James in the United States between 1788 and 1863, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places James in western New York, northern Ohio and Michigan between 1810 and 1863, which overlaps these years."
+   }
+  ],
+  "2C1S-34K": [
+   {
+    "event": "us-civil-war",
+    "relation": "lived through",
+    "note": "The tree places Catherine in the United States between 1790 and 1865, which overlaps these years."
+   }
+  ],
+  "9FW7-KBS": [
+   {
+    "event": "us-western-reserve",
+    "relation": "lived through",
+    "note": "The tree places Sarah in the Western Reserve, north-east Ohio between 1850 and 1850, which overlaps these years."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Sarah in western New York, northern Ohio and Michigan between 1850 and 1860, which overlaps these years."
+   }
+  ],
+  "MCRC-LJP": [
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Jesse in western New York, northern Ohio and Michigan between 1854 and 1854, which overlaps these years."
+   }
+  ],
+  "9SL7-48Q": [
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Amy in western New York, northern Ohio and Michigan between 1859 and 1859, which overlaps these years."
+   }
+  ],
+  "LH84-6SJ": [
+   {
+    "event": "us-western-reserve",
+    "relation": "may explain",
+    "note": "Charles was born at Canaan, Connecticut in 1787 and died at Middlefield in Geauga County, inside the Western Reserve, in 1846. The well-worn path from Connecticut to this part of Ohio may explain why he settled there."
+   },
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Charles in western New York, northern Ohio and Michigan between 1846 and 1846, which overlaps these years."
+   }
+  ],
+  "KN4M-1GC": [
+   {
+    "event": "us-erie-canal",
+    "relation": "lived through",
+    "note": "The tree places Laura in western New York, northern Ohio and Michigan between 1810 and 1860, which overlaps these years."
+   }
+  ],
+  "M7LK-ST4": [
+   {
+    "event": "us-ww1-draft",
+    "relation": "recorded in the tree",
+    "note": "The tree has a military draft registration entry for Harry dated 1917-1918 in Nebraska. Registration was required of men his age; it does not mean he served."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Harry in Nebraska between 1884 and 1950, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Harry in Omaha, Nebraska between 1940 and 1950, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Harry in Nebraska between 1884 and 1950, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Harry in Nebraska between 1884 and 1950, which overlaps these years."
+   }
+  ],
+  "M7LK-STJ": [
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Katherine in Nebraska between 1881 and 1979, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Katherine in Omaha, Nebraska between 1940 and 1979, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Katherine in Nebraska between 1881 and 1979, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Katherine in Nebraska between 1881 and 1979, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Katherine in Nebraska between 1881 and 1979, which overlaps these years."
+   }
+  ],
+  "L58Y-8KL": [
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Charles in Nebraska between 1880 and 1952, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Charles in Omaha, Nebraska between 1899 and 1952, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Charles in Nebraska between 1880 and 1952, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Charles in Nebraska between 1880 and 1952, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Charles in Nebraska between 1880 and 1952, which overlaps these years."
+   }
+  ],
+  "L5FC-Z6C": [
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Jessie in Nebraska between 1884 and 1950, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Jessie in Omaha, Nebraska between 1884 and 1950, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Jessie in Nebraska between 1884 and 1950, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Jessie in Nebraska between 1884 and 1950, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Jessie in Nebraska between 1884 and 1950, which overlaps these years."
+   }
+  ],
+  "LZLS-8HJ": [
+   {
+    "event": "de-emigration",
+    "relation": "may explain",
+    "note": "Johann Nepomuk was born at Hofen near Spaichingen in 1852 and married in Omaha in 1883. The tree does not record when or why he left Württemberg."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Johann in Nebraska between 1883 and 1924, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Johann in Omaha, Nebraska between 1883 and 1883, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Johann in Nebraska between 1883 and 1924, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Johann in Nebraska between 1883 and 1924, which overlaps these years."
+   }
+  ],
+  "LZLS-8W8": [
+   {
+    "event": "de-emigration",
+    "relation": "may explain",
+    "note": "Margaret was born at Steinenbronn in 1866 and married in Omaha in 1883. She was probably one of the five children who came with her widowed mother Rosina in 1880 (see Rosina Catherina Basler)."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Margaret in Nebraska between 1883 and 1953, which overlaps these years."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Margaret in Omaha, Nebraska between 1883 and 1883, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Margaret in Nebraska between 1883 and 1953, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Margaret in Nebraska between 1883 and 1953, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Margaret in Nebraska between 1883 and 1953, which overlaps these years."
+   }
+  ],
+  "PJ75-3D3": [
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Michael in Nebraska between 1885 and 1900, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Michael in Nebraska between 1885 and 1900, which overlaps these years."
+   }
+  ],
+  "PJ75-3BD": [
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Mary in Nebraska between 1885 and 1900, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Mary in Nebraska between 1885 and 1900, which overlaps these years."
+   }
+  ],
+  "2SJ2-PHY": [
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in Nebraska between 1870 and 1939, which overlaps these years."
+   },
+   {
+    "event": "ne-grasshoppers",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in Nebraska between 1870 and 1939, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in Nebraska between 1870 and 1939, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in Nebraska between 1870 and 1939, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in Nebraska between 1870 and 1939, which overlaps these years."
+   },
+   {
+    "event": "ne-flood-1935",
+    "relation": "lived through",
+    "note": "The tree places Phoebe in the Republican River valley, south-west Nebraska between 1910 and 1939, which overlaps these years."
+   }
+  ],
+  "L646-22P": [
+   {
+    "event": "no-emigration",
+    "relation": "may explain",
+    "note": "The tree gives Gilbert an immigration year of 1866 and has him marrying in Knox County, Illinois in 1871. 1866 was the first year of the first great wave of Norwegian emigration, which may explain the timing. No passenger list is attached to confirm the year."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Gilbert in Nebraska between 1880 and 1923, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Gilbert in Nebraska between 1880 and 1923, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Gilbert in Nebraska between 1880 and 1923, which overlaps these years."
+   }
+  ],
+  "KCZJ-HZP": [
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Christina in Nebraska between 1880 and 1881, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Christina in Nebraska between 1880 and 1881, which overlaps these years."
+   }
+  ],
+  "KCYW-B36": [
+   {
+    "event": "de-emigration",
+    "relation": "recorded in the tree",
+    "note": "The tree has an \"Emigration to America\" entry for Rosina dated 22 March 1880: widowed four years earlier, she came by ship with five children from Bremen to New York and settled at Hooper, Nebraska \"with her brothers\"."
+   },
+   {
+    "event": "us-homestead",
+    "relation": "lived through",
+    "note": "The tree places Rosina in Nebraska between 1883 and 1883, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Rosina in Nebraska between 1883 and 1883, which overlaps these years."
+   }
+  ],
+  "G27W-5Z3": [
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Charles in Omaha, Nebraska between 1940 and 1950, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Charles in Nebraska between 1932 and 2010, which overlaps these years."
+   }
+  ],
+  "M7LK-Q1G": [
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places John in Omaha, Nebraska between 1930 and 1993, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places John in Nebraska between 1916 and 1993, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places John in Nebraska between 1916 and 1993, which overlaps these years."
+   }
+  ],
+  "LY2Q-C48": [
+   {
+    "event": "us-dust-bowl",
+    "relation": "may explain",
+    "note": "Mary Rose was a child at Haigler in 1930 and was living in Omaha in 1940. See the note for her mother, Jessa Elizabeth Mary Journey."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Mary in Omaha, Nebraska between 1940 and 1951, which overlaps these years."
+   }
+  ],
+  "LRBH-N7F": [
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Ralph in Omaha, Nebraska between 1940 and 1950, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Ralph in Nebraska between 1909 and 1950, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Ralph in Nebraska between 1909 and 1950, which overlaps these years."
+   }
+  ],
+  "LR1M-GL6": [
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Eva in Omaha, Nebraska between 1930 and 1981, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Eva in Nebraska between 1909 and 1981, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Eva in Nebraska between 1909 and 1981, which overlaps these years."
+   }
+  ],
+  "GZDG-18P": [
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Rose in Omaha, Nebraska between 1920 and 1950, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Rose in Nebraska between 1913 and 1950, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Rose in Nebraska between 1913 and 1950, which overlaps these years."
+   }
+  ],
+  "K2JW-LVZ": [
+   {
+    "event": "us-dust-bowl",
+    "relation": "may explain",
+    "note": "Jessa was at Haigler in the far south-west corner of Nebraska in 1930 and in Omaha by 1935. Drought, the Depression and the 1935 flood all struck that valley in those years; any of them may explain the family's move to the city."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Jessa in Omaha, Nebraska between 1935 and 1966, which overlaps these years."
+   },
+   {
+    "event": "ne-1890s",
+    "relation": "lived through",
+    "note": "The tree places Jessa in Nebraska between 1894 and 1966, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Jessa in Nebraska between 1894 and 1966, which overlaps these years."
+   }
+  ],
+  "LLCP-TJT": [
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places May in Omaha, Nebraska between 1930 and 1959, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places May in Nebraska between 1902 and 1959, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places May in Nebraska between 1902 and 1959, which overlaps these years."
+   }
+  ],
+  "2Z4D-MTH": [
+   {
+    "event": "it-emigration",
+    "relation": "may explain",
+    "note": "Giovanni married in Italy in 1899 and is recorded at Clinton, Iowa in 1900, St. Louis in 1910 and Omaha by 1917. He moved in the peak years of emigration from Sicily; the poverty of the rural south may explain why."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Giovanni in Omaha, Nebraska between 1917 and 1954, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Giovanni in Nebraska between 1917 and 1954, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Giovanni in Nebraska between 1917 and 1954, which overlaps these years."
+   }
+  ],
+  "GPS9-MKT": [
+   {
+    "event": "it-emigration",
+    "relation": "may explain",
+    "note": "Leoluca was born at Corleone in 1877 and is recorded in Omaha by 1917. The tree does not record when he arrived."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Leoluca in Omaha, Nebraska between 1917 and 1931, which overlaps these years."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Leoluca in Nebraska between 1917 and 1931, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Leoluca in Nebraska between 1917 and 1931, which overlaps these years."
+   }
+  ],
+  "L6JX-G78": [
+   {
+    "event": "it-emigration",
+    "relation": "recorded in the tree",
+    "note": "The tree gives Antonino an immigration year of 1891, when he was about 50, and records his death in Omaha in 1922."
+   },
+   {
+    "event": "it-1860",
+    "relation": "recorded in the tree",
+    "note": "Antonino and Francesca married in Milazzo on 7 November 1860, a few months after the battle fought there on 20 July and just after the vote that joined Sicily to the new Italy. His birthplace is recorded as Milazzo, \"Two Sicilies\"."
+   },
+   {
+    "event": "ne-stockyards",
+    "relation": "lived through",
+    "note": "The tree places Antonino in Omaha, Nebraska between 1920 and 1922, which overlaps these years."
+   }
+  ],
+  "2Z4D-S2S": [
+   {
+    "event": "ne-stockyards",
+    "relation": "may explain",
+    "note": "Frank's record gives his occupation as \"Laborer Butcher\". Omaha's packing houses were the obvious place for such work, but the record does not name an employer."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Frank in Nebraska between 1913 and 1974, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Frank in Nebraska between 1913 and 1974, which overlaps these years."
+   }
+  ],
+  "LT5X-2P2": [
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Eugene in Nebraska between 1900 and 1942, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places Eugene in Nebraska between 1900 and 1942, which overlaps these years."
+   }
+  ],
+  "LQRG-NZQ": [
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places Barton in Nebraska between 1900 and 1917, which overlaps these years."
+   }
+  ],
+  "K8S4-KC2": [
+   {
+    "event": "se-famine",
+    "relation": "may explain",
+    "note": "The tree gives John an immigration year of 1868, when he was about 16. That was in the middle of the famine years, which may explain the timing. His parents are recorded at Galesburg, Illinois by 1880."
+   },
+   {
+    "event": "us-ww1-draft",
+    "relation": "lived through",
+    "note": "The tree places John in Nebraska between 1900 and 1938, which overlaps these years."
+   },
+   {
+    "event": "us-dust-bowl",
+    "relation": "lived through",
+    "note": "The tree places John in Nebraska between 1900 and 1938, which overlaps these years."
+   }
+  ],
+  "LVSJ-2NP": [
+   {
+    "event": "se-kisa-1845",
+    "relation": "may explain",
+    "note": "Sara Maja was born in Tjärstad, next to Kisa, and is later recorded in Knox County, Illinois. See the note for her husband Anders Petter Ekstrand."
+   }
+  ],
+  "PMH9-6BF": [
+   {
+    "event": "ie-famine",
+    "relation": "may explain",
+    "note": "The tree records James's death in Ireland on 1 November 1847, at the height of the famine. No cause is given and no sources are attached to him, so this is only a coincidence of dates until a record is found."
+   }
+  ],
+  "PMH9-Z2P": [
+   {
+    "event": "ie-famine",
+    "relation": "may explain",
+    "note": "The tree records Margaret's death at Fort Meigs, Ohio in September 1848, less than a year after her husband died in Ireland. If both entries are right she emigrated as a widow during the famine. No sources are attached to her."
+   }
+  ]
+ }
+}
