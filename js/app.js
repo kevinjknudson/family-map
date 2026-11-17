@@ -10,8 +10,8 @@
     });
   };
   var people, places, context, eventsById = {}, gens = [], map, layer, lineLayer, hiLayer, renderer;
-  var state = { mode: 'all', year: 1850, hidden: {}, side: 'all', branch: 'all', lines: true, approx: true, country: false, selected: null };
-  var lastFocus = null, timer = null;
+  var state = { mode: 'all', year: 1850, hidden: {}, side: 'all', branch: 'all', lines: true, approx: true, country: false, selected: null, focus: null, view: 'map' };
+  var lastFocus = null, timer = null, tours = [], tour = null, hooks = [];
 
   function genName(g) { var n = g - 3; return GEN_NAMES[g] || n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' great-grandparents'; }
   function color(g) { return GEN_COLORS[(gens.indexOf(g) + GEN_COLORS.length) % GEN_COLORS.length]; }
@@ -69,9 +69,10 @@
   }
   function dot(latlng, p, pl, opts) {
     var exact = pl.confidence === 'exact town';
+    var dim = state.focus && !state.focus[p.id];
     return L.circleMarker(latlng, Object.assign({
-      renderer: renderer, radius: 6.5, color: '#14262e', weight: 1.2, fillColor: color(p.generation),
-      fillOpacity: exact ? 0.95 : 0.4, dashArray: exact ? null : '3 3'
+      renderer: renderer, radius: dim ? 5 : 6.5, color: '#14262e', weight: dim ? 0.5 : (state.focus ? 2.4 : 1.2), opacity: dim ? 0.3 : 1,
+      fillColor: color(p.generation), fillOpacity: dim ? 0.12 : (exact ? 0.95 : 0.4), dashArray: exact ? null : '3 3'
     }, opts || {}));
   }
   function popupHtml(p, pl, rows, heading) {
@@ -94,7 +95,9 @@
     layer.clearLayers(); lineLayer.clearLayers();
     var perPlace = {}, shown = 0, alive = 0, byCountry = {};
     function slot(pid) { perPlace[pid] = (perPlace[pid] || 0) + 1; return perPlace[pid] - 1; }
-    Object.keys(people).forEach(function (id) {
+    var order = Object.keys(people);
+    if (state.focus) order.sort(function (a, b) { return (state.focus[a] ? 1 : 0) - (state.focus[b] ? 1 : 0); });
+    order.forEach(function (id) {
       var p = people[id];
       if (!personVisible(p)) return;
       if (state.mode === 'year') {
@@ -139,13 +142,14 @@
           var text = '<h3>' + esc(par.name) + ' to ' + esc(c.name) + '</h3><p>' + esc(par.name) + ' was born at ' + esc(pp.modern_name) +
             (par.birth.year ? ' (' + par.birth.year + ')' : '') + '. ' + (par.sex === 'Female' ? 'Her' : 'His') + ' child ' + esc(c.name) + ' was born at ' +
             esc(cp.modern_name) + (c.birth.year ? ' (' + c.birth.year + ')' : '') + '.</p><p><button type="button" class="linkbtn" data-person="' + esc(c.id) + '">Open ' + esc(c.name) + '</button></p>';
-          L.polyline(curve([pp.lat, pp.lon], [cp.lat, cp.lon]), { renderer: renderer, color: color(c.generation), weight: 2.2, opacity: 0.75 })
+          L.polyline(curve([pp.lat, pp.lon], [cp.lat, cp.lon]), { renderer: renderer, color: color(c.generation), weight: 2.2, opacity: state.focus && !(state.focus[c.id] || state.focus[par.id]) ? 0.12 : 0.75 })
             .bindPopup(text).addTo(lineLayer);
           L.circleMarker([cp.lat, cp.lon], { renderer: renderer, radius: 2.5, color: '#14262e', weight: 1, fillColor: '#fff', fillOpacity: 1, interactive: false }).addTo(lineLayer);
         });
       });
     }
     highlight();
+    hooks.forEach(function (f) { f(); });
     var tl = document.querySelector('.timeline');
     tl.classList.toggle('off', state.mode !== 'year');
     if (state.mode === 'year') {
@@ -257,13 +261,14 @@
     panel.hidden = false; panel.scrollTop = 0; panel.focus();
     map.closePopup();
     highlight();
-    if (!fromMap) {
+    hooks.forEach(function (f) { f(); });
+    if (!fromMap && state.view === 'map') {
       var ll = pointsOf(p).map(function (x) { return [places[x.place].lat, places[x.place].lon]; });
       if (ll.length) map.fitBounds(L.latLngBounds(ll).pad(0.4), { maxZoom: 8 });
     }
   }
   function closePanel() {
-    $('panel').hidden = true; state.selected = null; highlight();
+    $('panel').hidden = true; state.selected = null; highlight(); hooks.forEach(function (f) { f(); });
     if (lastFocus && document.body.contains(lastFocus)) lastFocus.focus();
   }
 
@@ -316,7 +321,65 @@
       if (v >= +yr.max) stop();
     }, slow ? 1200 : 160);
   }
+  /* ---------- views ---------- */
+  function setView(v) {
+    state.view = v;
+    $('view-map').setAttribute('aria-pressed', String(v === 'map'));
+    $('view-tree').setAttribute('aria-pressed', String(v === 'tree'));
+    $('map').hidden = v !== 'map'; document.querySelector('.timeline').hidden = v !== 'map';
+    $('tree').hidden = v !== 'tree';
+    if (v === 'map') { map.invalidateSize(); render(); } else { stop(); hooks.forEach(function (f) { f(); }); }
+  }
+
+  /* ---------- guided tours ---------- */
+  function syncYear(y) { state.year = y; $('year').value = y; $('year-out').textContent = y; }
+  function showStep() {
+    var t = tour.t, st = t.steps[tour.i], h;
+    state.focus = {}; st.people.forEach(function (id) { state.focus[id] = 1; });
+    if (st.year) { syncYear(st.year); state.mode = 'year'; } else { state.mode = 'all'; }
+    $('mode-all').setAttribute('aria-pressed', String(state.mode === 'all'));
+    $('mode-year').setAttribute('aria-pressed', String(state.mode === 'year'));
+    var ll = st.places.map(function (k) { return [places[k].lat, places[k].lon]; });
+    if (ll.length === 1) map.setView(ll[0], 8); else if (ll.length) map.fitBounds(L.latLngBounds(ll).pad(0.35), { maxZoom: 9 });
+    render();
+    h = '<p class="tour-name">' + esc(t.title) + '</p><h2>' + esc(st.title) + '</h2><p class="tour-count">Step ' + (tour.i + 1) + ' of ' + t.steps.length + (st.year ? ', the map shows ' + st.year : '') + '</p>';
+    h += '<p>' + esc(st.text) + '</p>';
+    var ev = st.event && eventsById[st.event];
+    if (ev) h += '<p class="tour-bg"><strong>Background: ' + esc(ev.title.charAt(0).toLowerCase() + ev.title.slice(1)) + '.</strong> ' + esc(ev.summary) + ' <span class="src">Source: ' +
+      ev.sources.map(function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.publisher) + '</a>'; }).join('; ') + '</span></p>';
+    h += '<p class="tour-people">' + st.people.map(function (id) { return '<button type="button" class="linkbtn" data-person="' + esc(id) + '">' + esc(people[id].name) + '</button>'; }).join(', ') + '</p>';
+    h += '<div class="tour-nav"><button type="button" id="tour-prev"' + (tour.i === 0 ? ' disabled' : '') + '>Back</button>' +
+      (tour.i < t.steps.length - 1 ? '<button type="button" id="tour-next" class="primary">Next</button>' : '<button type="button" id="tour-end2" class="primary">Finish tour</button>') +
+      '<button type="button" id="tour-end">End tour</button></div>';
+    $('tour').innerHTML = h; $('tour').hidden = false; $('tour').scrollTop = 0;
+  }
+  function startTour(id) {
+    var t = tours.filter(function (x) { return x.id === id; })[0];
+    if (!t) return;
+    stop(); if (state.view !== 'map') setView('map');
+    if (!$('panel').hidden) closePanel();
+    state.hidden = {}; state.side = 'all'; state.branch = 'all';
+    Array.prototype.forEach.call(document.querySelectorAll('#legend button'), function (b) { b.setAttribute('aria-pressed', 'true'); });
+    document.querySelector('input[name=side][value=all]').checked = true; $('branch').value = 'all'; listPeople();
+    tour = { t: t, i: 0 }; showStep();
+    var nb = $('tour-next'); if (nb) nb.focus({ preventScroll: true });
+  }
+  function endTour() {
+    tour = null; state.focus = null; $('tour').hidden = true; $('tour').innerHTML = ''; $('tour-pick').value = '';
+    render(); $('tour-pick').focus();
+  }
+
   function wire() {
+    $('view-map').addEventListener('click', function () { setView('map'); });
+    $('view-tree').addEventListener('click', function () { if (tour) endTour(); setView('tree'); });
+    tours.forEach(function (t) { var o = document.createElement('option'); o.value = t.id; o.textContent = t.title; $('tour-pick').appendChild(o); });
+    $('tour-pick').addEventListener('change', function () { if (this.value) startTour(this.value); else if (tour) endTour(); });
+    $('tour').addEventListener('click', function (e) {
+      var id = e.target.id;
+      if (id === 'tour-next') { tour.i++; showStep(); ($('tour-next') || $('tour-end2')).focus({ preventScroll: true }); }
+      else if (id === 'tour-prev') { tour.i--; showStep(); ($('tour-prev').disabled ? $('tour-next') : $('tour-prev')).focus({ preventScroll: true }); }
+      else if (id === 'tour-end' || id === 'tour-end2') endTour();
+    });
     $('people-search').addEventListener('input', listPeople);
     document.addEventListener('click', function (e) {
       var b = e.target.closest('[data-person]');
@@ -343,7 +406,7 @@
       if (open) $('people-search').focus();
     });
     $('about-link').addEventListener('click', function (e) { e.preventDefault(); $('about').showModal(); });
-    map.on('zoomend', render);
+    map.on('zoomend', function () { if (state.view === 'map') render(); });
   }
 
   /* ---------- start ---------- */
@@ -355,8 +418,8 @@
   }).addTo(map);
   renderer = L.canvas({ padding: 0.3, tolerance: 4 });
   lineLayer = L.layerGroup().addTo(map); layer = L.layerGroup().addTo(map); hiLayer = L.layerGroup().addTo(map);
-  Promise.all([load('data/people.json'), load('data/places.json'), load('data/context.json')]).then(function (d) {
-    people = d[0]; places = d[1]; context = d[2];
+  Promise.all([load('data/people.json'), load('data/places.json'), load('data/context.json'), load('data/tours.json').catch(function () { return { tours: [] }; })]).then(function (d) {
+    people = d[0]; places = d[1]; context = d[2]; tours = d[3].tours || [];
     context.events.forEach(function (e) { eventsById[e.id] = e; });
     var gset = {}, ys = [];
     Object.keys(people).forEach(function (id) {
@@ -378,7 +441,9 @@
     };
     window.addEventListener('hashchange', fromHash);
     fromHash();
-    window.familyMap = { state: state, people: people, places: places, showPerson: showPerson, render: render };
+    window.familyMap = { state: state, people: people, places: places, gens: gens, showPerson: showPerson, render: render, color: color, genName: genName,
+      personVisible: personVisible, startTour: startTour, setView: setView, onUpdate: function (f) { hooks.push(f); } };
+    document.dispatchEvent(new Event('familymap-ready'));
   }).catch(function (err) {
     $('status').textContent = 'The family data could not be loaded (' + err.message + '). If you opened this file directly from your computer, start a small web server instead: see the README.';
   });

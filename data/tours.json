@@ -1,0 +1,750 @@
+{
+ "note": "Guided tours for the map. Edit the wording freely. Each step lists the people to highlight (FamilySearch IDs), the places to zoom to (ids from places.json), a year for the timeline, and optionally a history event from context.json.",
+ "tours": [
+  {
+   "id": "knudson",
+   "title": "Odalen to Omaha: the Knudsons",
+   "intro": "A farm family from a Norwegian valley reaches Nebraska in two generations.",
+   "steps": [
+    {
+     "title": "Farms in Odalen",
+     "text": "The Knudson line begins on farms in Odalen, a valley north-east of Oslo. Anders Knudsen was born in Nord-Odal in 1771. His son Knud Andersen was born there in 1805, and Knud's future wife Mari Gulbrandsdatter was born in the neighbouring parish of Sør-Odal in 1806. Norway was ruled from Denmark when they were born and was in a union with Sweden by the time they were ten.",
+     "year": 1806,
+     "people": [
+      "LH1J-CX4",
+      "LH1J-CX5",
+      "M6GD-1ZG",
+      "LHCC-S5G"
+     ],
+     "places": [
+      "nordodal",
+      "sorodal"
+     ],
+     "event": "no-1814"
+    },
+    {
+     "title": "Knud and Mari",
+     "text": "Knud and Mari married in Nord-Odal in 1830. Their son Gilbert was baptised there on 24 October 1841.",
+     "year": 1841,
+     "people": [
+      "M6GD-1ZG",
+      "LHCC-S5G",
+      "L646-22P"
+     ],
+     "places": [
+      "nordodal",
+      "sorodal"
+     ],
+     "event": null
+    },
+    {
+     "title": "Leaving Norway",
+     "text": "Knud died in Nord-Odal in 1865, and Mari is recorded there as a widow that year. The tree gives Gilbert an immigration year of 1866, and records Mari's death in the United States in 1869. No ship or arrival record is attached to either of them.",
+     "year": 1866,
+     "people": [
+      "L646-22P",
+      "LHCC-S5G"
+     ],
+     "places": [
+      "nordodal",
+      "knox-co-il"
+     ],
+     "event": "no-emigration"
+    },
+    {
+     "title": "Illinois, Wisconsin, Nebraska",
+     "text": "Gilbert married Christina Hielm, who was born in Sweden, in Knox County, Illinois in 1871. Their son Charles was born at Stevens Point, Wisconsin in 1876, and by 1880 the family was farming in Lancaster County, Nebraska. Christina died there in 1881.",
+     "year": 1880,
+     "people": [
+      "L646-22P",
+      "KCZJ-HZP",
+      "L58Y-8KL"
+     ],
+     "places": [
+      "knox-co-il",
+      "stevenspoint-wi",
+      "lancaster-co-ne"
+     ],
+     "event": null
+    },
+    {
+     "title": "Into the city",
+     "text": "Charles married May Nora Ekwall at Shickley, Nebraska in 1902. Their son Ralph was born in Lincoln in 1909, and the family was in Omaha by 1930. Gilbert died at Ceresco in 1923.",
+     "year": 1910,
+     "people": [
+      "L58Y-8KL",
+      "LLCP-TJT",
+      "LRBH-N7F",
+      "L646-22P"
+     ],
+     "places": [
+      "shickley-ne",
+      "lincoln-ne",
+      "omaha-ne",
+      "ceresco-ne"
+     ],
+     "event": null
+    }
+   ]
+  },
+  {
+   "id": "ekwall",
+   "title": "Kisa and Huskvarna to Galesburg: the Ekstrands and Ekwalls",
+   "intro": "Two Swedish families arrive in the same Illinois town twelve years apart.",
+   "steps": [
+    {
+     "title": "Two parishes in southern Sweden",
+     "text": "Magnus Persson and Catharina Andersdotter married at Kisa in Östergötland in 1817, and their son Anders Petter Ekstrand was born there the next year. About 120 km away, Lars Ekvall lived and died at Hakarp near Jönköping; his son Magnus Larsson Ekwall was born in 1813.",
+     "year": 1818,
+     "people": [
+      "LVSQ-TFQ",
+      "LVSQ-YTX",
+      "LVSQ-B6R",
+      "26KF-XMV",
+      "GSMP-NW2"
+     ],
+     "places": [
+      "kisa",
+      "tjarstad",
+      "hakarp",
+      "vastraeneby"
+     ],
+     "event": null
+    },
+    {
+     "title": "A wedding in the year Kisa began to empty",
+     "text": "Anders Petter married Sara Maja Persdotter at Tjärstad, the parish next to Kisa, in 1845.",
+     "year": 1845,
+     "people": [
+      "LVSQ-B6R",
+      "LVSJ-2NP"
+     ],
+     "places": [
+      "kisa",
+      "tjarstad"
+     ],
+     "event": "se-kisa-1845"
+    },
+    {
+     "title": "The Ekstrands cross",
+     "text": "The tree dates Anders Petter's immigration to Illinois between 1854 and 1858, and Sara Maja's to 1856. Their daughter Sara Karolina was born at Tjärstad in 1854. Anders Petter was naturalized in Knox County, Illinois on 25 September 1860. His mother Catharina, born at Kisa in 1794, died at Galesburg in 1875.",
+     "year": 1860,
+     "people": [
+      "LVSQ-B6R",
+      "LVSJ-2NP",
+      "LVSL-HMJ",
+      "LVSQ-YTX"
+     ],
+     "places": [
+      "kisa",
+      "knox-co-il",
+      "galesburg-il"
+     ],
+     "event": null
+    },
+    {
+     "title": "The Ekwalls follow",
+     "text": "John Ekwall was born at Huskvarna in 1852. The tree gives him an immigration year of 1868, when he was about 16. His parents Magnus and Maja Stina are recorded at Galesburg in 1880.",
+     "year": 1868,
+     "people": [
+      "K8S4-KC2",
+      "GSMP-NW2",
+      "GSMP-638"
+     ],
+     "places": [
+      "huskvarna",
+      "galesburg-il"
+     ],
+     "event": "se-famine"
+    },
+    {
+     "title": "Galesburg to Shickley",
+     "text": "John Ekwall married Sara Karolina Ekstrand in Galesburg in 1878, and their daughter May Nora was born there in 1880. By 1900 they were at Shickley in Fillmore County, Nebraska, where John's father Magnus had died in 1896. John died at Shickley in 1938.",
+     "year": 1900,
+     "people": [
+      "K8S4-KC2",
+      "LVSL-HMJ",
+      "LLCP-TJT",
+      "GSMP-NW2"
+     ],
+     "places": [
+      "galesburg-il",
+      "shickley-ne"
+     ],
+     "event": null
+    }
+   ]
+  },
+  {
+   "id": "hauser",
+   "title": "Spaichingen and Steinenbronn to Fremont: the Hausers and Launers",
+   "intro": "Two families from Württemberg, one Catholic town and one village near Stuttgart, join in Omaha.",
+   "steps": [
+    {
+     "title": "Subjects of Austria",
+     "text": "The Hausers can be followed in Spaichingen back to Jakob \"Kohle\" Hauser, born in 1653. Josef \"Kole\" Hauser was born there in 1735 and died in 1771. All through these generations the town belonged to Austria.",
+     "year": 1750,
+     "people": [
+      "M7LK-QTH",
+      "M7LK-QRF",
+      "M7LK-QTP",
+      "LZLS-DZP"
+     ],
+     "places": [
+      "spaichingen",
+      "hofen"
+     ],
+     "event": "de-spaichingen-1805"
+    },
+    {
+     "title": "A new king and a hungry year",
+     "text": "Joseph Hauser and Judith Braun married at Spaichingen in 1792. Their son Matthias was born at Hofen, on the edge of the town, in 1806, the year it passed to Württemberg. Joseph died at Hofen in 1816; the tree does not say of what.",
+     "year": 1816,
+     "people": [
+      "M7LK-QRP",
+      "M7LK-Q5B",
+      "M7LK-QR4"
+     ],
+     "places": [
+      "spaichingen",
+      "hofen"
+     ],
+     "event": "de-1816"
+    },
+    {
+     "title": "Matthias stays, his son leaves",
+     "text": "Matthias married Magdalena Merkt at Spaichingen in 1840. Both lived out their lives at Hofen; Matthias died there in 1898 at about 92. Their son Johann Nepomuk was born at Hofen in 1852, and the tree gives him an immigration year of 1869.",
+     "year": 1869,
+     "people": [
+      "M7LK-QR4",
+      "M7LK-WKW",
+      "LZLS-8HJ"
+     ],
+     "places": [
+      "hofen",
+      "spaichingen"
+     ],
+     "event": "de-emigration"
+    },
+    {
+     "title": "A widow sails from Bremen",
+     "text": "At Steinenbronn, a village south of Stuttgart, Johannes Launer married Rosina Catherina Basler in 1858. Johannes died in 1876. The tree has an emigration entry for Rosina dated 22 March 1880: she came by ship with five children from Bremen to New York and settled at Hooper, Nebraska, with her brothers. Her daughter Margaret had been born at Steinenbronn in 1866.",
+     "year": 1880,
+     "people": [
+      "KCYW-B36",
+      "KHB2-DKM",
+      "LZLS-8W8"
+     ],
+     "places": [
+      "steinenbronn",
+      "nyc-ny",
+      "fremont-ne"
+     ],
+     "event": "de-emigration"
+    },
+    {
+     "title": "Married in Omaha, settled in Fremont",
+     "text": "Johann Nepomuk Hauser married Margaret Rose Launer in Omaha in 1883. Rosina died at Fremont that same year. Their son Harry was born at Fremont in 1884, and the family is recorded there in 1900. Harry was living in Omaha by 1940.",
+     "year": 1900,
+     "people": [
+      "LZLS-8HJ",
+      "LZLS-8W8",
+      "M7LK-ST4",
+      "KCYW-B36"
+     ],
+     "places": [
+      "omaha-ne",
+      "fremont-ne"
+     ],
+     "event": null
+    }
+   ]
+  },
+  {
+   "id": "beninato",
+   "title": "Milazzo and Corleone to Omaha: the Beninatos and Baglios",
+   "intro": "Two Sicilian families who met in Nebraska.",
+   "steps": [
+    {
+     "title": "Milazzo under the Bourbons",
+     "text": "Saverio Benenato was born in Sicily about 1804. His son Antonino was born at Milazzo, a port on the north-east coast, in 1840. The tree records Antonino's birthplace as Milazzo, \"Two Sicilies\", the kingdom that then ruled the island.",
+     "year": 1840,
+     "people": [
+      "PNVS-RLY",
+      "PNVS-T5S",
+      "L6JX-G78",
+      "L6JX-GCQ"
+     ],
+     "places": [
+      "milazzo",
+      "sicily"
+     ],
+     "event": null
+    },
+    {
+     "title": "A wedding after the battle",
+     "text": "Antonino Benenato and Francesca Berte' married at Milazzo on 7 November 1860.",
+     "year": 1860,
+     "people": [
+      "L6JX-G78",
+      "L6JX-GCQ"
+     ],
+     "places": [
+      "milazzo"
+     ],
+     "event": "it-1860"
+    },
+    {
+     "title": "Across to Iowa",
+     "text": "Their son Giovanni was born at Milazzo in 1874 and married Rosa Berte in Italy in 1899. By 1900 Giovanni, Rosa and his mother Francesca are recorded at Clinton, Iowa. The tree carries three different immigration years for Giovanni (1890, 1897 and 1900) and gives his father Antonino 1891, so the family may have crossed in stages.",
+     "year": 1900,
+     "people": [
+      "2Z4D-MTH",
+      "L6JX-G5H",
+      "L6JX-GCQ",
+      "L6JX-G78"
+     ],
+     "places": [
+      "milazzo",
+      "clinton-ia"
+     ],
+     "event": "it-emigration"
+    },
+    {
+     "title": "St. Louis, then Omaha",
+     "text": "Giovanni and Rosa were in St. Louis in 1910. Their son Frank was born in Omaha in 1913, and the family is recorded there in 1920. Leoluca Baglio, born at Corleone in western Sicily in 1877, and his wife Antonina Loreno were in Omaha by 1920 as well; their daughter Rose Marie was born in Nebraska in 1913.",
+     "year": 1920,
+     "people": [
+      "2Z4D-MTH",
+      "L6JX-G5H",
+      "2Z4D-S2S",
+      "GPS9-MKT",
+      "GPSM-KCZ",
+      "GZDG-18P"
+     ],
+     "places": [
+      "stlouis-mo",
+      "omaha-ne"
+     ],
+     "event": null
+    },
+    {
+     "title": "Frank and Rose Marie",
+     "text": "Frank Beninato married Rose Marie Baglio in Sarpy County, just south of Omaha, in 1934. Frank's record gives his occupation as \"Laborer Butcher\". His grandparents Antonino and Francesca had both died in Omaha, in 1922 and 1910.",
+     "year": 1934,
+     "people": [
+      "2Z4D-S2S",
+      "GZDG-18P"
+     ],
+     "places": [
+      "omaha-ne",
+      "sarpy-co-ne"
+     ],
+     "event": "ne-stockyards"
+    }
+   ]
+  },
+  {
+   "id": "brady",
+   "title": "Tipperary, Rochdale and Dublin to the Republican valley: the Hayes and Brady lines",
+   "intro": "Two Irish families that took different routes to the same Iowa county.",
+   "steps": [
+    {
+     "title": "Ireland",
+     "text": "James Joseph Hayes and Catherine Boyle were both born in County Tipperary, in 1800 and 1801. James's parents are recorded as James Hayes of Tipperary and Margaret Fitzgerald of Waterford. John Michael Brady was born in Dublin in 1807.",
+     "year": 1810,
+     "people": [
+      "LVJ7-B93",
+      "LVJ7-BW8",
+      "PMH9-6BF",
+      "PMH9-Z2P",
+      "L526-44F"
+     ],
+     "places": [
+      "tipperary",
+      "waterford-ie",
+      "dublin"
+     ],
+     "event": null
+    },
+    {
+     "title": "A son born in a Lancashire mill town",
+     "text": "John J Hayes, son of James Joseph and Catherine, was born at Rochdale in England in June 1837. So the Hayes family had left Tipperary for England before the famine.",
+     "year": 1837,
+     "people": [
+      "LVZ3-TG3",
+      "LVJ7-B93",
+      "LVJ7-BW8"
+     ],
+     "places": [
+      "tipperary",
+      "rochdale"
+     ],
+     "event": "uk-rochdale"
+    },
+    {
+     "title": "The famine years",
+     "text": "The tree records the older James Hayes's death in Ireland on 1 November 1847 and his wife Margaret's at Fort Meigs, Ohio in September 1848; neither entry has a source. The Bradys were already across the ocean: Michael Brady was born in Nova Scotia in 1845, and the family is recorded in Iowa County, Iowa in 1850. Bridget Conway, Michael's mother, died in Jackson County, Iowa that year.",
+     "year": 1848,
+     "people": [
+      "PMH9-6BF",
+      "PMH9-Z2P",
+      "L526-44F",
+      "G8DW-FPY",
+      "GBWS-2QK"
+     ],
+     "places": [
+      "tipperary",
+      "novascotia",
+      "jackson-co-ia"
+     ],
+     "event": "ie-famine"
+    },
+    {
+     "title": "Worcester, then Iowa",
+     "text": "John J Hayes married Mary Catherine Crawford at Worcester, Massachusetts in 1854. She is recorded at Cairncastle in County Antrim in 1851. Their daughter Mary Jane was born in Jackson County, Iowa in 1864, and John's father James Joseph died at La Motte in the same county in 1861. (The tree also gives John an immigration year of 1860, which does not fit his 1854 marriage.)",
+     "year": 1864,
+     "people": [
+      "LVZ3-TG3",
+      "LZ1V-57L",
+      "LZ1V-54H",
+      "LVJ7-B93"
+     ],
+     "places": [
+      "worcester-ma",
+      "jackson-co-ia",
+      "lamotte-ia"
+     ],
+     "event": null
+    },
+    {
+     "title": "West to Nebraska",
+     "text": "Michael Brady married Mary Jane Hayes in Jackson County in 1884. By 1900 they were at Stratton in south-west Nebraska. Their son Eugene was born in 1888.",
+     "year": 1900,
+     "people": [
+      "GBWS-2QK",
+      "LZ1V-54H",
+      "LT5X-2P2"
+     ],
+     "places": [
+      "jackson-co-ia",
+      "stratton-ne"
+     ],
+     "event": null
+    },
+    {
+     "title": "Haigler to Omaha",
+     "text": "Eugene Brady married Jessa Journey at McCook in 1922. In 1930 they were at Haigler, in the far corner of Nebraska, with their daughter Mary Rose, born in 1925. Jessa is recorded in Omaha by 1935 and Mary Rose in 1940.",
+     "year": 1935,
+     "people": [
+      "LT5X-2P2",
+      "K2JW-LVZ",
+      "LY2Q-C48"
+     ],
+     "places": [
+      "haigler-ne",
+      "mccook-ne",
+      "omaha-ne"
+     ],
+     "event": "us-dust-bowl"
+    }
+   ]
+  },
+  {
+   "id": "clements",
+   "title": "Connecticut to the Loup valley: the Beldens, Curtisses and Clementses",
+   "intro": "New England families who moved west a step at a time: Ohio, Michigan, Nebraska.",
+   "steps": [
+    {
+     "title": "Connecticut in 1775",
+     "text": "Ethan Curtis was born at Wallingford, Connecticut in 1753, and Charles Belden at Canaan in the north-west corner of the colony in 1754. The tree has a military service entry for Ethan from 4 May to 18 December 1775, in a Connecticut regiment at the camps around Boston.",
+     "year": 1775,
+     "people": [
+      "L8RM-6R3",
+      "L8RM-XMW",
+      "LH84-6M4",
+      "LH84-D2S"
+     ],
+     "places": [
+      "wallingford-ct",
+      "canaan-ct"
+     ],
+     "event": "us-boston-1775"
+    },
+    {
+     "title": "New Connecticut",
+     "text": "The next Charles Belden was born at Canaan in 1787 and died at Middlefield in Geauga County, Ohio in 1846. Cyrus Clements was born at Middlefield in 1830. George Willis Curtiss, born at Wallingford in 1801, married at Bristol, Connecticut in 1826 and had a daughter, Catharine, in Allen County, Ohio in 1831.",
+     "year": 1831,
+     "people": [
+      "LH84-6SJ",
+      "9FW7-KBS",
+      "LQRG-Q1V",
+      "L4BR-GX7",
+      "LYXP-JR7",
+      "LH3K-QF7"
+     ],
+     "places": [
+      "canaan-ct",
+      "wallingford-ct",
+      "middlefield-oh",
+      "allen-co-oh"
+     ],
+     "event": "us-western-reserve"
+    },
+    {
+     "title": "On to Michigan",
+     "text": "In 1850 Cyrus Clements married Mary Elizabeth Hughes in Geauga County, and Milton Belden married Catharine Curtis in Union County, Ohio. By 1860 both couples were in Allegan County in western Michigan, where Cyrus's father Jesse Clements had died in 1854.",
+     "year": 1860,
+     "people": [
+      "LQRG-Q1V",
+      "LQRG-SNR",
+      "KZTQ-GMF",
+      "LH3K-QF7",
+      "MCRC-LJP"
+     ],
+     "places": [
+      "geauga-co-oh",
+      "union-co-oh",
+      "allegan-co-mi"
+     ],
+     "event": "us-erie-canal"
+    },
+    {
+     "title": "Michigan to the Loup",
+     "text": "Eugene Lovejoy Clements married Eva Belden in Allegan County in 1874, and their son Barton was born there in 1882. By 1900 the family was at North Loup in Valley County, Nebraska. Eugene's father Cyrus died at Ord, the county seat, in 1898.",
+     "year": 1900,
+     "people": [
+      "LHZK-N5F",
+      "KNBD-MVQ",
+      "LQRG-NZQ",
+      "LQRG-Q1V"
+     ],
+     "places": [
+      "allegan-co-mi",
+      "northloup-ne",
+      "ord-ne"
+     ],
+     "event": "ne-1890s"
+    },
+    {
+     "title": "Ord",
+     "text": "Barton Clements married Jessie Frances Reeves in 1905. Their daughter Eva Norine was born at Ord in 1909. Barton died there in 1917, aged about 35, and Eva was living in Omaha by 1930.",
+     "year": 1917,
+     "people": [
+      "LQRG-NZQ",
+      "L5FC-Z6C",
+      "LR1M-GL6"
+     ],
+     "places": [
+      "ord-ne",
+      "northloup-ne",
+      "omaha-ne"
+     ],
+     "event": null
+    }
+   ]
+  },
+  {
+   "id": "sumner",
+   "title": "Kentucky, Indiana, Iowa, Nebraska: the Sumners and Reeveses",
+   "intro": "Frontier families who kept moving to the newest country open for settlement.",
+   "steps": [
+    {
+     "title": "Across the Ohio River",
+     "text": "Rev. Thomas Sumner is recorded in Logan County, Kentucky in 1810, where his son Seward was born about 1807. By 1815 he was on a tax list in Perry County, Indiana, and by 1820 in Spencer County. The Cummins sisters Elizabeth and Lucinda were born in Breckinridge County, Kentucky in 1804 and 1811.",
+     "year": 1815,
+     "people": [
+      "GDV4-S48",
+      "K16M-3PD",
+      "L8R5-F22",
+      "9M4W-SHS",
+      "L78L-MYB"
+     ],
+     "places": [
+      "logan-co-ky",
+      "breckinridge-co-ky",
+      "perry-co-in",
+      "spencer-co-in"
+     ],
+     "event": "us-northwest"
+    },
+    {
+     "title": "The church at Little Pigeon Creek",
+     "text": "Seward Sumner married Elizabeth Cummins in Indiana in 1825, and their son Luther was born in Spencer County in 1830. The tree lists Seward's father Thomas as moderator of Little Pigeon Creek Baptist Church in 1829 and as its pastor from 1831 to 1836.",
+     "year": 1830,
+     "people": [
+      "GDV4-S48",
+      "K16M-3PD",
+      "L8R5-F22",
+      "24WY-Y8C"
+     ],
+     "places": [
+      "spencer-co-in",
+      "perry-co-in"
+     ],
+     "event": "us-little-pigeon"
+    },
+    {
+     "title": "Iowa",
+     "text": "Seward and Elizabeth are recorded in Appanoose County, Iowa in 1850; a life sketch on FamilySearch says they settled at Moravia in 1849. Luther married Huldah Vandover there in 1852, and their daughter Elizabeth was born in 1859.",
+     "year": 1852,
+     "people": [
+      "K16M-3PD",
+      "L8R5-F22",
+      "24WY-Y8C",
+      "KJZX-VTL"
+     ],
+     "places": [
+      "appanoose-co-ia",
+      "moravia-ia"
+     ],
+     "event": "us-iowa"
+    },
+    {
+     "title": "First family in Omaha",
+     "text": "On another line, Jesse Reeves was born in Grayson County, Virginia in 1832. He was in Madison County, Iowa in 1850 and married Elizabeth Barlow there in 1851. Their son William Nebraska Reeves was born in Omaha on 2 October 1854.",
+     "year": 1854,
+     "people": [
+      "KZ14-RJH",
+      "K4XP-HBD",
+      "MKQG-MDF",
+      "LKBB-M7Y"
+     ],
+     "places": [
+      "grayson-co-va",
+      "madison-co-ia",
+      "omaha-ne"
+     ],
+     "event": "us-1854"
+    },
+    {
+     "title": "The war reaches the Sumners",
+     "text": "Huldah died at Moravia in 1861. The tree records that Luther enlisted in the 36th Iowa Infantry in August 1862, was sent to a military hospital at Keokuk, and died there on 25 January 1863. In 1870 their daughter Elizabeth, aged about 11, was living with her Sumner grandparents.",
+     "year": 1863,
+     "people": [
+      "24WY-Y8C",
+      "KJZX-VTL",
+      "L27Q-X4J",
+      "K16M-3PD"
+     ],
+     "places": [
+      "moravia-ia",
+      "keokuk-ia",
+      "monroe-co-ia"
+     ],
+     "event": "us-keokuk"
+    },
+    {
+     "title": "The two lines meet",
+     "text": "William Nebraska Reeves married Elizabeth Sumner in Nebraska in 1877. Their daughter Jessie Frances was born in Omaha in 1884, and by 1900 the family was in Valley County. William died at Comstock in 1902. His grandmother Elizabeth Doughton, born in Virginia in 1799, had died in Omaha in 1892.",
+     "year": 1900,
+     "people": [
+      "MKQG-MDF",
+      "L27Q-X4J",
+      "L5FC-Z6C",
+      "LKBB-M7Y"
+     ],
+     "places": [
+      "omaha-ne",
+      "valley-co-ne",
+      "comstock-ne"
+     ],
+     "event": null
+    }
+   ]
+  },
+  {
+   "id": "journey",
+   "title": "Baden and Maryland to the Republican valley: the Hamms, Journeys and Allens",
+   "intro": "A German family and two American ones that ended up on the same stretch of river.",
+   "steps": [
+    {
+     "title": "Villages around Karlsruhe",
+     "text": "Johann Friederich Hamm was born at Wössingen in Baden in 1751 and married Barbara Kaucher at Göbrichen in 1776. Christoph Kornmueller, born at Rüppurr in 1751, married Margaretha Karcher at Langensteinbach in 1780.",
+     "year": 1780,
+     "people": [
+      "K23T-2X4",
+      "G6Y2-8JV",
+      "KCYJ-DQC",
+      "K23T-2QB"
+     ],
+     "places": [
+      "wossingen",
+      "gobrichen",
+      "ruppurr",
+      "langensteinbach"
+     ],
+     "event": null
+    },
+    {
+     "title": "To Ohio in 1826",
+     "text": "Their children Georg Jacob Hamm and Mary Magdalene Kornmuller married at Langensteinbach in 1813. The tree records Georg Jacob's immigration in 1826, and he appears on a tax list in Fairfield County, Ohio in 1834. He died there in 1839.",
+     "year": 1826,
+     "people": [
+      "2WNR-3LQ",
+      "K2Y3-1KM"
+     ],
+     "places": [
+      "langensteinbach",
+      "spielberg",
+      "fairfield-co-oh"
+     ],
+     "event": "de-emigration"
+    },
+    {
+     "title": "Hamm marries Journey",
+     "text": "Their daughter Sarah Elizabeth, born in Ohio in 1832, married William Thomas Journey in Fairfield County in 1852. William's father John was born in Montgomery County, Maryland in 1789 and died in Jay County, Indiana in 1853. Sarah and William were in Adams County, Indiana in 1860, where their son Joseph Henry was born, in Iowa by 1870 and in Page County, Iowa in 1880. Sarah's mother Mary Magdalene died in Page County in 1870.",
+     "year": 1860,
+     "people": [
+      "KVVQ-TJ7",
+      "L4DR-RQ9",
+      "LVZG-D8C",
+      "LD89-B16",
+      "K2Y3-1KM"
+     ],
+     "places": [
+      "fairfield-co-oh",
+      "adams-co-in",
+      "jay-co-in",
+      "page-co-ia"
+     ],
+     "event": null
+    },
+    {
+     "title": "The Allens take up land",
+     "text": "Byron Allen, born in New York in 1841, married Emily Kennedy in Mitchell County, Iowa in 1862. They are recorded in Nebraska in 1870 and in Gosper County in 1880. Their daughter Phoebe Melissa married Joseph Henry Journey in Frontier County in 1893.",
+     "year": 1880,
+     "people": [
+      "2QJD-D2H",
+      "2QJD-D2P",
+      "2SJ2-PHY",
+      "LD89-B16"
+     ],
+     "places": [
+      "mitchell-co-ia",
+      "gosper-co-ne",
+      "frontier-co-ne"
+     ],
+     "event": "us-homestead"
+    },
+    {
+     "title": "The river in 1935",
+     "text": "Joseph and Phoebe were in Otoe County in 1900, at Arapahoe in 1910 and at Max in Dundy County by 1930. Joseph is still recorded in Dundy County in 1935. Phoebe died at Max in 1939 and Joseph in 1941. Their daughter Jessa was in Omaha by 1935.",
+     "year": 1935,
+     "people": [
+      "LD89-B16",
+      "2SJ2-PHY",
+      "K2JW-LVZ"
+     ],
+     "places": [
+      "max-ne",
+      "dundy-co-ne",
+      "arapahoe-ne",
+      "omaha-ne"
+     ],
+     "event": "ne-flood-1935"
+    }
+   ]
+  }
+ ]
+}

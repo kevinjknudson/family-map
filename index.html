@@ -73,8 +73,27 @@
   </aside>
 
   <div class="mapwrap">
+    <div class="viewbar">
+      <div class="segmented" role="group" aria-label="View">
+        <button type="button" id="view-map" aria-pressed="true">Map</button>
+        <button type="button" id="view-tree" aria-pressed="false">Family tree</button>
+      </div>
+      <label for="tour-pick" class="visually-hidden">Guided tours</label>
+      <select id="tour-pick"><option value="">Take a guided tour…</option></select>
+    </div>
     <div id="map" role="application" aria-label="Map of family events. Use the list of people to reach the same information by keyboard."></div>
 
+    <div id="tree" class="tree" hidden>
+      <div class="treebar">
+        <p>Each ring is one generation, grandparents in the middle. Father's side is on the left. Dashed gaps are parents the tree does not record; pale outer wedges are ancestors whose pages have not been read yet.</p>
+        <div class="zoom" role="group" aria-label="Chart size">
+          <button type="button" id="tree-out" aria-label="Make the chart smaller">−</button>
+          <button type="button" id="tree-in" aria-label="Make the chart bigger">+</button>
+        </div>
+      </div>
+      <div id="tree-scroll" class="tree-scroll" tabindex="0" role="application" aria-label="Family tree chart. Use the arrow keys to move between people: up for a parent, down for the child, left and right along a generation. Press Enter to open a person."></div>
+    </div>
+    <section id="tour" class="tour" aria-label="Guided tour" aria-live="polite" hidden></section>
     <section class="timeline" aria-label="Timeline">
       <button type="button" id="play" aria-label="Play through the years">Play</button>
       <output id="year-out" for="year" class="year">1850</output>
@@ -105,5 +124,6 @@
 
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="js/app.js"></script>
+<script src="js/tree.js"></script>
 </body>
 </html>

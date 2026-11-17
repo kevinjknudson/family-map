@@ -6,11 +6,12 @@ An interactive map of one family's ancestors: where each generation was born, li
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The map: dots for life events coloured by generation, lines from a parent's birthplace to a child's, a timeline slider with a Play button, filters by side of the family and by great-grandparent surname, and a panel for each person. |
+| `index.html` | The map: dots for life events coloured by generation, lines from a parent's birthplace to a child's, a timeline slider with a Play button, filters by side of the family and by great-grandparent surname, and a panel for each person. It also has eight guided tours (one per family line) and a Family tree view: a fan chart of every ancestor that opens the same person panel. |
 | `gaps.html` | "Gaps and questions": missing facts, conflicts and lines that end, for relatives who want to help. |
 | `data/people.json` | One entry per ancestor, keyed by FamilySearch ID. |
 | `data/places.json` | Every place on the map: name as recorded, modern name, coordinates, how exact the match is, and the country at the time. |
 | `data/context.json` | Historical background, each item with sources, linked to people and to places and years. |
+| `data/tours.json` | The guided tours. Each step has a title, a few sentences, a year, the people to highlight and the places to zoom to. Edit the wording directly in this file. |
 | `data/catalog.md` | A readable summary of the whole tree by generation, ending with the gaps. |
 | `data/gaps.json` | The same gaps as a data file, used by `gaps.html`. |
 | `scripts/` | The small Python scripts and the place list that produce the files in `data/`. |
@@ -41,7 +42,8 @@ then open http://localhost:8000 in a browser.
 2. **Rebuild the private catalog:** `python3 scripts/parse_raw.py`
 3. **Add any new places** to `scripts/gazetteer.txt` (one row per place: how exact it is, which historical state it belonged to, and the modern name to look up). Look up the coordinates in Nominatim and add them to `private/geocode_raw.txt`.
 4. **Rebuild the public files:** `python3 scripts/build_data.py` then `python3 scripts/build_context.py`. The first prints any place it could not put on the map.
-5. **Add history** by adding an event (with at least one source link) to `scripts/build_context.py`.
-6. **Check** that no living person is in `data/` (search for their names and FamilySearch IDs), look at the site locally, then commit and push. GitHub Pages serves the new version within a few minutes.
+5. **Edit or add a tour** in `data/tours.json`. Use only facts that are in `data/people.json`; people are referred to by FamilySearch ID and places by their id in `data/places.json`.
+6. **Add history** by adding an event (with at least one source link) to `scripts/build_context.py`.
+7. **Check** that no living person is in `data/` (search for their names and FamilySearch IDs), look at the site locally, then commit and push. GitHub Pages serves the new version within a few minutes.
 
 To correct a fact, correct it on FamilySearch (and attach a source there), then repeat steps 1 to 4 for that person.
