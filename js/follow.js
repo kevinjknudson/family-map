@@ -91,8 +91,23 @@
   }
   function sentence(s) { s = s.replace(/\s+/g, ' ').replace(/ ,/g, ',').trim(); return s.charAt(0).toUpperCase() + s.slice(1) + '. '; }
   function story(p) {
+    if (p.living) {
+      var sp0 = spousesOf(p)[0], kid0 = childrenOf(p)[0], pl0 = anchor(p), w = [];
+      if (pl0) w.push('lives in ' + where(pl0));
+      if (sp0) w.push('is married to ' + clean(sp0.name));
+      if (kid0) w.push('is ' + pro(p, 'the mother', 'the father', 'a parent') + ' of ' + first(kid0));
+      return first(p) + ' is living, so this page keeps the details short. ' + (w.length ? clean(p.name) + ' ' + w.join(', ').replace(/, ([^,]*)$/, ' and $1') + '.' : '');
+    }
     if (!p.cataloged) return 'Only a name' + (p.birth_year || p.death_year ? ' and years are' : ' is') + ' known here so far, taken from a child\'s page. This person\'s own page has not been read yet.';
     var n = first(p), he = pro(p, 'she', 'he', 'they'), his = pro(p, 'her', 'his', 'their'), was = he === 'they' ? 'were' : 'was', t = '';
+    var bare = !p.birth_year && !p.death_year && !placeOf(p.birth) && !placeOf(p.death) && !placeOf(p.christening);
+    if (bare) {
+      var sp1 = spousesOf(p)[0], kid1 = childrenOf(p)[0], live = (p.events || []).map(placeOf).filter(Boolean)[0], u = [];
+      if (live) u.push('lived in ' + where(live));
+      if (sp1) u.push('was married to ' + clean(sp1.name));
+      if (kid1) u.push('was ' + pro(p, 'the mother', 'the father', 'a parent') + ' of ' + first(kid1));
+      return 'No dates or places are recorded for ' + clean(p.name) + ' yet. ' + (u.length ? he.charAt(0).toUpperCase() + he.slice(1) + ' ' + u.join(', ').replace(/, ([^,]*)$/, ' and $1') + '.' : '');
+    }
     var b = placeOf(p.birth) ? p.birth : p.christening, bp = placeOf(b), then = b && b.place && b.place.country_then, chr = b && b === p.christening && !placeOf(p.birth);
     if (p.birth_year || bp) {
       t += sentence(n + ' was ' + (chr ? 'christened ' : 'born ') + when(chr ? b : p.birth, chr ? b.year : p.birth_year) + (bp ? ' in ' + where(bp) : ''));
@@ -147,7 +162,7 @@
     }
     return '<h3>What was going on</h3>' + one(ls[0]) + (ls.length > 1 ? '<details><summary>' + (ls.length - 1) + ' more from these years</summary>' + ls.slice(1).map(one).join('') + '</details>' : '');
   }
-  var TAG = { added: ['ok', 'Probable'], possible: ['thin', 'Possible'], 'ruled out': ['none', 'Ruled out'], detail: ['ok', 'New detail'] };
+  var TAG = { family: ['thin', 'Family memory'], added: ['ok', 'Probable'], possible: ['thin', 'Possible'], 'ruled out': ['none', 'Ruled out'], detail: ['ok', 'New detail'] };
   function found(p) {
     var l = fm.findings[p.id] || []; if (!l.length) return '';
     return '<h3>What our research found</h3>' + l.map(function (f) {

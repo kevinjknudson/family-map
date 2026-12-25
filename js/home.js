@@ -48,7 +48,7 @@
         (f ? '<p><strong>' + esc(f.title) + '.</strong> ' + esc(f.text) + '</p>' : '') + '<p class="h-act"><button type="button" class="primary" data-story="' + esc(kid.id) + '">See where to look next</button></p>';
     }
     var n = short(p.name).split(' ')[0];
-    return h + '<h2>' + esc(p.name) + '</h2><p class="f-life">' + esc(p.lifespan) + '. ' + role(picked) + (p.research ? '. Added by this site\'s research' : '') + '.</p><p class="h-act">' + (picked === '+' && focus !== '+' && fm.sideLine ? '<button type="button" class="primary" data-focus="+">Show ' + esc(n) + '\u2019s own family tree</button>' : '') + '<button type="button" class="primary" data-story="' + esc(id) + '">Read ' + esc(n) + '\'s story</button>' +
+    return h + '<h2>' + esc(p.name) + '</h2><p class="f-life">' + esc(p.lifespan) + '. ' + role(picked) + (!p.research ? '' : ((fm.findings[id] || [])[0] || {}).status === 'family' ? '. Remembered by the family' : '. Added by this site\u2019s research') + '.</p><p class="h-act">' + (picked === '+' && focus !== '+' && fm.sideLine ? '<button type="button" class="primary" data-focus="+">Show ' + esc(n) + '\u2019s own family tree</button>' : '') + '<button type="button" class="primary" data-story="' + esc(id) + '">Read ' + esc(n) + '\'s story</button>' +
       (picked !== focus && (at[picked + 'F'] || at[picked + 'M']) ? '<button type="button" data-focus="' + picked + '">Show ' + esc(n) + '\'s ancestors</button>' : '') +
       '<button type="button" data-person="' + esc(id) + '">Every recorded fact</button></p>' +
       (at[picked + 'F'] || at[picked + 'M'] ? '' : '<p>This line ends here: no parents are known for ' + esc(n) + '.</p>');

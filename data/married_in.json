@@ -113,6 +113,18 @@
    "countries_at_time": [],
    "source": "entered by hand",
    "note": null
+  },
+  "nyc": {
+   "id": "nyc",
+   "modern_name": "New York, New York, USA",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
   }
  },
  "people": {
@@ -2138,6 +2150,147 @@
    "notes": null,
    "life_sketch": null,
    "other_parent_sets": null
+  },
+  "R-VERDEROSA-ROCKY": {
+   "id": "R-VERDEROSA-ROCKY",
+   "name": "Rocky Verderosa",
+   "sex": "Male",
+   "generation": 3,
+   "lifespan": "Deceased",
+   "birth_year": null,
+   "death_year": null,
+   "cataloged": true,
+   "research": true,
+   "married_in": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "+FF"
+   ],
+   "sides": [],
+   "branches": [
+    "Verderosa"
+   ],
+   "birth": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "living": false,
+   "marriages": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": null,
+     "spouse_id": "R-VERDEROSA-MARLENE",
+     "spouse_name": "Marlene Verderosa",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": {
+      "recorded": "New York, New York, United States",
+      "place_id": "nyc",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "L-MATTHEW"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "Known in the family as Rocky. His given name is not recorded here yet.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "R-VERDEROSA-MARLENE": {
+   "id": "R-VERDEROSA-MARLENE",
+   "name": "Marlene Verderosa",
+   "sex": "Female",
+   "generation": 3,
+   "lifespan": "Living",
+   "birth_year": null,
+   "death_year": null,
+   "cataloged": true,
+   "research": true,
+   "married_in": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "+FM"
+   ],
+   "sides": [],
+   "branches": [
+    "Verderosa"
+   ],
+   "birth": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "christening": null,
+   "death": null,
+   "burial": null,
+   "living": true,
+   "marriages": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": null,
+     "spouse_id": "R-VERDEROSA-ROCKY",
+     "spouse_name": "Rocky Verderosa",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": {
+      "recorded": "New York, New York, United States",
+      "place_id": "nyc",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "L-MATTHEW"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
   }
  },
  "findings": {
@@ -2322,6 +2475,34 @@
       "title": "Catherine Wynne obituary (2009)",
       "publisher": "The Washington Post, via Legacy.com",
       "url": "https://www.legacy.com/us/obituaries/washingtonpost/name/catherine-wynne-obituary?id=5634835"
+     }
+    ]
+   }
+  ],
+  "R-VERDEROSA-ROCKY": [
+   {
+    "status": "family",
+    "title": "Remembered by the family, not yet in any record",
+    "text": "Matthew's father, of New York City. Nothing here comes from a record: FamilySearch has no page for either of them, and the only Verderosa listings found online were people-search sites, which this project does not use. A death notice or a marriage record would confirm the names and add dates. Matthew or Cathleen may know the borough, the parish, or where Rocky worked, which would be enough to find him.",
+    "sources": [
+     {
+      "title": "Told by the family",
+      "publisher": "Kevin Knudson, December 2026",
+      "url": null
+     }
+    ]
+   }
+  ],
+  "R-VERDEROSA-MARLENE": [
+   {
+    "status": "family",
+    "title": "Remembered by the family, not yet in any record",
+    "text": "Matthew's mother, of New York City. Nothing here comes from a record: FamilySearch has no page for either of them, and the only Verderosa listings found online were people-search sites, which this project does not use. A death notice or a marriage record would confirm the names and add dates. Matthew or Cathleen may know the borough, the parish, or where Rocky worked, which would be enough to find him.",
+    "sources": [
+     {
+      "title": "Told by the family",
+      "publisher": "Kevin Knudson, December 2026",
+      "url": null
      }
     ]
    }

@@ -27,7 +27,7 @@
       d.gaps.line_ends = d.gaps.line_ends.filter(function (x) { return !fd.parents[x.id]; });
       toc += '<li><a href="#found">What our research found</a></li>';
       html += '<section><h3 id="found">What our research found</h3><p>These come from this site\'s own searches, not from the FamilySearch tree. Only the ones marked probable were added to the tree.</p><ul>' + Object.keys(fd.findings).filter(function (id) { return ppl[id]; }).map(function (id) {
-        return fd.findings[id].map(function (f) { return '<li>' + who(ppl[id]) + '<br><strong>' + esc({ added: 'Probable', possible: 'Possible', 'ruled out': 'Ruled out', detail: 'New detail' }[f.status]) + ': ' + esc(f.title) + '.</strong> ' + esc(f.text) + ' <span class="gen">Source: ' + f.sources.map(function (s) { return '<a href="' + esc(s.url) + '">' + esc(s.title) + '</a>, ' + esc(s.publisher); }).join('; ') + '</span></li>'; }).join(''); }).join('') + '</ul></section>';
+        return fd.findings[id].map(function (f) { return '<li>' + who(ppl[id]) + '<br><strong>' + esc({ added: 'Probable', possible: 'Possible', 'ruled out': 'Ruled out', detail: 'New detail', family: 'Family memory' }[f.status]) + ': ' + esc(f.title) + '.</strong> ' + esc(f.text) + ' <span class="gen">Source: ' + f.sources.map(function (s) { return '<a href="' + esc(s.url) + '">' + esc(s.title) + '</a>, ' + esc(s.publisher); }).join('; ') + '</span></li>'; }).join(''); }).join('') + '</ul></section>';
     }
     SECTIONS.forEach(function (s) {
       var rows = (d.gaps[s[0]] || []).slice().sort(function (a, b) { return a.generation - b.generation || a.name.localeCompare(b.name); });
