@@ -69,7 +69,7 @@
   function lines() {
     var at = {}, out = [];
     Object.keys(fm.people).forEach(function (id) { P(id).paths.forEach(function (x) { at[x] = P(id); }); });
-    Object.keys(at).filter(function (x) { return x.length === 3; }).sort().forEach(function (x) {
+    Object.keys(at).filter(function (x) { return /^[FM]{3}$/.test(x); }).sort().forEach(function (x) {
       var end = at[x], top = end, y = x, old = end;
       while (at[y]) { if (at[y].cataloged && at[y].birth_year) top = at[y]; y += 'F'; }
       Object.keys(at).forEach(function (z) {
@@ -285,7 +285,7 @@
     var ps = parentsOf(p).sort(function (a, b) { return a.sex === 'Female' ? 1 : b.sex === 'Female' ? -1 : 0; }), cs = childrenOf(p), ms = spousesOf(p), h;
     h = '<div class="f-scroll"><div class="f-top"><button type="button" class="linkbtn" id="f-back">' + (trail.length > 1 ? 'Back to ' + esc(first(P(trail[trail.length - 2]))) : 'Back to the family tree') + '</button>' +
       (trail.length > 1 ? '<button type="button" class="linkbtn" id="f-restart">Back to the family tree</button>' : '') + '</div>';
-    h += '<h2 tabindex="-1" id="f-name">' + esc(p.name) + '</h2><p class="f-life">' + esc(p.lifespan) + '. ' + (p.generation === 1 ? '' : 'One of the ' + esc(fm.genName(p.generation)) + '.') + '</p>';
+    h += '<h2 tabindex="-1" id="f-name">' + esc(p.name) + '</h2><p class="f-life">' + esc(p.lifespan) + '. ' + (p.generation === 1 ? '' : (fm.sideOf(p) ? 'On Cathleen\'s side of the family.' : 'One of the ' + esc(fm.genName(p.generation)) + '.')) + '</p>';
     h += '<p class="f-story">' + esc(story(p)) + '</p>';
     if (!anchor(p) && p.cataloged && !p.living) h += '<p class="note">The tree gives no place exact enough to map for ' + esc(first(p)) + '.</p>';
     h += history(p) + evidence(p);

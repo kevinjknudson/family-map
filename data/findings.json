@@ -1,6 +1,6 @@
 {
  "note": "Findings from this site's own research. These are not in the FamilySearch tree and stay in this separate file. Status: added (probable, shown in the tree), possible (a lead, not added), ruled out, detail (a missing fact found).",
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "places": {
   "durham-ct": {
    "id": "durham-ct",
@@ -35,6 +35,76 @@
    "modern_country": "United States",
    "recorded_names": [],
    "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "baltimore-md": {
+   "id": "baltimore-md",
+   "modern_name": "Baltimore, Maryland, USA",
+   "lat": 39.2904,
+   "lon": -76.6122,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [
+    "United States"
+   ],
+   "source": "entered by hand",
+   "note": null
+  },
+  "mclean-va": {
+   "id": "mclean-va",
+   "modern_name": "McLean, Fairfax County, Virginia, USA",
+   "lat": 38.9339,
+   "lon": -77.1773,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [
+    "United States"
+   ],
+   "source": "entered by hand",
+   "note": null
+  },
+  "vienna-va": {
+   "id": "vienna-va",
+   "modern_name": "Vienna, Fairfax County, Virginia, USA",
+   "lat": 38.9012,
+   "lon": -77.2653,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [
+    "United States"
+   ],
+   "source": "entered by hand",
+   "note": null
+  },
+  "fairfax-va": {
+   "id": "fairfax-va",
+   "modern_name": "Fairfax, Virginia, USA",
+   "lat": 38.8462,
+   "lon": -77.3064,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [
+    "United States"
+   ],
+   "source": "entered by hand",
+   "note": null
+  },
+  "arlington-va": {
+   "id": "arlington-va",
+   "modern_name": "Arlington National Cemetery, Arlington, Virginia, USA",
+   "lat": 38.8783,
+   "lon": -77.0687,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [
+    "United States"
+   ],
    "source": "entered by hand",
    "note": null
   }
@@ -397,12 +467,367 @@
    "life_sketch": null,
    "research": true,
    "other_parent_sets": null
+  },
+  "R-WYNNE-RICHARD": {
+   "id": "R-WYNNE-RICHARD",
+   "name": "Richard Greeley Wynne",
+   "sex": "Male",
+   "generation": 3,
+   "lifespan": "1924–Deceased",
+   "birth_year": 1924,
+   "death_year": null,
+   "cataloged": true,
+   "research": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/G1GW-3MF",
+   "other_names": [],
+   "paths": [
+    "+MF"
+   ],
+   "sides": [],
+   "branches": [
+    "Wynne"
+   ],
+   "birth": {
+    "date": "January 1924",
+    "estimated": false,
+    "year": 1924,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": {
+     "recorded": "Fairfax, Virginia, United States",
+     "place_id": "fairfax-va",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "R-MULLAN-CATHERINE",
+     "spouse_name": "Catherine Mullan",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [
+    "R-WYNNE-JACK"
+   ],
+   "children_in_line": [
+    "L-EILEEN"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "The tree records a home in McLean, Virginia, in 1980, and a Virginia marriage certificate under the name Richard Greeley Wynne.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "R-MULLAN-CATHERINE": {
+   "id": "R-MULLAN-CATHERINE",
+   "name": "Catherine Mullan Wynne",
+   "sex": "Female",
+   "generation": 3,
+   "lifespan": "1925–2009",
+   "birth_year": 1925,
+   "death_year": 2009,
+   "cataloged": true,
+   "research": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/G1G7-99Y",
+   "other_names": [],
+   "paths": [
+    "+MM"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "7 April 1925",
+    "estimated": false,
+    "year": 1925,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "10 March 2009",
+    "estimated": false,
+    "year": 2009,
+    "place": {
+     "recorded": "Fairfax, Virginia, United States",
+     "place_id": "fairfax-va",
+     "country_then": "United States"
+    }
+   },
+   "burial": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": {
+     "recorded": "Fairfax Memorial Park, Fairfax, Virginia, United States",
+     "place_id": "fairfax-va",
+     "country_then": "United States"
+    }
+   },
+   "marriages": [
+    {
+     "spouse_id": "R-WYNNE-RICHARD",
+     "spouse_name": "Richard Greeley Wynne",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [
+    "R-MULLAN-WILLIAM"
+   ],
+   "children_in_line": [
+    "L-EILEEN"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "Known in the family as Betty. Her brother’s obituary calls her Betty Mullan Wynne.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "R-WYNNE-JACK": {
+   "id": "R-WYNNE-JACK",
+   "name": "Jack Wynne",
+   "sex": "Male",
+   "generation": 4,
+   "lifespan": "?–Deceased",
+   "birth_year": null,
+   "death_year": null,
+   "cataloged": true,
+   "research": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/G1G7-5CH",
+   "other_names": [],
+   "paths": [
+    "+MFF"
+   ],
+   "sides": [],
+   "branches": [
+    "Wynne"
+   ],
+   "birth": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": "Only a name so far. Nothing else is recorded, and the Wynne line stops here.",
+   "marriages": [],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "R-WYNNE-RICHARD"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "R-MULLAN-WILLIAM": {
+   "id": "R-MULLAN-WILLIAM",
+   "name": "William Evans Mullan",
+   "sex": "Male",
+   "generation": 4,
+   "lifespan": "1898–1979",
+   "birth_year": 1898,
+   "death_year": 1979,
+   "cataloged": true,
+   "research": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "+MMF"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "2 May 1898",
+    "estimated": false,
+    "year": 1898,
+    "place": {
+     "recorded": "Maryland, United States",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "14 June 1979",
+    "estimated": false,
+    "year": 1979,
+    "place": null
+   },
+   "burial": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": {
+     "recorded": "Arlington National Cemetery, Arlington, Virginia, United States",
+     "place_id": "arlington-va",
+     "country_then": "United States"
+    }
+   },
+   "marriages": [],
+   "events": [],
+   "facts": [],
+   "parents": [
+    "R-MULLAN-AMBROSE",
+    "R-EVANS-CAROLINE"
+   ],
+   "children_in_line": [
+    "R-MULLAN-CATHERINE"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "A career officer in the United States Navy, who reached rear admiral. His family moved with his postings, including to the Territory of Hawaii. His wife’s name is not settled: online trees give both Rose and Pauline Harkins, with no record for either.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "R-MULLAN-AMBROSE": {
+   "id": "R-MULLAN-AMBROSE",
+   "name": "Ambrose Beauregard Mullan",
+   "sex": "Male",
+   "generation": 5,
+   "lifespan": "1861–1930",
+   "birth_year": 1861,
+   "death_year": 1930,
+   "cataloged": true,
+   "research": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJLK-3KT",
+   "other_names": [],
+   "paths": [
+    "+MMFF"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "24 November 1861",
+    "estimated": false,
+    "year": 1861,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "14 May 1930",
+    "estimated": false,
+    "year": 1930,
+    "place": {
+     "recorded": "Baltimore, Maryland, United States",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "R-EVANS-CAROLINE",
+     "spouse_name": "Caroline Evans",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "R-MULLAN-WILLIAM"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "He and Caroline had ten or more children in Baltimore. One online memorial names his own father as John Paine Mullan (1825–1892); that step is not confirmed here.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "R-EVANS-CAROLINE": {
+   "id": "R-EVANS-CAROLINE",
+   "name": "Caroline \"Carrie\" A. Elizabeth Evans",
+   "sex": "Female",
+   "generation": 5,
+   "lifespan": "1863–1939",
+   "birth_year": 1863,
+   "death_year": 1939,
+   "cataloged": true,
+   "research": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "+MMFM"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "1863",
+    "estimated": false,
+    "year": 1863,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "1939",
+    "estimated": false,
+    "year": 1939,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "R-MULLAN-AMBROSE",
+     "spouse_name": "Ambrose Beauregard Mullan",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "R-MULLAN-WILLIAM"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "Her son William carried her surname as his middle name.",
+   "life_sketch": null,
+   "other_parent_sets": null
   }
  },
  "parents": {
   "KN4M-1GC": [
    "R-GUTHRIE-EPHRAIM",
    "R-STONE-THANKFUL"
+  ],
+  "L-EILEEN": [
+   "R-WYNNE-RICHARD",
+   "R-MULLAN-CATHERINE"
   ]
  },
  "findings": {
@@ -694,6 +1119,113 @@
       "title": "Josephine Baglio record",
       "publisher": "Ancestry (public family trees)",
       "url": "https://www.ancestry.com/genealogy/records/results?firstName=joesphine&lastName=paglia"
+     }
+    ]
+   }
+  ],
+  "R-MULLAN-CATHERINE": [
+   {
+    "status": "added",
+    "title": "Her maiden name was Mullan",
+    "text": "Her 2009 obituary names her daughter Eileen W. Verderosa and her brother and sisters: William Mullan, Sister Mary Christopher and Joanne Tansey. Her brother’s obituary lists the same three and adds a late sister, Betty Mullan Wynne, which is her. The two obituaries confirm each other.",
+    "sources": [
+     {
+      "title": "Catherine Wynne obituary, 2009",
+      "publisher": "The Washington Post, via Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/washingtonpost/name/catherine-wynne-obituary?id=5634835"
+     },
+     {
+      "title": "William Evans Mullan Jr. obituary, 2019",
+      "publisher": "Joseph Gawler’s Sons, via Dignity Memorial",
+      "url": "https://www.dignitymemorial.com/obituaries/washington-dc/william-mullan-8110827"
+     }
+    ]
+   }
+  ],
+  "R-MULLAN-WILLIAM": [
+   {
+    "status": "added",
+    "title": "Her father was a Navy admiral from Baltimore",
+    "text": "Her brother was born in Baltimore in 1923, and his obituary says their father was a Navy officer whose family moved with his postings. A Maryland deaths index gives William Evans Mullan, born 2 May 1898 in Maryland to Ambrose B. Mullan and Caroline Evans, died 14 June 1979 in Montgomery County. A list of Arlington burials records Rear Admiral William Evans Mullan, 1898 to 1979. The link to Catherine rests on the Baltimore birth, the Navy career and the dates, not on a record naming her as his daughter.",
+    "sources": [
+     {
+      "title": "William Evans Mullan Jr. obituary, 2019",
+      "publisher": "Joseph Gawler’s Sons, via Dignity Memorial",
+      "url": "https://www.dignitymemorial.com/obituaries/washington-dc/william-mullan-8110827"
+     },
+     {
+      "title": "William Mullan records",
+      "publisher": "MyHeritage (public family trees and Maryland deaths index)",
+      "url": "https://www.myheritage.com/names/william_mullan"
+     },
+     {
+      "title": "Burials at Arlington National Cemetery",
+      "publisher": "People Legacy",
+      "url": "https://peoplelegacy.com/joseph_david_mullaney-7p643E"
+     }
+    ]
+   },
+   {
+    "status": "possible",
+    "title": "His wife’s name is unsettled",
+    "text": "Online trees give two names, Rose and Pauline Harkins, with no record for either. Catherine’s mother is therefore left blank.",
+    "sources": [
+     {
+      "title": "William Mullan records",
+      "publisher": "MyHeritage (public family trees and Maryland deaths index)",
+      "url": "https://www.myheritage.com/names/william_mullan"
+     }
+    ]
+   }
+  ],
+  "R-MULLAN-AMBROSE": [
+   {
+    "status": "added",
+    "title": "Baltimore parents of the admiral",
+    "text": "A memorial for his brother and a FamilySearch page for another brother both give the parents as Ambrose Beauregard Mullan, 1861 to 1930, and Caroline \"Carrie\" A. Elizabeth Evans, 1863 to 1939, of Baltimore.",
+    "sources": [
+     {
+      "title": "William George Read Mullan memorial",
+      "publisher": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/60066178/read-mullan"
+     },
+     {
+      "title": "Edward Paul Mullan",
+      "publisher": "FamilySearch Tree",
+      "url": "https://ancestors.familysearch.org/en/LJLK-KK5/edward-paul-mullan-1888-1976"
+     }
+    ]
+   }
+  ],
+  "R-EVANS-CAROLINE": [
+   {
+    "status": "added",
+    "title": "Baltimore parents of the admiral",
+    "text": "A memorial for his brother and a FamilySearch page for another brother both give the parents as Ambrose Beauregard Mullan, 1861 to 1930, and Caroline \"Carrie\" A. Elizabeth Evans, 1863 to 1939, of Baltimore.",
+    "sources": [
+     {
+      "title": "William George Read Mullan memorial",
+      "publisher": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/60066178/read-mullan"
+     },
+     {
+      "title": "Edward Paul Mullan",
+      "publisher": "FamilySearch Tree",
+      "url": "https://ancestors.familysearch.org/en/LJLK-KK5/edward-paul-mullan-1888-1976"
+     }
+    ]
+   }
+  ],
+  "R-WYNNE-JACK": [
+   {
+    "status": "possible",
+    "title": "Where to look next for the Wynnes",
+    "text": "Richard Greeley Wynne was born in January 1924 and later lived in McLean, Virginia. His death notice, his marriage record and the 1930 or 1940 census for his parents’ household would name his mother and give Jack Wynne’s full name.",
+    "sources": [
+     {
+      "title": "Catherine Wynne obituary, 2009",
+      "publisher": "The Washington Post, via Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/washingtonpost/name/catherine-wynne-obituary?id=5634835"
      }
     ]
    }

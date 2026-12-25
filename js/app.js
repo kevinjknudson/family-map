@@ -13,7 +13,9 @@
   var state = { mode: 'all', year: 1850, hidden: {}, side: 'all', branch: 'all', lines: false, approx: true, country: false, selected: null, focus: null, view: 'home' };
   var lastFocus = null, timer = null, tours = [], tour = null, hooks = [], viewHooks = [];
 
-  function genName(g) { if (g === 1) return 'youngest generation'; if (g === 2) return 'parents'; var n = g - 3; return GEN_NAMES[g] || n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' great-grandparents'; }
+  function sideOf(p) { return p.paths.length && p.paths[0].charAt(0) === '+' ? 'married-in' : ''; }
+  function genName(g, p) { if (p && sideOf(p)) return g === 1 ? 'married into the family' : g === 2 ? 'parents-in-law' : g === 3 ? 'grandparents of the spouse' : 'ancestors of the spouse';
+    if (g === 1) return 'youngest generation'; if (g === 2) return 'parents'; var n = g - 3; return GEN_NAMES[g] || n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' great-grandparents'; }
   function color(g) { return g < 3 ? (g === 1 ? '#8a2f5b' : '#b3598a') : GEN_COLORS[(g - 3) % GEN_COLORS.length]; }
   function swatch(g) { return '<span class="sw" style="background:' + color(g) + '"></span>'; }
 
@@ -237,7 +239,7 @@
     if (!p) return;
     state.selected = id;
     var h = '<h2>' + esc(p.name) + '</h2><p class="life">' + esc(p.lifespan) + '</p>';
-    h += '<p><span class="chip">' + swatch(p.generation) + 'Generation ' + p.generation + ', ' + esc(genName(p.generation)) + '</span>' +
+    h += '<p><span class="chip">' + swatch(p.generation) + 'Generation ' + p.generation + ', ' + esc(genName(p.generation, p)) + '</span>' +
       '<span class="chip">' + esc(p.sides.map(function (s) { return s === 'paternal' ? "father's side" : "mother's side"; }).join(' and ')) +
       (p.branches.length ? ', ' + esc(p.branches.join(' / ')) + ' line' : '') + '</span></p>';
     if (p.living) h += '<p class="note">Living.</p>';
@@ -476,7 +478,7 @@
     var l = d.people || {};
     Object.keys(l).forEach(function (id) {
       var x = l[id], pl = x.birth && x.birth.place_id;
-      people[id] = { id: id, name: x.name, sex: x.sex, generation: x.generation, living: true, cataloged: true, paths: x.paths || [], sides: x.sides || [], branches: [],
+      people[id] = { id: id, name: x.name, sex: x.sex, generation: x.generation, living: true, cataloged: true, paths: x.paths || [], sides: x.sides || [], branches: x.branches || [],
         lifespan: x.birth && x.birth.year ? x.birth.year + '–Living' : 'Living', birth_year: (x.birth && x.birth.year) || null, death_year: null, familysearch_url: null, other_names: [],
         birth: { date: (x.birth && x.birth.date) || null, year: (x.birth && x.birth.year) || null, estimated: false, place: pl ? { recorded: x.birth.recorded, place_id: pl, country_then: 'United States' } : null },
         christening: null, death: null, burial: null, events: [], facts: [], parents: x.parents || [], children_in_line: x.children || [], source_count: null, record_types: [], source_collections: {},
@@ -513,7 +515,7 @@
       if (m && people[m[1]]) { if (state.view !== 'map') { state.fitted = true; setView('map'); } showPerson(m[1]); }
     };
     window.familyMap = { state: state, people: people, places: places, gens: gens, showPerson: showPerson, render: render, color: color, genName: genName,
-      personVisible: personVisible, map: map, context: context, events: eventsById, findings: findings, tours: tours, esc: esc, closePanel: closePanel, onView: function (f) { viewHooks.push(f); }, startTour: startTour, setView: setView, onUpdate: function (f) { hooks.push(f); } };
+      personVisible: personVisible, sideOf: sideOf, map: map, context: context, events: eventsById, findings: findings, tours: tours, esc: esc, closePanel: closePanel, onView: function (f) { viewHooks.push(f); }, startTour: startTour, setView: setView, onUpdate: function (f) { hooks.push(f); } };
     setView('home');
     document.dispatchEvent(new Event('familymap-ready'));
     window.addEventListener('hashchange', fromHash);
