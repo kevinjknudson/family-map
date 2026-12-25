@@ -1,4 +1,9 @@
 {
  "note": "Living people shown on the site, only with their agreement. Leave \"people\" empty to show \"Kept private\" instead.",
- "people": {}
+ "people": {
+  "L-KEVIN": {"name":"Kevin Knudson","sex":"Male","generation":1,"paths":[""],"sides":["paternal","maternal"],"birth":{"date":"12 September 1992","year":1992},"parents":["L-JOHN","L-MARY"],"spouse":"L-CATHLEEN"},
+  "L-CATHLEEN": {"name":"Cathleen Verderosa","sex":"Female","generation":1,"paths":[],"sides":[],"birth":{"date":"9 March 1992","year":1992},"spouse":"L-KEVIN"},
+  "L-JOHN": {"name":"John Knudson","sex":"Male","generation":2,"paths":["F"],"sides":["paternal"],"birth":{"date":"January 1954","year":1954,"recorded":"Omaha","place_id":"omaha-ne"},"parents":["G27W-5Z3","G189-Y41"],"children":["L-KEVIN"],"spouse":"L-MARY"},
+  "L-MARY": {"name":"Mary Karen Knudson","sex":"Female","generation":2,"paths":["M"],"sides":["maternal"],"birth":{"recorded":"Omaha, Douglas, Nebraska, United States","place_id":"omaha-ne"},"parents":["M7LK-Q1G","LY2Q-C48"],"children":["L-KEVIN"],"spouse":"L-JOHN"}
+ }
 }
