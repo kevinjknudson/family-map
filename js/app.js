@@ -473,6 +473,12 @@
     Object.keys(f.parents || {}).forEach(function (id) { if (people[id]) people[id].parents = f.parents[id]; });
   }
 
+  /* The family of someone who married in: data/married_in.json, merged like the rest. */
+  var sideLine = null;
+  function mergeSide(d) {
+    Object.assign(places, d.places || {}); Object.assign(people, d.people || {}); Object.assign(findings, d.findings || {});
+    sideLine = d.oldest || null;
+  }
   /* The living generations: data/living.json. Empty unless the family has chosen to show them. */
   function mergeLiving(d) {
     var l = d.people || {};
@@ -496,8 +502,8 @@
   }).addTo(map);
   renderer = L.canvas({ padding: 0.3, tolerance: 4 });
   lineLayer = L.layerGroup().addTo(map); layer = L.layerGroup().addTo(map); hiLayer = L.layerGroup().addTo(map);
-  Promise.all([load('data/people.json'), load('data/places.json'), load('data/context.json'), load('data/tours.json').catch(function () { return { tours: [] }; }), load('data/findings.json').catch(function () { return {}; }), load('data/living.json').catch(function () { return {}; })]).then(function (d) {
-    people = d[0]; places = d[1]; context = d[2]; tours = d[3].tours || []; mergeFindings(d[4]); mergeLiving(d[5]);
+  Promise.all([load('data/people.json'), load('data/places.json'), load('data/context.json'), load('data/tours.json').catch(function () { return { tours: [] }; }), load('data/findings.json').catch(function () { return {}; }), load('data/living.json').catch(function () { return {}; }), load('data/married_in.json').catch(function () { return {}; })]).then(function (d) {
+    people = d[0]; places = d[1]; context = d[2]; tours = d[3].tours || []; mergeFindings(d[4]); mergeSide(d[6]); mergeLiving(d[5]);
     context.events.forEach(function (e) { eventsById[e.id] = e; });
     var gset = {}, ys = [];
     Object.keys(people).forEach(function (id) {
@@ -515,7 +521,7 @@
       if (m && people[m[1]]) { if (state.view !== 'map') { state.fitted = true; setView('map'); } showPerson(m[1]); }
     };
     window.familyMap = { state: state, people: people, places: places, gens: gens, showPerson: showPerson, render: render, color: color, genName: genName,
-      personVisible: personVisible, sideOf: sideOf, map: map, context: context, events: eventsById, findings: findings, tours: tours, esc: esc, closePanel: closePanel, onView: function (f) { viewHooks.push(f); }, startTour: startTour, setView: setView, onUpdate: function (f) { hooks.push(f); } };
+      personVisible: personVisible, sideOf: sideOf, map: map, context: context, events: eventsById, findings: findings, sideLine: sideLine, tours: tours, esc: esc, closePanel: closePanel, onView: function (f) { viewHooks.push(f); }, startTour: startTour, setView: setView, onUpdate: function (f) { hooks.push(f); } };
     setView('home');
     document.dispatchEvent(new Event('familymap-ready'));
     window.addEventListener('hashchange', fromHash);

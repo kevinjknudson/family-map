@@ -14,6 +14,7 @@ An interactive map of one family's ancestors: where each generation was born, li
 | `data/tours.json` | The guided tours. Each step has a title, a few sentences, a year, the people to highlight and the places to zoom to. Edit the wording directly in this file. |
 | `data/research.json` | Where to look next when a line ends, by country, each with a source. Shown on a person's card in Follow a family and on the Gaps page. |
 | `data/findings.json` | What this site's own research found, kept apart from the FamilySearch data: probable ancestors who are added to the tree, possible leads, links that were ruled out, and missing details. Each has a source. |
+| `data/married_in.json` | Cathleen's side of the family: people read from FamilySearch, plus the evidence for links FamilySearch does not have. |
 | `data/living.json` | The living people the family has chosen to show. If it is empty, the site shows "Kept private" instead. Add someone only if they are happy to be public. |
 | `data/catalog.md` | A readable summary of the whole tree by generation, ending with the gaps. |
 | `data/gaps.json` | The same gaps as a data file, used by `gaps.html`. |

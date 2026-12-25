@@ -1,0 +1,2330 @@
+{
+ "note": "Cathleen's side of the family, read from FamilySearch profile pages on 25 December 2026, with a few links from published sources (see findings). Paths start with + for her side.",
+ "checked": "2026-12-25",
+ "oldest": {
+  "id": "K4BT-R1M",
+  "name": "Mullan"
+ },
+ "places": {
+  "baltimore-md": {
+   "id": "baltimore-md",
+   "modern_name": "Baltimore, Maryland, USA",
+   "lat": 39.2904,
+   "lon": -76.6122,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "maryland": {
+   "id": "maryland",
+   "modern_name": "Maryland, USA",
+   "lat": 39.05,
+   "lon": -76.8,
+   "confidence": "county or region",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "mclean-va": {
+   "id": "mclean-va",
+   "modern_name": "McLean, Fairfax County, Virginia, USA",
+   "lat": 38.9339,
+   "lon": -77.1773,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "fairfax-co-va": {
+   "id": "fairfax-co-va",
+   "modern_name": "Fairfax County, Virginia, USA",
+   "lat": 38.83,
+   "lon": -77.28,
+   "confidence": "county or region",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "bethesda-md": {
+   "id": "bethesda-md",
+   "modern_name": "Bethesda, Montgomery County, Maryland, USA",
+   "lat": 38.9847,
+   "lon": -77.0947,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "san-antonio-fl": {
+   "id": "san-antonio-fl",
+   "modern_name": "San Antonio, Pasco County, Florida, USA",
+   "lat": 28.3361,
+   "lon": -82.2745,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "armagh": {
+   "id": "armagh",
+   "modern_name": "County Armagh, Northern Ireland",
+   "lat": 54.3,
+   "lon": -6.65,
+   "confidence": "county or region",
+   "modern_country": "United Kingdom",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "anne-arundel-md": {
+   "id": "anne-arundel-md",
+   "modern_name": "Anne Arundel County, Maryland, USA",
+   "lat": 38.99,
+   "lon": -76.57,
+   "confidence": "county or region",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "tampa-fl": {
+   "id": "tampa-fl",
+   "modern_name": "Tampa, Florida, USA",
+   "lat": 27.9506,
+   "lon": -82.4572,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  }
+ },
+ "people": {
+  "G1GW-3MF": {
+   "id": "G1GW-3MF",
+   "name": "Richard Wynne",
+   "sex": "Male",
+   "generation": 3,
+   "lifespan": "1924–Deceased",
+   "birth_year": 1924,
+   "death_year": null,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/G1GW-3MF",
+   "other_names": [],
+   "paths": [
+    "+MF"
+   ],
+   "sides": [],
+   "branches": [
+    "Wynne"
+   ],
+   "birth": {
+    "date": "January 1924",
+    "estimated": false,
+    "year": 1924,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": {
+     "recorded": "Fairfax County, Virginia, USA",
+     "place_id": "fairfax-co-va",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": null,
+     "spouse_id": "G1G7-99Y",
+     "spouse_name": "Catherine Wynne",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1980",
+     "estimated": false,
+     "year": 1980,
+     "place": {
+      "recorded": "McLean, Fairfax County, Virginia, USA",
+      "place_id": "mclean-va",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "G1G7-5CH"
+   ],
+   "children_in_line": [
+    "L-CATHLEEN-MOTHER"
+   ],
+   "source_count": 2,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "G1G7-99Y": {
+   "id": "G1G7-99Y",
+   "name": "Catherine Mullan Wynne",
+   "sex": "Female",
+   "generation": 3,
+   "lifespan": "1925–2009",
+   "birth_year": 1925,
+   "death_year": 2009,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/G1G7-99Y",
+   "other_names": [],
+   "paths": [
+    "+MM"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "7 April 1925",
+    "estimated": false,
+    "year": 1925,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "10 March 2009",
+    "estimated": false,
+    "year": 2009,
+    "place": {
+     "recorded": "McLean, Fairfax County, Virginia, USA",
+     "place_id": "mclean-va",
+     "country_then": "United States"
+    }
+   },
+   "burial": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": {
+     "recorded": "Fairfax Memorial Park, Fairfax, Virginia",
+     "place_id": "fairfax-co-va",
+     "country_then": "United States"
+    }
+   },
+   "marriages": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": null,
+     "spouse_id": "G1GW-3MF",
+     "spouse_name": "Richard Wynne",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [
+    "LJPN-47X",
+    "GNCZ-Q1B"
+   ],
+   "children_in_line": [
+    "L-CATHLEEN-MOTHER"
+   ],
+   "source_count": 4,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "The family called her Betty.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "G1G7-5CH": {
+   "id": "G1G7-5CH",
+   "name": "Jack Wynne",
+   "sex": "Male",
+   "generation": 4,
+   "lifespan": "Deceased",
+   "birth_year": null,
+   "death_year": null,
+   "cataloged": false,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/G1G7-5CH",
+   "other_names": [],
+   "paths": [
+    "+MFF"
+   ],
+   "sides": [],
+   "branches": [
+    "Wynne"
+   ],
+   "birth": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "G1GW-3MF"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "LJPN-47X": {
+   "id": "LJPN-47X",
+   "name": "William Evans Anthony Mullan",
+   "sex": "Male",
+   "generation": 4,
+   "lifespan": "1898–1979",
+   "birth_year": 1898,
+   "death_year": 1979,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJPN-47X",
+   "other_names": [],
+   "paths": [
+    "+MMF"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "2 May 1898",
+    "estimated": false,
+    "year": 1898,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "14 June 1979",
+    "estimated": false,
+    "year": 1979,
+    "place": {
+     "recorded": "Bethesda, Montgomery County, Maryland, USA",
+     "place_id": "bethesda-md",
+     "country_then": "United States"
+    }
+   },
+   "burial": {
+    "date": "1979",
+    "estimated": false,
+    "year": 1979,
+    "place": null
+   },
+   "marriages": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": null,
+     "spouse_id": "GNCZ-Q1B",
+     "spouse_name": "Rose Pauline Harkins",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1950",
+     "estimated": false,
+     "year": 1950,
+     "place": {
+      "recorded": "Bethesda, Montgomery County, Maryland, USA",
+      "place_id": "bethesda-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "LJLK-3KT",
+    "LJLK-WGS"
+   ],
+   "children_in_line": [
+    "G1G7-99Y"
+   ],
+   "source_count": 9,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "He retired from the Navy as a rear admiral and is buried at Arlington National Cemetery.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "GNCZ-Q1B": {
+   "id": "GNCZ-Q1B",
+   "name": "Rose Pauline Harkins",
+   "sex": "Female",
+   "generation": 4,
+   "lifespan": "1896–1978",
+   "birth_year": 1896,
+   "death_year": 1978,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/GNCZ-Q1B",
+   "other_names": [],
+   "paths": [
+    "+MMM"
+   ],
+   "sides": [],
+   "branches": [
+    "Harkins"
+   ],
+   "birth": {
+    "date": "1896",
+    "estimated": false,
+    "year": 1896,
+    "place": {
+     "recorded": "Maryland, USA",
+     "place_id": "maryland",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "1978",
+    "estimated": false,
+    "year": 1978,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": null,
+     "spouse_id": "LJPN-47X",
+     "spouse_name": "William Evans Anthony Mullan",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1900",
+     "estimated": false,
+     "year": 1900,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    },
+    {
+     "date": "1950",
+     "estimated": false,
+     "year": 1950,
+     "place": {
+      "recorded": "Bethesda, Montgomery County, Maryland, USA",
+      "place_id": "bethesda-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "G3NH-QF3",
+    "GJJX-4FW"
+   ],
+   "children_in_line": [
+    "G1G7-99Y"
+   ],
+   "source_count": 4,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "G3NH-QF3": {
+   "id": "G3NH-QF3",
+   "name": "John Francis Harkins",
+   "sex": "Male",
+   "generation": 5,
+   "lifespan": "1860–Deceased",
+   "birth_year": 1860,
+   "death_year": null,
+   "cataloged": false,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/G3NH-QF3",
+   "other_names": [],
+   "paths": [
+    "+MMMF"
+   ],
+   "sides": [],
+   "branches": [
+    "Harkins"
+   ],
+   "birth": {
+    "date": "1860",
+    "estimated": false,
+    "year": 1860,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "1895",
+     "estimated": false,
+     "year": 1895,
+     "place": null,
+     "spouse_id": "GJJX-4FW",
+     "spouse_name": "Rose M Harkins",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "GNCZ-Q1B"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "GJJX-4FW": {
+   "id": "GJJX-4FW",
+   "name": "Rose M Harkins",
+   "sex": "Female",
+   "generation": 5,
+   "lifespan": "1870–Deceased",
+   "birth_year": 1870,
+   "death_year": null,
+   "cataloged": false,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/GJJX-4FW",
+   "other_names": [],
+   "paths": [
+    "+MMMM"
+   ],
+   "sides": [],
+   "branches": [
+    "Harkins"
+   ],
+   "birth": {
+    "date": "1870",
+    "estimated": false,
+    "year": 1870,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "1895",
+     "estimated": false,
+     "year": 1895,
+     "place": null,
+     "spouse_id": "G3NH-QF3",
+     "spouse_name": "John Francis Harkins",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "GNCZ-Q1B"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "LJLK-3KT": {
+   "id": "LJLK-3KT",
+   "name": "Ambrose Beauregard Mullan",
+   "sex": "Male",
+   "generation": 5,
+   "lifespan": "1861–1930",
+   "birth_year": 1861,
+   "death_year": 1930,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJLK-3KT",
+   "other_names": [],
+   "paths": [
+    "+MMFF"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "24 November 1861",
+    "estimated": false,
+    "year": 1861,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "14 May 1930",
+    "estimated": false,
+    "year": 1930,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "burial": {
+    "date": "16 May 1930",
+    "estimated": false,
+    "year": 1930,
+    "place": {
+     "recorded": "New Cathedral Cemetery, Baltimore, Maryland",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "marriages": [
+    {
+     "date": "12 October 1883",
+     "estimated": false,
+     "year": 1883,
+     "place": {
+      "recorded": "Tampa, Florida, USA",
+      "place_id": "tampa-fl",
+      "country_then": "United States"
+     },
+     "spouse_id": "LJLK-WGS",
+     "spouse_name": "Caroline Evans",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1870",
+     "estimated": false,
+     "year": 1870,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    },
+    {
+     "date": "1920",
+     "estimated": false,
+     "year": 1920,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "LJLC-HNG",
+    "LJL6-TBD"
+   ],
+   "children_in_line": [
+    "LJPN-47X"
+   ],
+   "source_count": 15,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "LJLK-WGS": {
+   "id": "LJLK-WGS",
+   "name": "Caroline \"Carrie\" Evans",
+   "sex": "Female",
+   "generation": 5,
+   "lifespan": "1863–1939",
+   "birth_year": 1863,
+   "death_year": 1939,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJLK-WGS",
+   "other_names": [],
+   "paths": [
+    "+MMFM"
+   ],
+   "sides": [],
+   "branches": [
+    "Evans"
+   ],
+   "birth": {
+    "date": "3 April 1863",
+    "estimated": false,
+    "year": 1863,
+    "place": {
+     "recorded": "Maryland, USA",
+     "place_id": "maryland",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "14 November 1939",
+    "estimated": false,
+    "year": 1939,
+    "place": {
+     "recorded": "Maryland, USA",
+     "place_id": "maryland",
+     "country_then": "United States"
+    }
+   },
+   "burial": {
+    "date": "17 November 1939",
+    "estimated": false,
+    "year": 1939,
+    "place": {
+     "recorded": "New Cathedral Cemetery, Baltimore, Maryland",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "marriages": [
+    {
+     "date": "12 October 1883",
+     "estimated": false,
+     "year": 1883,
+     "place": {
+      "recorded": "Tampa, Florida, USA",
+      "place_id": "tampa-fl",
+      "country_then": "United States"
+     },
+     "spouse_id": "LJLK-3KT",
+     "spouse_name": "Ambrose Beauregard Mullan",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1870",
+     "estimated": false,
+     "year": 1870,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    },
+    {
+     "date": "1930",
+     "estimated": false,
+     "year": 1930,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "LJLK-P4M",
+    "LJLK-5MH"
+   ],
+   "children_in_line": [
+    "LJPN-47X"
+   ],
+   "source_count": 12,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "LJLK-P4M": {
+   "id": "LJLK-P4M",
+   "name": "William Andrew J. Evans",
+   "sex": "Male",
+   "generation": 6,
+   "lifespan": "1834–Deceased",
+   "birth_year": 1834,
+   "death_year": null,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJLK-P4M",
+   "other_names": [],
+   "paths": [
+    "+MMFMF"
+   ],
+   "sides": [],
+   "branches": [
+    "Evans"
+   ],
+   "birth": {
+    "date": "1834",
+    "estimated": false,
+    "year": 1834,
+    "place": {
+     "recorded": "Maryland, USA",
+     "place_id": "maryland",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "about 1860",
+     "estimated": false,
+     "year": 1860,
+     "place": null,
+     "spouse_id": "LJLK-5MH",
+     "spouse_name": "Catherine Rosalie Wilson",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1860",
+     "estimated": false,
+     "year": 1860,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    },
+    {
+     "date": "1880",
+     "estimated": false,
+     "year": 1880,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "LJLK-WGS"
+   ],
+   "source_count": 6,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "The tree puts the marriage at about 1860, but lists children born from 1856. One of those dates needs checking.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "LJLK-5MH": {
+   "id": "LJLK-5MH",
+   "name": "Catherine Rosalie Wilson",
+   "sex": "Female",
+   "generation": 6,
+   "lifespan": "1839–Deceased",
+   "birth_year": 1839,
+   "death_year": null,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJLK-5MH",
+   "other_names": [],
+   "paths": [
+    "+MMFMM"
+   ],
+   "sides": [],
+   "branches": [
+    "Evans"
+   ],
+   "birth": {
+    "date": "January 1839",
+    "estimated": false,
+    "year": 1839,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "about 1860",
+     "estimated": false,
+     "year": 1860,
+     "place": null,
+     "spouse_id": "LJLK-P4M",
+     "spouse_name": "William Andrew J. Evans",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1850",
+     "estimated": false,
+     "year": 1850,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    },
+    {
+     "date": "1920",
+     "estimated": false,
+     "year": 1920,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "L1HL-FK1"
+   ],
+   "children_in_line": [
+    "LJLK-WGS"
+   ],
+   "source_count": 9,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "L1HL-FK1": {
+   "id": "L1HL-FK1",
+   "name": "John William Willson",
+   "sex": "Male",
+   "generation": 7,
+   "lifespan": "1807–1864",
+   "birth_year": 1807,
+   "death_year": 1864,
+   "cataloged": false,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/L1HL-FK1",
+   "other_names": [],
+   "paths": [
+    "+MMFMMF"
+   ],
+   "sides": [],
+   "branches": [
+    "Evans"
+   ],
+   "birth": {
+    "date": "1807",
+    "estimated": false,
+    "year": 1807,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "1864",
+    "estimated": false,
+    "year": 1864,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "LJLK-5MH"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "LJLC-HNG": {
+   "id": "LJLC-HNG",
+   "name": "John Paine Mullan",
+   "sex": "Male",
+   "generation": 6,
+   "lifespan": "1825–1892",
+   "birth_year": 1825,
+   "death_year": 1892,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJLC-HNG",
+   "other_names": [],
+   "paths": [
+    "+MMFFF"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "25 February 1825",
+    "estimated": false,
+    "year": 1825,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "9 November 1892",
+    "estimated": false,
+    "year": 1892,
+    "place": {
+     "recorded": "San Antonio, Pasco County, Florida, USA",
+     "place_id": "san-antonio-fl",
+     "country_then": "United States"
+    }
+   },
+   "burial": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": {
+     "recorded": "Saint Anthony Cemetery, San Antonio, Florida",
+     "place_id": "san-antonio-fl",
+     "country_then": "United States"
+    }
+   },
+   "marriages": [
+    {
+     "date": "1 January 1855",
+     "estimated": false,
+     "year": 1855,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "LJL6-TBD",
+     "spouse_name": "Susanna Emily Adam",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1850",
+     "estimated": false,
+     "year": 1850,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    },
+    {
+     "date": "1880",
+     "estimated": false,
+     "year": 1880,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "MQ1X-JJD",
+    "MTVG-1F6"
+   ],
+   "children_in_line": [
+    "LJLK-3KT"
+   ],
+   "source_count": 22,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "LJL6-TBD": {
+   "id": "LJL6-TBD",
+   "name": "Susanna Emily Adam",
+   "sex": "Female",
+   "generation": 6,
+   "lifespan": "1828–1902",
+   "birth_year": 1828,
+   "death_year": 1902,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJL6-TBD",
+   "other_names": [],
+   "paths": [
+    "+MMFFM"
+   ],
+   "sides": [],
+   "branches": [
+    "Adam"
+   ],
+   "birth": {
+    "date": "28 February 1828",
+    "estimated": false,
+    "year": 1828,
+    "place": {
+     "recorded": "Maryland, USA",
+     "place_id": "maryland",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "14 December 1902",
+    "estimated": false,
+    "year": 1902,
+    "place": null
+   },
+   "burial": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "marriages": [
+    {
+     "date": "1 January 1855",
+     "estimated": false,
+     "year": 1855,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "LJLC-HNG",
+     "spouse_name": "John Paine Mullan",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1850",
+     "estimated": false,
+     "year": 1850,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    },
+    {
+     "date": "1900",
+     "estimated": false,
+     "year": 1900,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "LJL2-HD1",
+    "LJL2-CMC"
+   ],
+   "children_in_line": [
+    "LJLK-3KT"
+   ],
+   "source_count": 21,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "She was first married to William Small, on 20 May 1852; he died the same year.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "LJL2-HD1": {
+   "id": "LJL2-HD1",
+   "name": "John Adam",
+   "sex": "Male",
+   "generation": 7,
+   "lifespan": "1795–1872",
+   "birth_year": 1795,
+   "death_year": 1872,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJL2-HD1",
+   "other_names": [],
+   "paths": [
+    "+MMFFMF"
+   ],
+   "sides": [],
+   "branches": [
+    "Adam"
+   ],
+   "birth": {
+    "date": "1795",
+    "estimated": false,
+    "year": 1795,
+    "place": {
+     "recorded": "Germany",
+     "place_id": "germany",
+     "country_then": "Holy Roman Empire"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "February 1872",
+    "estimated": false,
+    "year": 1872,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": null,
+     "spouse_id": "LJL2-CMC",
+     "spouse_name": "Elizabeth",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1838",
+     "estimated": false,
+     "year": 1838,
+     "place": null,
+     "type": "Immigration",
+     "label": null
+    },
+    {
+     "date": "1850",
+     "estimated": false,
+     "year": 1850,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    },
+    {
+     "date": "1870",
+     "estimated": false,
+     "year": 1870,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "LJL6-TBD"
+   ],
+   "source_count": 7,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "The tree has him arriving in 1838, yet his daughter Susanna is recorded as born in Maryland in 1828. The arrival may belong to another John Adam.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "LJL2-CMC": {
+   "id": "LJL2-CMC",
+   "name": "Elizabeth (possibly Gettier)",
+   "sex": "Female",
+   "generation": 7,
+   "lifespan": "1805–1851",
+   "birth_year": 1805,
+   "death_year": 1851,
+   "cataloged": false,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/LJL2-CMC",
+   "other_names": [],
+   "paths": [
+    "+MMFFMM"
+   ],
+   "sides": [],
+   "branches": [
+    "Adam"
+   ],
+   "birth": {
+    "date": "1805",
+    "estimated": false,
+    "year": 1805,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "1851",
+    "estimated": false,
+    "year": 1851,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": null,
+     "estimated": false,
+     "year": null,
+     "place": null,
+     "spouse_id": "LJL2-HD1",
+     "spouse_name": "John Adam",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "LJL6-TBD"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "MQ1X-JJD": {
+   "id": "MQ1X-JJD",
+   "name": "Jonathan Mullan",
+   "sex": "Male",
+   "generation": 7,
+   "lifespan": "1797–1869",
+   "birth_year": 1797,
+   "death_year": 1869,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/MQ1X-JJD",
+   "other_names": [],
+   "paths": [
+    "+MMFFFF"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "2 November 1797",
+    "estimated": false,
+    "year": 1797,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "20 January 1869",
+    "estimated": false,
+    "year": 1869,
+    "place": {
+     "recorded": "Washington, District of Columbia, USA",
+     "place_id": "washington-dc",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "29 April 1824",
+     "estimated": false,
+     "year": 1824,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "MTVG-1F6",
+     "spouse_name": "Sarah Paine",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1860",
+     "estimated": false,
+     "year": 1860,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "K4BT-R1M",
+    "K42T-6DQ"
+   ],
+   "children_in_line": [
+    "LJLC-HNG"
+   ],
+   "source_count": 10,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "MTVG-1F6": {
+   "id": "MTVG-1F6",
+   "name": "Sarah Paine",
+   "sex": "Female",
+   "generation": 7,
+   "lifespan": "1803–1868",
+   "birth_year": 1803,
+   "death_year": 1868,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/MTVG-1F6",
+   "other_names": [],
+   "paths": [
+    "+MMFFFM"
+   ],
+   "sides": [],
+   "branches": [
+    "Paine"
+   ],
+   "birth": {
+    "date": "30 July 1803",
+    "estimated": false,
+    "year": 1803,
+    "place": {
+     "recorded": "Maryland, USA",
+     "place_id": "maryland",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "7 June 1868",
+    "estimated": false,
+    "year": 1868,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "29 April 1824",
+     "estimated": false,
+     "year": 1824,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "MQ1X-JJD",
+     "spouse_name": "Jonathan Mullan",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [
+    {
+     "date": "1850",
+     "estimated": false,
+     "year": 1850,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    },
+    {
+     "date": "1860",
+     "estimated": false,
+     "year": 1860,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "type": "Residence",
+     "label": null
+    }
+   ],
+   "facts": [],
+   "parents": [
+    "L2BJ-665",
+    "KCB2-NPD"
+   ],
+   "children_in_line": [
+    "LJLC-HNG"
+   ],
+   "source_count": 12,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "L2BJ-665": {
+   "id": "L2BJ-665",
+   "name": "John Paine",
+   "sex": "Male",
+   "generation": 8,
+   "lifespan": "1771–1853",
+   "birth_year": 1771,
+   "death_year": 1853,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/L2BJ-665",
+   "other_names": [],
+   "paths": [
+    "+MMFFFMF"
+   ],
+   "sides": [],
+   "branches": [
+    "Paine"
+   ],
+   "birth": {
+    "date": "1771",
+    "estimated": false,
+    "year": 1771,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "British colonial America (Maryland)"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "20 May 1853",
+    "estimated": false,
+    "year": 1853,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "1 January 1796",
+     "estimated": false,
+     "year": 1796,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "KCB2-NPD",
+     "spouse_name": "Christina Foreman",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "MTVG-1F6"
+   ],
+   "source_count": 2,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "KCB2-NPD": {
+   "id": "KCB2-NPD",
+   "name": "Christina Foreman",
+   "sex": "Female",
+   "generation": 8,
+   "lifespan": "1775–1848",
+   "birth_year": 1775,
+   "death_year": 1848,
+   "cataloged": false,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/KCB2-NPD",
+   "other_names": [],
+   "paths": [
+    "+MMFFFMM"
+   ],
+   "sides": [],
+   "branches": [
+    "Paine"
+   ],
+   "birth": {
+    "date": "1775",
+    "estimated": false,
+    "year": 1775,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "1848",
+    "estimated": false,
+    "year": 1848,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "1 January 1796",
+     "estimated": false,
+     "year": 1796,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "L2BJ-665",
+     "spouse_name": "John Paine",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "MTVG-1F6"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "K4BT-R1M": {
+   "id": "K4BT-R1M",
+   "name": "Patrick Mullan",
+   "sex": "Male",
+   "generation": 8,
+   "lifespan": "1746–1816",
+   "birth_year": 1746,
+   "death_year": 1816,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/K4BT-R1M",
+   "other_names": [],
+   "paths": [
+    "+MMFFFFF"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "about 1746",
+    "estimated": true,
+    "year": 1746,
+    "place": {
+     "recorded": "County Armagh, Ireland",
+     "place_id": "armagh",
+     "country_then": "Kingdom of Ireland"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "1816",
+    "estimated": false,
+    "year": 1816,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "1 January 1783",
+     "estimated": false,
+     "year": 1783,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "K42T-6DQ",
+     "spouse_name": "Sarah Askew",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "MQ1X-JJD"
+   ],
+   "source_count": 3,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "His birth year is a guess: other trees say 1740 and 1760. Another tree dates the wedding 21 December 1782.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "K42T-6DQ": {
+   "id": "K42T-6DQ",
+   "name": "Sarah Askew",
+   "sex": "Female",
+   "generation": 8,
+   "lifespan": "1760–1808",
+   "birth_year": 1760,
+   "death_year": 1808,
+   "cataloged": true,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/K42T-6DQ",
+   "other_names": [],
+   "paths": [
+    "+MMFFFFM"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "1 July 1760",
+    "estimated": false,
+    "year": 1760,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "British colonial America (Maryland)"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "22 December 1808",
+    "estimated": false,
+    "year": 1808,
+    "place": {
+     "recorded": "Baltimore, Maryland, USA",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "1 January 1783",
+     "estimated": false,
+     "year": 1783,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "K4BT-R1M",
+     "spouse_name": "Patrick Mullan",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [
+    "KD93-Q49",
+    "KZKT-LN7"
+   ],
+   "children_in_line": [
+    "MQ1X-JJD"
+   ],
+   "source_count": 3,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "KD93-Q49": {
+   "id": "KD93-Q49",
+   "name": "William Askew",
+   "sex": "Male",
+   "generation": 9,
+   "lifespan": "1731–1777",
+   "birth_year": 1731,
+   "death_year": 1777,
+   "cataloged": false,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/KD93-Q49",
+   "other_names": [],
+   "paths": [
+    "+MMFFFFMF"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "1731",
+    "estimated": false,
+    "year": 1731,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "1777",
+    "estimated": false,
+    "year": 1777,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "about 1752",
+     "estimated": false,
+     "year": 1752,
+     "place": null,
+     "spouse_id": "KZKT-LN7",
+     "spouse_name": "Keziah Hanson",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "K42T-6DQ"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "KZKT-LN7": {
+   "id": "KZKT-LN7",
+   "name": "Keziah Hanson",
+   "sex": "Female",
+   "generation": 9,
+   "lifespan": "1735–Deceased",
+   "birth_year": 1735,
+   "death_year": null,
+   "cataloged": false,
+   "research": false,
+   "married_in": true,
+   "familysearch_url": "https://www.familysearch.org/en/tree/person/details/KZKT-LN7",
+   "other_names": [],
+   "paths": [
+    "+MMFFFFMM"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "1735",
+    "estimated": false,
+    "year": 1735,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "about 1752",
+     "estimated": false,
+     "year": 1752,
+     "place": null,
+     "spouse_id": "KD93-Q49",
+     "spouse_name": "William Askew",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [
+    "R-HANSON-JONATHAN",
+    "R-SPICER-SARAH"
+   ],
+   "children_in_line": [
+    "K42T-6DQ"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "R-HANSON-JONATHAN": {
+   "id": "R-HANSON-JONATHAN",
+   "name": "Jonathan Hanson",
+   "sex": "Male",
+   "generation": 10,
+   "lifespan": "1710–1785",
+   "birth_year": 1710,
+   "death_year": 1785,
+   "cataloged": true,
+   "research": true,
+   "married_in": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "+MMFFFFMMF"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "10 September 1710",
+    "estimated": false,
+    "year": 1710,
+    "place": {
+     "recorded": "Anne Arundel County, Maryland, USA",
+     "place_id": "anne-arundel-md",
+     "country_then": "British colonial America (Maryland)"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "1785",
+    "estimated": true,
+    "year": 1785,
+    "place": {
+     "recorded": "Baltimore, Maryland",
+     "place_id": "baltimore-md",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "12 June 1733",
+     "estimated": false,
+     "year": 1733,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "R-SPICER-SARAH",
+     "spouse_name": "Sarah Spicer",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "KZKT-LN7"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "He made his will in December 1785 and it was proved in January 1786.",
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "R-SPICER-SARAH": {
+   "id": "R-SPICER-SARAH",
+   "name": "Sarah Spicer",
+   "sex": "Female",
+   "generation": 10,
+   "lifespan": "1710–Deceased",
+   "birth_year": 1710,
+   "death_year": null,
+   "cataloged": true,
+   "research": true,
+   "married_in": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "+MMFFFFMMM"
+   ],
+   "sides": [],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": "30 November 1710",
+    "estimated": false,
+    "year": 1710,
+    "place": {
+     "recorded": "Anne Arundel County, Maryland, USA",
+     "place_id": "anne-arundel-md",
+     "country_then": "British colonial America (Maryland)"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "date": "12 June 1733",
+     "estimated": false,
+     "year": 1733,
+     "place": {
+      "recorded": "Baltimore, Maryland, USA",
+      "place_id": "baltimore-md",
+      "country_then": "United States"
+     },
+     "spouse_id": "R-HANSON-JONATHAN",
+     "spouse_name": "Jonathan Hanson",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "KZKT-LN7"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  }
+ },
+ "findings": {
+  "G1G7-99Y": [
+   {
+    "status": "added",
+    "title": "Parents found: Admiral William Mullan and his wife",
+    "text": "FamilySearch stops at Catherine. The admiral's 1979 obituary lists a daughter, Betty Wynne of McLean, and her brother's obituary uses the same nickname. Her own notice names the same brother and sisters. Together they tie her firmly to her father. FamilySearch gives his wife as Rose Pauline Harkins; no record seen so far names her as Catherine's mother, so that part is probable.",
+    "sources": [
+     {
+      "title": "Rear Admiral William Mullan, In 11 Sea Battles (1979)",
+      "publisher": "The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/local/1979/06/17/rear-admiral-william-mullan-in-11-sea-battles/418e7153-ad86-47b3-b9cb-fe7e969c85f7/"
+     },
+     {
+      "title": "William Mullan obituary",
+      "publisher": "Dignity Memorial",
+      "url": "https://www.dignitymemorial.com/obituaries/washington-dc/william-mullan-8110827"
+     },
+     {
+      "title": "Catherine Wynne obituary (2009)",
+      "publisher": "The Washington Post, via Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/washingtonpost/name/catherine-wynne-obituary?id=5634835"
+     }
+    ]
+   }
+  ],
+  "LJPN-47X": [
+   {
+    "status": "detail",
+    "title": "A naval war",
+    "text": "He left the Naval Academy with the class of 1920. In August 1942 he was second in command of the cruiser Vincennes when she went down off Savo Island, and he was badly wounded. He later commanded the cruiser San Diego. His honors included two Silver Stars and a Purple Heart. After retiring in 1949 he taught shop at a high school in Bethesda.",
+    "sources": [
+     {
+      "title": "Rear Admiral William Mullan, In 11 Sea Battles (1979)",
+      "publisher": "The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/local/1979/06/17/rear-admiral-william-mullan-in-11-sea-battles/418e7153-ad86-47b3-b9cb-fe7e969c85f7/"
+     },
+     {
+      "title": "Robert Tansey obituary",
+      "publisher": "Keeney and Basford Funeral Home",
+      "url": "https://www.keeneybasford.com/obituaries/5821070"
+     },
+     {
+      "title": "William and Joan Mullan, oral history (2012)",
+      "publisher": "Historic Chevy Chase DC",
+      "url": "https://www.historicchevychasedc.org/oral-histories/william-and-joan-mullan/"
+     }
+    ]
+   }
+  ],
+  "GNCZ-Q1B": [
+   {
+    "status": "detail",
+    "title": "Childhood sweethearts",
+    "text": "Her son said his parents met in second grade at St. Ann's school in Baltimore. He did not give her name in the interview.",
+    "sources": [
+     {
+      "title": "William and Joan Mullan, oral history (2012)",
+      "publisher": "Historic Chevy Chase DC",
+      "url": "https://www.historicchevychasedc.org/oral-histories/william-and-joan-mullan/"
+     }
+    ]
+   }
+  ],
+  "LJLK-3KT": [
+   {
+    "status": "detail",
+    "title": "From marble to newsprint",
+    "text": "He cut stone for the family altar business as a young man, and the censuses of 1900 to 1920 call him a printer or compositor. His grandson remembered him running the linotype machines at the Baltimore Sun.",
+    "sources": [
+     {
+      "title": "Ambrose Beauregard Mullan",
+      "publisher": "Find a Grave text, on FamilySearch",
+      "url": "https://www.familysearch.org/en/tree/person/details/LJLK-3KT"
+     },
+     {
+      "title": "William and Joan Mullan, oral history (2012)",
+      "publisher": "Historic Chevy Chase DC",
+      "url": "https://www.historicchevychasedc.org/oral-histories/william-and-joan-mullan/"
+     }
+    ]
+   }
+  ],
+  "LJLC-HNG": [
+   {
+    "status": "detail",
+    "title": "Cathedral sexton, stone carver, Florida settler",
+    "text": "He looked after Baltimore's cathedral, as his father had, then became a marble carver who built church altars. He carved the Hibernian Society's stone, given in 1853 for the Washington Monument. About 1882 he and Susanna moved to San Antonio, Florida, to help a new Catholic colony, and he died there.",
+    "sources": [
+     {
+      "title": "John Paine Mullan",
+      "publisher": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/195264764/john-paine-mullan"
+     },
+     {
+      "title": "W. G. Read Mullan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/W._G._Read_Mullan"
+     }
+    ]
+   }
+  ],
+  "LJL2-CMC": [
+   {
+    "status": "possible",
+    "title": "Her maiden name may be Gettier",
+    "text": "A grave memorial for her son-in-law calls her Elizabeth Gettier. FamilySearch leaves her surname blank.",
+    "sources": [
+     {
+      "title": "John Paine Mullan",
+      "publisher": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/195264764/john-paine-mullan"
+     }
+    ]
+   }
+  ],
+  "K4BT-R1M": [
+   {
+    "status": "detail",
+    "title": "The first Mullan in Baltimore",
+    "text": "A descendant said Patrick came from Ireland in 1770, served as a constable and measured cordwood for sale. That is family memory, recorded in 2012.",
+    "sources": [
+     {
+      "title": "William and Joan Mullan, oral history (2012)",
+      "publisher": "Historic Chevy Chase DC",
+      "url": "https://www.historicchevychasedc.org/oral-histories/william-and-joan-mullan/"
+     }
+    ]
+   }
+  ],
+  "R-HANSON-JONATHAN": [
+   {
+    "status": "added",
+    "title": "A mill owner on the Jones Falls",
+    "text": "FamilySearch's page for Sarah Askew names Keziah Hanson as her mother. WikiTree gives Keziah's parents as Jonathan Hanson and Sarah Spicer, who married in Baltimore in 1733. It says Jonathan owned mills on the Jones Falls and left his granddaughter Sarah a small legacy. A Mullan descendant independently described Patrick's wife as a granddaughter of Jonathan Hanson, a miller.",
+    "sources": [
+     {
+      "title": "Sarah (Askew) Mullan",
+      "publisher": "WikiTree",
+      "url": "https://www.wikitree.com/wiki/Askew-393"
+     },
+     {
+      "title": "Jonathan Hanson",
+      "publisher": "WikiTree",
+      "url": "https://www.wikitree.com/wiki/Hanson-24"
+     },
+     {
+      "title": "William and Joan Mullan, oral history (2012)",
+      "publisher": "Historic Chevy Chase DC",
+      "url": "https://www.historicchevychasedc.org/oral-histories/william-and-joan-mullan/"
+     }
+    ]
+   }
+  ],
+  "R-SPICER-SARAH": [
+   {
+    "status": "added",
+    "title": "Parents of Keziah Hanson",
+    "text": "FamilySearch's page for Sarah Askew names Keziah Hanson as her mother. WikiTree gives Keziah's parents as Jonathan Hanson and Sarah Spicer, who married in Baltimore in 1733. Sarah's birth is in a parish register.",
+    "sources": [
+     {
+      "title": "Sarah (Spicer) Hanson",
+      "publisher": "WikiTree",
+      "url": "https://www.wikitree.com/wiki/Spicer-8"
+     },
+     {
+      "title": "Jonathan Hanson",
+      "publisher": "WikiTree",
+      "url": "https://www.wikitree.com/wiki/Hanson-24"
+     }
+    ]
+   }
+  ],
+  "G1GW-3MF": [
+   {
+    "status": "possible",
+    "title": "Where to look next for the Wynnes",
+    "text": "FamilySearch names his father only as Jack Wynne, with no dates. Richard was born in January 1924, so the 1930 and 1940 censuses should show him at home with both parents. His marriage and death records would name them too.",
+    "sources": [
+     {
+      "title": "Catherine Wynne obituary (2009)",
+      "publisher": "The Washington Post, via Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/washingtonpost/name/catherine-wynne-obituary?id=5634835"
+     }
+    ]
+   }
+  ]
+ }
+}

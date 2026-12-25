@@ -17,9 +17,11 @@
     fetch('data/gaps.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
     fetch('data/research.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
     fetch('data/findings.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-    fetch('data/people.json').then(function (r) { return r.json(); })
+    fetch('data/people.json').then(function (r) { return r.json(); }),
+    fetch('data/married_in.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
   ]).then(function (both) {
-    var d = both[0], next = both[1], fd = both[2], ppl = both[3];
+    var d = both[0], next = both[1], fd = both[2], ppl = both[3], side = both[4];
+    if (fd && side) { Object.assign(ppl, side.people); Object.assign(fd.findings, side.findings); }
     var html = '', toc = '';
     if (fd) {
       d.gaps.line_ends = d.gaps.line_ends.filter(function (x) { return !fd.parents[x.id]; });

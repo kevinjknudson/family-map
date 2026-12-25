@@ -42,8 +42,8 @@
     var merged = [];
     out.forEach(function (s) {
       var last = merged[merged.length - 1];
-      if (last && last.pl.id === s.pl.id) { if (last.what.indexOf(s.what) < 0) last.what.push(s.what); last.rank = Math.max(last.rank, s.rank) === 2 ? 2 : last.rank; last.to = s.year || last.to; }
-      else merged.push({ pl: s.pl, year: s.year, to: s.year, what: [s.what], rank: s.rank });
+      if (last && last.pl.id === s.pl.id) { if (last.what.indexOf(s.what) < 0) { last.what.push(s.what); last.when[s.what] = s.year; } last.rank = Math.max(last.rank, s.rank) === 2 ? 2 : last.rank; last.to = s.year || last.to; }
+      else { var w = {}; w[s.what] = s.year; merged.push({ pl: s.pl, year: s.year, to: s.year, what: [s.what], when: w, rank: s.rank }); }
     });
     return merged;
   }
@@ -116,7 +116,7 @@
     dated.sort(function (a, b) { return a[0] - b[0]; }).forEach(function (x) { t += x[1]; });
     var dp = placeOf(p.death), known = {}, mids = [];
     if (bp) known[bp.id] = 1; if (dp) known[dp.id] = 1;
-    stops(p).forEach(function (s) { if (s.what.indexOf('lived') >= 0 && !known[s.pl.id]) { known[s.pl.id] = 1; mids.push(town(s.pl) + ' (' + s.year + ')'); } });
+    stops(p).forEach(function (s) { if (s.what.indexOf('lived') >= 0 && !known[s.pl.id]) { known[s.pl.id] = 1; mids.push(town(s.pl) + ' (' + s.when.lived + ')'); } });
     if (mids.length) t += sentence((mids.length > 4 ? 'among other places, ' : '') + he + ' lived in ' + mids.slice(0, 4).join(', ').replace(/, ([^,]*)$/, ' and $1'));
     (p.events || []).filter(function (e) { return e.type === 'Military Service' && e.note; }).slice(0, 1).forEach(function (e) { t += 'Military service in the tree: ' + e.note.replace(/\.?$/, '. '); });
     if (p.death_year || dp) {
@@ -237,7 +237,7 @@
       var k = seen[s.pl.id] = seen[s.pl.id] || { pl: s.pl, rank: 1, words: [] };
       if (s.rank !== 1) k.rank = s.rank === 0 ? 0 : k.rank === 0 ? 0 : 2;
       s.what.forEach(function (w) {
-        var y = w === 'born' || w === 'christened' ? p.birth_year : w === 'died' ? p.death_year : s.year;
+        var y = w === 'born' || w === 'christened' ? p.birth_year : w === 'died' ? p.death_year : s.when[w];
         var x = w + (y ? ' ' + y : ''); if (k.words.indexOf(x) < 0 && k.words.length < 3) k.words.push(x);
       });
     });
