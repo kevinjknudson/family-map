@@ -100,8 +100,8 @@
       if (us) t += sentence((/^before/.test(us[1]) ? 'this was ' : '') + us[1]);
       else if (col) t += sentence('this was then British colonial America');
       else if (then && bp && then !== 'United States' && then !== bp.modern_country && then !== 'Kingdom of ' + bp.modern_country) t += sentence('at the time this was ' + (/^(Kingdom of|Holy Roman|Kingdom|Duchy|Margraviate|United Kingdom|Grand Duchy)/.test(then) ? 'the ' : '') + then.replace(/ \(Holy Roman Empire\)$/, ', part of the Holy Roman Empire').replace(/ \((in union.*)\)$/, ', $1').replace(/^Further Austria.*/, 'Further Austria, a Habsburg territory in the Holy Roman Empire'));
-      if (!bp) t += sentence('the place is not recorded');
-    } else t += 'No birth date or place is recorded for ' + n + '. ';
+      if (!bp) t += (p.living ? '' : sentence('the place is not recorded'));
+    } else if (!p.living) t += 'No birth date or place is recorded for ' + n + '. ';
     var dated = [];
     var ms = (p.marriages || []).filter(function (m) { return m.year; });
     ms.slice(0, 2).forEach(function (m) {
@@ -122,7 +122,7 @@
     if (p.death_year || dp) {
       var a = p.death_year && p.birth_year ? p.death_year - p.birth_year : 0;
       t += sentence(he + ' died ' + when(p.death, p.death_year) + (dp ? ' in ' + where(dp) : '') + (a > 0 ? ', aged about ' + a : ''));
-    } else t += 'No death is recorded. ';
+    } else if (!p.living) t += 'No death is recorded. ';
     var c = childrenOf(p)[0], h = home(p), ch = c && home(c);
     if (c && h && ch && h.id !== ch.id && !broad(h) && !broad(ch) && miles(h, ch) >= 25)
       t += sentence(his + ' ' + kinWord(c, 'child') + ' ' + first(c) + ' was born ' + (c.birth_year ? 'in ' + c.birth_year + ' ' : '') + 'in ' + where(ch) + ', about ' + far(miles(h, ch)) + ' miles from ' + n + '\'s own birthplace');
@@ -171,7 +171,7 @@
   }
   function evidence(p) {
     var h = '<h3>How sure is this?</h3><p>', n = p.source_count, tag;
-    if (!p.cataloged) return '';
+    if (!p.cataloged || p.living) return '';
     if (p.research) h = '';
     else if (!n) h += '<span class="sure none">Tree only</span> No record is attached to ' + esc(first(p)) + ' on FamilySearch. Treat everything here as unproven.';
     else {
@@ -285,11 +285,12 @@
     var ps = parentsOf(p).sort(function (a, b) { return a.sex === 'Female' ? 1 : b.sex === 'Female' ? -1 : 0; }), cs = childrenOf(p), ms = spousesOf(p), h;
     h = '<div class="f-scroll"><div class="f-top"><button type="button" class="linkbtn" id="f-back">' + (trail.length > 1 ? 'Back to ' + esc(first(P(trail[trail.length - 2]))) : 'Back to the family tree') + '</button>' +
       (trail.length > 1 ? '<button type="button" class="linkbtn" id="f-restart">Back to the family tree</button>' : '') + '</div>';
-    h += '<h2 tabindex="-1" id="f-name">' + esc(p.name) + '</h2><p class="f-life">' + esc(p.lifespan) + '. One of the ' + esc(fm.genName(p.generation)) + '.</p>';
+    h += '<h2 tabindex="-1" id="f-name">' + esc(p.name) + '</h2><p class="f-life">' + esc(p.lifespan) + '. ' + (p.generation === 1 ? '' : 'One of the ' + esc(fm.genName(p.generation)) + '.') + '</p>';
     h += '<p class="f-story">' + esc(story(p)) + '</p>';
-    if (!anchor(p) && p.cataloged) h += '<p class="note">The tree gives no place exact enough to map for ' + esc(first(p)) + '.</p>';
+    if (!anchor(p) && p.cataloged && !p.living) h += '<p class="note">The tree gives no place exact enough to map for ' + esc(first(p)) + '.</p>';
     h += history(p) + evidence(p);
-    if (!cs.length) h += '<h3>The end of the public story</h3><p>The generations after ' + esc(first(p)) + ' include living people, so they are left out. Go back in time from here, or start another line.</p>';
+    if (p.generation === 1) h += '';
+    else if (!cs.length) h += '<h3>The end of the public story</h3><p>The generations after ' + esc(first(p)) + ' include living people, so they are left out. Go back in time from here, or start another line.</p>';
     if (trail.length > 1) h += '<h3>Your path so far</h3><ol class="f-trail">' + trail.map(function (id, i) { return '<li>' + (i === trail.length - 1 ? '<strong>' + esc(clean(P(id).name)) + '</strong>' : '<button type="button" class="linkbtn" data-jump="' + i + '">' + esc(clean(P(id).name)) + '</button>') + ' <small>' + esc(yr(P(id))) + '</small></li>'; }).join('') + '</ol>';
     h += '<p><button type="button" class="linkbtn" data-person="' + esc(p.id) + '">Every recorded fact about ' + esc(first(p)) + '</button></p></div>';
     h += '<nav class="f-choices" aria-label="Where to go next">' + ps.map(function (q) { return choice(q, 'parent', dir === 'up' && ps.length === 1); }).join('') +

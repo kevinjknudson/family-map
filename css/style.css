@@ -320,3 +320,5 @@ dialog button { background: var(--ink); color: #fff; border: 0; border-radius: 3
   .h-side { border-left: 0; border-top: 2px solid var(--ink); padding: .9rem 1rem 1.6rem; overflow: visible; }
   .h-act { grid-template-columns: 1fr; }
 }
+.h-row.one.couple { grid-template-columns: 1fr minmax(0, 12.5rem) 1fr; } .h-row.one.couple > :first-child { grid-column: 2; } .h-row.one.couple > :last-child { justify-self: center; }
+@media (max-width: 860px) { .h-row.one.couple { grid-template-columns: 1fr 9.5rem 1fr; gap: .8rem; } }

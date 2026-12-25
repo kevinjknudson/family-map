@@ -26,7 +26,7 @@
     Object.keys(slots).sort().forEach(function (path) {
       var p = fm.people[slots[path]], g = path.length + 1, r = RING[g];
       if (!r) return;
-      var a = ang(path), am = (a[0] + a[1]) / 2, light = fm.gens.indexOf(p.generation) >= 4, tcol = light ? '#14262e' : '#fff';
+      var a = ang(path), am = (a[0] + a[1]) / 2, light = p.generation >= 7, tcol = light ? '#14262e' : '#fff';
       (order[g] = order[g] || []).push(path);
       var label = p.name + ', ' + (p.lifespan || 'dates not recorded') + ', generation ' + p.generation + (p.cataloged ? '' : ', page not read yet');
       body += '<g class="slot' + (p.cataloged ? '' : ' unread') + '" data-path="' + path + '" data-id="' + esc(p.id) + '"><title>' + esc(label) + '</title>' +
@@ -54,7 +54,7 @@
     });
     h = '<defs>' + defs + '</defs>' + empty + body +
       '<text class="centre" x="' + CX + '" y="' + (CY + 4) + '" text-anchor="middle">The tree starts here</text>' +
-      '<text class="centre small" x="' + CX + '" y="' + (CY + 22) + '" text-anchor="middle">(living people are not shown)</text>' +
+      '<text class="centre small" x="' + CX + '" y="' + (CY + 22) + '" text-anchor="middle">' + (slots[''] ? '' : '(living people are not shown)') + '</text>' +
       '<text class="side" x="' + (CX - 14) + '" y="' + (CY + 150) + '" text-anchor="end">Father\'s side</text><text class="side" x="' + (CX + 14) + '" y="' + (CY + 150) + '">Mother\'s side</text>' +
       '<line x1="' + CX + '" y1="' + (CY + 70) + '" x2="' + CX + '" y2="' + (CY + 165) + '" stroke="#93a5a2" stroke-width="1"/>';
     svg.innerHTML = h;
@@ -93,7 +93,7 @@
     var box = document.getElementById('tree-scroll');
     svg = document.createElementNS(NS, 'svg');
     svg.setAttribute('viewBox', '0 0 1280 970'); svg.setAttribute('role', 'img');
-    svg.setAttribute('aria-label', 'Fan chart of ' + Object.keys(fm.people).length + ' ancestors in ' + fm.gens.length + ' generations');
+    svg.setAttribute('aria-label', 'Fan chart of ' + Object.keys(fm.people).length + ' people in the family');
     box.appendChild(svg);
     var live = document.createElement('p'); live.id = 'tree-live'; live.className = 'visually-hidden'; live.setAttribute('aria-live', 'polite'); box.parentNode.appendChild(live);
     draw();

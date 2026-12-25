@@ -1,26 +1,27 @@
 /* The opening page: a classic family tree, four generations at a time. Uses window.familyMap from app.js. */
 (function () {
   'use strict';
-  var fm, box, at = {}, focus = '', picked = null, living = {};
+  var fm, box, at = {}, focus = '', picked = null, partner = null;
   function esc(s) { return fm.esc(s); }
   function short(n) { return n.replace(/\([^)]*\)|"[^"]*"|“[^”]*”/g, ' ').replace(/\s+/g, ' ').trim(); }
   function kept(path) { return path.length < 2; }
+  function idAt(path) { return path === '+' ? partner : at[path]; }
   function role(path) {
+    if (path === '+') return 'Married into the family';
     if (!path) return 'The tree starts here';
     var m = path.slice(-1) === 'M', n = path.length;
     return n === 1 ? (m ? 'Mother' : 'Father') : (n === 2 ? 'Grand' : n === 3 ? 'Great-grand' : (n - 2) + (n - 2 === 2 ? 'nd' : n - 2 === 3 ? 'rd' : 'th') + ' great-grand') + (m ? 'mother' : 'father');
   }
   function above(path) { var d = 0; Object.keys(at).forEach(function (x) { if (x.length > path.length && x.indexOf(path) === 0) d = Math.max(d, x.length - path.length); }); return d; }
   function node(path) {
-    var id = at[path], p = id && fm.people[id], c = 'h-box' + (path === picked ? ' on' : '');
+    var id = idAt(path), p = id && fm.people[id], c = 'h-box' + (path === picked ? ' on' : '');
     if (p) {
       var up = above(path), top = path.length === focus.length + 3;
       return '<button type="button" class="' + c + (p.research ? ' found' : '') + '" data-path="' + path + '" style="--g:' + fm.color(p.generation) + '"><strong>' + esc(short(p.name)) + '</strong><small>' + esc((p.lifespan || '').replace(/[-–]Deceased/, '–?')) + '</small>' +
         (top && up ? '<em>' + up + (up === 1 ? ' generation up' : ' generations up') + '</em>' : '') + '</button>';
     }
     if (kept(path)) {
-      var l = living[path];
-      return '<button type="button" class="' + c + ' kept" data-path="' + path + '"><strong>' + esc(l ? l.name : path ? role(path) : 'Start of the tree') + '</strong><small>' + (l ? 'Living' : 'Kept private') + '</small></button>';
+      return '<button type="button" class="' + c + ' kept" data-path="' + path + '"><strong>' + esc(path ? role(path) : 'Start of the tree') + '</strong><small>Kept private</small></button>';
     }
     var kid = at[path.slice(0, -1)];
     return '<button type="button" class="' + c + ' none" data-path="' + path + '"' + (kid ? '' : ' disabled') + '><small>' + (kid ? (path.slice(-1) === 'M' ? 'Mother' : 'Father') + ' not known' : '') + '</small></button>';
@@ -31,10 +32,10 @@
       return '<h2>Tap anyone in the tree</h2><p>You can read about their life, follow their family from there, or bring their own parents and grandparents into view.</p>' +
         '<h3>Or jump back to a family\'s oldest known ancestor</h3><p class="h-chips">' + window.familyLines().map(function (l) {
           return '<button type="button" data-oldest="' + esc(l.top.id) + '">' + esc(l.name) + ' <small>' + l.top.birth_year + '</small></button>'; }).join('') + '</p>' +
-        '<h3>Or look at everything at once</h3><p class="h-chips"><button type="button" data-view="tree">All ' + Object.keys(fm.people).length + ' people on one chart</button><button type="button" data-view="map">Everyone on the map</button><button type="button" data-view="follow">Guided tours and search</button></p>';
+        '<h3>Or look at everything at once</h3><p class="h-chips"><button type="button" data-view="tree">All ' + Object.keys(fm.people).filter(function (id) { return fm.people[id].generation > 2; }).length + ' ancestors on one chart</button><button type="button" data-view="map">Everyone on the map</button><button type="button" data-view="follow">Guided tours and search</button></p>';
     }
-    var id = at[picked], p = id && fm.people[id], h = '<button type="button" class="linkbtn h-clear" data-clear="1">Close</button>';
-    if (!p && kept(picked)) return h + '<h2>' + esc(living[picked] ? living[picked].name : role(picked)) + '</h2><p>' + (living[picked] ? esc(living[picked].note || '') : 'This generation is kept private.') + ' Tap a grandparent to start exploring.</p>' +
+    var id = idAt(picked), p = id && fm.people[id], h = '<button type="button" class="linkbtn h-clear" data-clear="1">Close</button>';
+    if (!p && kept(picked)) return h + '<h2>' + esc(role(picked)) + '</h2><p>This generation is kept private. Tap a grandparent to start exploring.</p>' +
       (picked && picked !== focus ? '<p class="h-act"><button type="button" class="primary" data-focus="' + picked + '">Show ' + (picked === 'F' ? 'the father\'s' : 'the mother\'s') + ' side</button></p>' : '');
     if (!p) {
       var kid = fm.people[at[picked.slice(0, -1)]], f = kid && lead(kid.id);
@@ -56,7 +57,7 @@
     var g = row(2);
     var h = '<div class="h-stage"><div class="h-tree" id="h-tree"><svg aria-hidden="true"></svg>' +
       '<div class="h-row four">' + g.map(function (x) { return '<div class="h-pair">' + node(x + 'F') + node(x + 'M') + '</div>'; }).join('') + '</div>' +
-      '<div class="h-row four">' + g.map(node).join('') + '</div><div class="h-row two">' + row(1).map(node).join('') + '</div><div class="h-row one">' + node(focus) + '</div></div>';
+      '<div class="h-row four">' + g.map(node).join('') + '</div><div class="h-row two">' + row(1).map(node).join('') + '</div><div class="h-row one' + (!focus && partner ? ' couple' : '') + '">' + node(focus) + (!focus && partner ? node('+') : '') + '</div></div>';
     if (focus) {
       var down = focus.slice(0, -1), kid = at[down] && fm.people[at[down]];
       h += '<p class="h-down"><button type="button" data-focus="' + down + '">Back down to ' + esc(kid ? short(kid.name) : down ? role(down).toLowerCase() : 'the start') + '</button>' + (focus.length > 1 ? '<button type="button" class="linkbtn" data-focus="">Back to the start</button>' : '') + '</p>';
@@ -69,6 +70,7 @@
     var o = t.getBoundingClientRect(), d = '';
     function r(path) { var e = t.querySelector('[data-path="' + path + '"]').getBoundingClientRect(); return { x: e.left - o.left + e.width / 2, t: e.top - o.top, b: e.bottom - o.top, l: e.left - o.left, r: e.right - o.left }; }
     [focus].concat(row(1)).forEach(function (x) { var c = r(x), a = r(x + 'F'), b = r(x + 'M'), y = (a.t + a.b) / 2; d += 'M' + a.r + ' ' + y + 'H' + b.l + 'M' + c.x + ' ' + y + 'V' + c.t; });
+    if (!focus && partner) { var s1 = r(''), s2 = r('+'); d += 'M' + s1.r + ' ' + (s1.t + s1.b) / 2 + 'H' + s2.l; }
     row(2).forEach(function (x) { var c = r(x), b = r(x + 'M'); d += 'M' + c.x + ' ' + b.b + 'V' + c.t; });
     t.querySelector('svg').innerHTML = '<path d="' + d + '"/>';
   }
@@ -85,6 +87,7 @@
   function init() {
     fm = window.familyMap; box = document.getElementById('home');
     Object.keys(fm.people).forEach(function (id) { fm.people[id].paths.forEach(function (x) { at[x] = id; }); });
+    partner = at[''] ? (fm.people[at['']].marriages[0] || {}).spouse_id || null : null;
     box.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
       if (b.dataset.path !== undefined) {
@@ -100,10 +103,7 @@
     fm.onView(function (v) { if (v === 'home') render(); });
     window.addEventListener('resize', function () { if (fm.state.view === 'home') wires(); });
     window.addEventListener('popstate', fromUrl);
-    fetch('data/living.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (d) {
-      living = d.people || {};
-      if (/^#tree=/.test(location.hash)) fromUrl(); else if (fm.state.view === 'home') render();
-    });
+    if (/^#tree=/.test(location.hash)) fromUrl(); else if (fm.state.view === 'home') render();
   }
   if (window.familyMap) init(); else document.addEventListener('familymap-ready', init);
 })();

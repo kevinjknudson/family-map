@@ -13,8 +13,8 @@
   var state = { mode: 'all', year: 1850, hidden: {}, side: 'all', branch: 'all', lines: false, approx: true, country: false, selected: null, focus: null, view: 'home' };
   var lastFocus = null, timer = null, tours = [], tour = null, hooks = [], viewHooks = [];
 
-  function genName(g) { var n = g - 3; return GEN_NAMES[g] || n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' great-grandparents'; }
-  function color(g) { return GEN_COLORS[(gens.indexOf(g) + GEN_COLORS.length) % GEN_COLORS.length]; }
+  function genName(g) { if (g === 1) return 'youngest generation'; if (g === 2) return 'parents'; var n = g - 3; return GEN_NAMES[g] || n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' great-grandparents'; }
+  function color(g) { return g < 3 ? (g === 1 ? '#8a2f5b' : '#b3598a') : GEN_COLORS[(g - 3) % GEN_COLORS.length]; }
   function swatch(g) { return '<span class="sw" style="background:' + color(g) + '"></span>'; }
 
   /* ---------- data helpers ---------- */
@@ -47,6 +47,7 @@
     return state.country;
   }
   function lastYear(p) {
+    if (p.living) return { y: new Date().getFullYear(), sure: true };
     if (p.death_year) return { y: p.death_year, sure: true };
     var ys = pointsOf(p).map(function (x) { return x.year; }).filter(Boolean);
     var last = ys.length ? Math.max.apply(null, ys) : p.birth_year;
@@ -239,7 +240,8 @@
     h += '<p><span class="chip">' + swatch(p.generation) + 'Generation ' + p.generation + ', ' + esc(genName(p.generation)) + '</span>' +
       '<span class="chip">' + esc(p.sides.map(function (s) { return s === 'paternal' ? "father's side" : "mother's side"; }).join(' and ')) +
       (p.branches.length ? ', ' + esc(p.branches.join(' / ')) + ' line' : '') + '</span></p>';
-    if (p.research) h += '<p class="note">Added by this site\'s own research. This person is not in the FamilySearch tree, and the link is probable, not proven.</p>';
+    if (p.living) h += '<p class="note">Living.</p>';
+    else if (p.research) h += '<p class="note">Added by this site\'s own research. This person is not in the FamilySearch tree, and the link is probable, not proven.</p>';
     else h += '<p><a href="' + esc(p.familysearch_url) + '" target="_blank" rel="noopener">Open ' + esc(p.name) + ' on FamilySearch</a> (' + esc(p.id) + '; a free account is needed)</p>';
     h += '<p><button type="button" class="linkbtn" data-start-follow="' + esc(id) + '">Follow the family from ' + esc(p.name.split(' ')[0]) + '</button></p>';
     if (!p.cataloged) h += '<p class="note">Only this person\'s name and years are known so far, from a child\'s page. Their own FamilySearch page has not been read yet, so they are not on the map.</p>';
@@ -247,10 +249,10 @@
     h += '<dt>Born</dt><dd>' + placeLine(p.birth) + '</dd>';
     if (p.christening) h += '<dt>Christened</dt><dd>' + placeLine(p.christening) + '</dd>';
     (p.marriages || []).forEach(function (m) {
-      h += '<dt>Married</dt><dd>' + (m.in_direct_line && people[m.spouse_id] ? personBtn(m.spouse_id) : esc(m.spouse_name) + (m.spouse_lifespan ? ' <small>(' + esc(m.spouse_lifespan) + ')</small>' : '')) +
+      h += '<dt>' + (p.living ? 'Spouse' : 'Married') + '</dt><dd>' + (m.in_direct_line && people[m.spouse_id] ? personBtn(m.spouse_id) : esc(m.spouse_name) + (m.spouse_lifespan ? ' <small>(' + esc(m.spouse_lifespan) + ')</small>' : '')) +
         (m.date || m.place ? '<br>' + placeLine(m) : '') + '</dd>';
     });
-    h += '<dt>Died</dt><dd>' + placeLine(p.death) + '</dd>';
+    if (!p.living) h += '<dt>Died</dt><dd>' + placeLine(p.death) + '</dd>';
     if (p.burial) h += '<dt>Buried</dt><dd>' + placeLine(p.burial) + '</dd>';
     if (p.other_names && p.other_names.length) h += '<dt>Other names</dt><dd>' + p.other_names.map(function (a) { return esc(a.name); }).join('; ') + '</dd>';
     (p.facts || []).forEach(function (f) { h += '<dt>' + esc(f.type) + '</dt><dd>' + esc(f.value) + '</dd>'; });
@@ -268,8 +270,9 @@
     if (p.children_in_line.length) h += '<dt>Child in the line</dt><dd>' + p.children_in_line.map(personBtn).join('<br>') + '</dd>';
     h += '</dl>';
     var links = (context.links[id] || []);
-    h += '<h3>History around this life</h3>';
-    if (!links.length) h += '<p>No history notes yet for the places and years in this record.</p>';
+    if (!p.living) h += '<h3>History around this life</h3>';
+    if (p.living) h += '';
+    else if (!links.length) h += '<p>No history notes yet for the places and years in this record.</p>';
     else h += '<p class="then">General history, with sources. Notes about ' + esc(p.name.split(' ')[0]) + ' say only what the tree records.</p>';
     links.forEach(function (l) {
       var ev = eventsById[l.event]; if (!ev) return;
@@ -280,8 +283,8 @@
         ev.sources.map(function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>, ' + esc(s.publisher); }).join('; ') + '</p></div>';
     });
     (findings[id] || []).forEach(function (f) { h += '<h3>' + esc(f.title) + '</h3><p>' + esc(f.text) + '</p><p class="then">Source: ' + f.sources.map(function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>, ' + esc(s.publisher); }).join('; ') + '</p>'; });
-    if (!p.research) h += '<h3>Sources on FamilySearch</h3>';
-    if (p.research) h += '';
+    if (!p.research && !p.living) h += '<h3>Sources on FamilySearch</h3>';
+    if (p.research || p.living) h += '';
     else if (p.source_count == null) h += '<p>Not counted yet.</p>';
     else if (p.source_count === 0) h += '<p>No sources are attached to this person. Everything above is unverified.</p>';
     else {
@@ -468,6 +471,20 @@
     Object.keys(f.parents || {}).forEach(function (id) { if (people[id]) people[id].parents = f.parents[id]; });
   }
 
+  /* The living generations: data/living.json. Empty unless the family has chosen to show them. */
+  function mergeLiving(d) {
+    var l = d.people || {};
+    Object.keys(l).forEach(function (id) {
+      var x = l[id], pl = x.birth && x.birth.place_id;
+      people[id] = { id: id, name: x.name, sex: x.sex, generation: x.generation, living: true, cataloged: true, paths: x.paths || [], sides: x.sides || [], branches: [],
+        lifespan: x.birth && x.birth.year ? x.birth.year + '–Living' : 'Living', birth_year: (x.birth && x.birth.year) || null, death_year: null, familysearch_url: null, other_names: [],
+        birth: { date: (x.birth && x.birth.date) || null, year: (x.birth && x.birth.year) || null, estimated: false, place: pl ? { recorded: x.birth.recorded, place_id: pl, country_then: 'United States' } : null },
+        christening: null, death: null, burial: null, events: [], facts: [], parents: x.parents || [], children_in_line: x.children || [], source_count: null, record_types: [], source_collections: {},
+        marriages: x.spouse ? [{ spouse_id: x.spouse, spouse_name: l[x.spouse].name, spouse_lifespan: null, in_direct_line: true }] : [] };
+    });
+    Object.keys(l).forEach(function (id) { (l[id].parents || []).forEach(function (q) { if (people[q] && people[q].children_in_line.indexOf(id) < 0) people[q].children_in_line = people[q].children_in_line.concat([id]); }); });
+  }
+
   /* ---------- start ---------- */
   function load(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }); }
   $('status').textContent = 'Loading the family data…';
@@ -477,14 +494,15 @@
   }).addTo(map);
   renderer = L.canvas({ padding: 0.3, tolerance: 4 });
   lineLayer = L.layerGroup().addTo(map); layer = L.layerGroup().addTo(map); hiLayer = L.layerGroup().addTo(map);
-  Promise.all([load('data/people.json'), load('data/places.json'), load('data/context.json'), load('data/tours.json').catch(function () { return { tours: [] }; }), load('data/findings.json').catch(function () { return {}; })]).then(function (d) {
-    people = d[0]; places = d[1]; context = d[2]; tours = d[3].tours || []; mergeFindings(d[4]);
+  Promise.all([load('data/people.json'), load('data/places.json'), load('data/context.json'), load('data/tours.json').catch(function () { return { tours: [] }; }), load('data/findings.json').catch(function () { return {}; }), load('data/living.json').catch(function () { return {}; })]).then(function (d) {
+    people = d[0]; places = d[1]; context = d[2]; tours = d[3].tours || []; mergeFindings(d[4]); mergeLiving(d[5]);
     context.events.forEach(function (e) { eventsById[e.id] = e; });
     var gset = {}, ys = [];
     Object.keys(people).forEach(function (id) {
       var p = people[id]; gset[p.generation] = 1;
       if (p.cataloged && p.birth_year) ys.push(p.birth_year);
       if (p.death_year) ys.push(p.death_year);
+      if (p.living) ys.push(new Date().getFullYear());
     });
     gens = Object.keys(gset).map(Number).sort(function (a, b) { return a - b; });
     $('year').min = Math.min.apply(null, ys); $('year').max = Math.max.apply(null, ys);

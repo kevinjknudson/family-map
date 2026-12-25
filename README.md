@@ -14,7 +14,7 @@ An interactive map of one family's ancestors: where each generation was born, li
 | `data/tours.json` | The guided tours. Each step has a title, a few sentences, a year, the people to highlight and the places to zoom to. Edit the wording directly in this file. |
 | `data/research.json` | Where to look next when a line ends, by country, each with a source. Shown on a person's card in Follow a family and on the Gaps page. |
 | `data/findings.json` | What this site's own research found, kept apart from the FamilySearch data: probable ancestors who are added to the tree, possible leads, links that were ruled out, and missing details. Each has a source. |
-| `data/living.json` | Names for the two youngest generations. Empty by default, so the site shows "Kept private". Add someone only with their agreement. |
+| `data/living.json` | Names for the two youngest generations. Empty by default, so the site shows "Kept private". Add someone only if they are happy to be public. |
 | `data/catalog.md` | A readable summary of the whole tree by generation, ending with the gaps. |
 | `data/gaps.json` | The same gaps as a data file, used by `gaps.html`. |
 | `scripts/` | The small Python scripts and the place list that produce the files in `data/`. |
@@ -29,7 +29,7 @@ An interactive map of one family's ancestors: where each generation was born, li
 
 ## Privacy
 
-Living people are not in this repository. Neither is anyone born in the last 100 years who has no recorded death date. The rule is applied in `scripts/build_data.py` (`is_private`). The full catalog, including the private entries, lives in a `private/` folder that is listed in `.gitignore` and is never committed.
+Living people appear only if the family lists them in `data/living.json`, which is empty unless they choose otherwise. No one else is included who was born in the last 100 years who has no recorded death date. The rule is applied in `scripts/build_data.py` (`is_private`). The full catalog, including the private entries, lives in a `private/` folder that is listed in `.gitignore` and is never committed.
 
 ## Looking at the site on your own computer
 
