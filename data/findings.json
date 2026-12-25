@@ -46,9 +46,7 @@
    "confidence": "exact town",
    "modern_country": "United States",
    "recorded_names": [],
-   "countries_at_time": [
-    "United States"
-   ],
+   "countries_at_time": [],
    "source": "entered by hand",
    "note": null
   },
@@ -56,13 +54,11 @@
    "id": "mclean-va",
    "modern_name": "McLean, Fairfax County, Virginia, USA",
    "lat": 38.9339,
-   "lon": -77.1773,
+   "lon": -77.1775,
    "confidence": "exact town",
    "modern_country": "United States",
    "recorded_names": [],
-   "countries_at_time": [
-    "United States"
-   ],
+   "countries_at_time": [],
    "source": "entered by hand",
    "note": null
   },
@@ -88,9 +84,7 @@
    "confidence": "exact town",
    "modern_country": "United States",
    "recorded_names": [],
-   "countries_at_time": [
-    "United States"
-   ],
+   "countries_at_time": [],
    "source": "entered by hand",
    "note": null
   },
@@ -818,6 +812,186 @@
    "notes": "Her son William carried her surname as his middle name.",
    "life_sketch": null,
    "other_parent_sets": null
+  },
+  "W-RICHARD": {
+   "id": "W-RICHARD",
+   "name": "Richard G. Wynne",
+   "sex": "Male",
+   "generation": 3,
+   "lifespan": "?–?",
+   "birth_year": null,
+   "death_year": null,
+   "cataloged": true,
+   "research": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "+MF"
+   ],
+   "sides": [
+    "spouse"
+   ],
+   "branches": [
+    "Wynne"
+   ],
+   "birth": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "before 2009",
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "W-CATHERINE",
+     "spouse_name": "Catherine M. Wynne",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "L-EILEEN"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "W-CATHERINE": {
+   "id": "W-CATHERINE",
+   "name": "Catherine M. \"Betty\" Mullan Wynne",
+   "sex": "Female",
+   "generation": 3,
+   "lifespan": "?–2009",
+   "birth_year": null,
+   "death_year": 2009,
+   "cataloged": true,
+   "research": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "+MM"
+   ],
+   "sides": [
+    "spouse"
+   ],
+   "branches": [
+    "Wynne"
+   ],
+   "birth": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": {
+     "recorded": "McLean, Virginia",
+     "place_id": "mclean-va",
+     "country_then": "United States"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "10 March 2009",
+    "estimated": false,
+    "year": 2009,
+    "place": {
+     "recorded": "McLean, Virginia",
+     "place_id": "mclean-va",
+     "country_then": "United States"
+    }
+   },
+   "burial": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": {
+     "recorded": "Fairfax Memorial Park, Fairfax, Virginia",
+     "place_id": "fairfax-va",
+     "country_then": "United States"
+    }
+   },
+   "marriages": [
+    {
+     "spouse_id": "W-RICHARD",
+     "spouse_name": "Richard G. Wynne",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [
+    "M-WILLIAM"
+   ],
+   "children_in_line": [
+    "L-EILEEN"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "other_parent_sets": null
+  },
+  "M-WILLIAM": {
+   "id": "M-WILLIAM",
+   "name": "William Evans Mullan",
+   "sex": "Male",
+   "generation": 4,
+   "lifespan": "?–?",
+   "birth_year": null,
+   "death_year": null,
+   "cataloged": true,
+   "research": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "+MMF"
+   ],
+   "sides": [
+    "spouse"
+   ],
+   "branches": [
+    "Mullan"
+   ],
+   "birth": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "W-CATHERINE"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "A United States Navy officer, later an admiral. His postings took the family to Baltimore and the Territory of Hawaii.",
+   "life_sketch": null,
+   "other_parent_sets": null
   }
  },
  "parents": {
@@ -826,8 +1000,8 @@
    "R-STONE-THANKFUL"
   ],
   "L-EILEEN": [
-   "R-WYNNE-RICHARD",
-   "R-MULLAN-CATHERINE"
+   "W-RICHARD",
+   "W-CATHERINE"
   ]
  },
  "findings": {
@@ -1224,6 +1398,77 @@
     "sources": [
      {
       "title": "Catherine Wynne obituary, 2009",
+      "publisher": "The Washington Post, via Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/washingtonpost/name/catherine-wynne-obituary?id=5634835"
+     }
+    ]
+   }
+  ],
+  "W-CATHERINE": [
+   {
+    "status": "added",
+    "title": "Found in her published obituary",
+    "text": "Catherine M. Wynne died on 10 March 2009 at McLean, Virginia. The notice names her husband, the late Richard G. Wynne, and her four children, among them Eileen W. Verderosa. Her funeral was at St John the Beloved Catholic Church in McLean and she was buried at Fairfax Memorial Park. Her brother's notice calls her Betty Mullan Wynne, which gives her maiden name. Her birth date is not recorded in either.",
+    "sources": [
+     {
+      "title": "Catherine M. Wynne obituary",
+      "publisher": "The Washington Post, via Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/washingtonpost/name/catherine-wynne-obituary?id=5634835"
+     },
+     {
+      "title": "William Evans Mullan Jr. obituary",
+      "publisher": "Joseph Gawler's Sons, via Dignity Memorial",
+      "url": "https://www.dignitymemorial.com/obituaries/washington-dc/william-mullan-8110827"
+     }
+    ]
+   }
+  ],
+  "W-RICHARD": [
+   {
+    "status": "added",
+    "title": "Known so far only through his wife and her family",
+    "text": "Two obituaries call him the late Richard G. Wynne, husband of Catherine, so he died before March 2009. No dates, birthplace or parents have been found yet. A Virginia death record or a grave at Fairfax Memorial Park would be the next thing to look for.",
+    "sources": [
+     {
+      "title": "Catherine M. Wynne obituary",
+      "publisher": "The Washington Post, via Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/washingtonpost/name/catherine-wynne-obituary?id=5634835"
+     },
+     {
+      "title": "William Evans Mullan Jr. obituary",
+      "publisher": "Joseph Gawler's Sons, via Dignity Memorial",
+      "url": "https://www.dignitymemorial.com/obituaries/washington-dc/william-mullan-8110827"
+     }
+    ]
+   }
+  ],
+  "M-WILLIAM": [
+   {
+    "status": "added",
+    "title": "Named as an admiral in his son-in-law's obituary",
+    "text": "Robert Tansey's obituary refers to his father-in-law and mother-in-law as Admiral and Mrs William Evans Mullan, which makes the admiral the father of Catherine, of William Jr and of Joanne. William Jr's own notice says he was born at Baltimore in January 1923 and grew up in the Territory of Hawaii and other places where his father, a Navy officer, was posted. The admiral's own dates and his wife's name are still unknown; Navy registers and his service record should have them.",
+    "sources": [
+     {
+      "title": "Robert F. Tansey obituary",
+      "publisher": "Keeney and Basford Funeral Homes",
+      "url": "https://www.keeneybasford.com/obituaries/5821070"
+     },
+     {
+      "title": "William Evans Mullan Jr. obituary",
+      "publisher": "Joseph Gawler's Sons, via Dignity Memorial",
+      "url": "https://www.dignitymemorial.com/obituaries/washington-dc/william-mullan-8110827"
+     }
+    ]
+   }
+  ],
+  "L-EILEEN": [
+   {
+    "status": "possible",
+    "title": "Her Verderosa side is still open",
+    "text": "No published record has been found yet that names Matthew Verderosa's parents. The sites that come up for that name are people-search directories about living people, which this project does not use. One name and place from the family, such as a grandparent's name or the town in New York, would make the search workable.",
+    "sources": [
+     {
+      "title": "Catherine M. Wynne obituary",
       "publisher": "The Washington Post, via Legacy.com",
       "url": "https://www.legacy.com/us/obituaries/washingtonpost/name/catherine-wynne-obituary?id=5634835"
      }

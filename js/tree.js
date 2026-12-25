@@ -22,7 +22,7 @@
   function draw() {
     var h = '<defs></defs>', defs = '', body = '', empty = '', n = 0;
     slots = {}; order = {};
-    Object.keys(fm.people).forEach(function (id) { fm.people[id].paths.forEach(function (path) { slots[path] = id; }); });
+    Object.keys(fm.people).forEach(function (id) { fm.people[id].paths.forEach(function (path) { if (/^[FM]*$/.test(path)) slots[path] = id; }); });
     Object.keys(slots).sort().forEach(function (path) {
       var p = fm.people[slots[path]], g = path.length + 1, r = RING[g];
       if (!r) return;
