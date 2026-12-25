@@ -13,7 +13,11 @@
   function who(x) {
     return '<a class="who" href="index.html#person=' + encodeURIComponent(x.id) + '">' + esc(x.name) + '</a> (' + esc(x.lifespan) + ') <span class="gen">generation ' + x.generation + ', ' + esc(x.id) + '</span>';
   }
-  fetch('data/gaps.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+  Promise.all([
+    fetch('data/gaps.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
+    fetch('data/research.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+  ]).then(function (both) {
+    var d = both[0], next = both[1];
     var html = '', toc = '';
     SECTIONS.forEach(function (s) {
       var rows = (d.gaps[s[0]] || []).slice().sort(function (a, b) { return a.generation - b.generation || a.name.localeCompare(b.name); });
@@ -23,6 +27,12 @@
       html += '<section><h3 id="' + s[0] + '">' + s[1] + '</h3><p class="count">' + rows.length + (rows.length === 1 ? ' person' : ' entries') + '</p><p>' + s[2] + '</p><ul>' + items.slice(0, 25).join('') + '</ul>' +
         (items.length > 25 ? '<details><summary>Show ' + (items.length - 25) + ' more</summary><ul>' + items.slice(25).join('') + '</ul></details>' : '') + '</section>';
     });
+    if (next) {
+      toc += '<li><a href="#next">Where to look next</a></li>';
+      html += '<section><h3 id="next">Where to look next</h3><p>Records that could carry a stalled line further, by country. These are places to search, not findings.</p>' + Object.keys(next.entries).map(function (k) {
+        var e = next.entries[k];
+        return '<p><strong>' + esc(e.title) + '.</strong> ' + esc(e.text) + ' <span class="gen">Source: ' + e.sources.map(function (s) { return '<a href="' + esc(s.url) + '">' + esc(s.title) + '</a>, ' + esc(s.publisher); }).join('; ') + '</span></p>'; }).join('') + '</section>';
+    }
     var u = d.not_yet_cataloged || [];
     if (u.length) {
       toc += '<li><a href="#deeper">Ancestors not yet read</a> (' + u.length + ')</li>';

@@ -1,0 +1,25 @@
+{
+  "note": "Where to look next when a line ends. js/follow.js picks one entry from the country at the time (or the modern country) of the person's birthplace, or of the first place the tree records for them. These are suggestions for where to search, not findings about anyone.",
+  "checked": "2026-12-24",
+  "checked_how": "found by web search",
+  "entries": {
+    "norway": { "title": "Norwegian parish registers",
+      "text": "Look for the baptism in the parish register. Norway's National Archives puts scanned registers online free of charge, and from about 1720 more and more parishes kept them.",
+      "sources": [{ "title": "Parish registers", "publisher": "Digitalarkivet, National Archives of Norway", "url": "https://digitalarkivet.no/en/content/1582/parish-registers" }] },
+    "sweden": { "title": "Swedish household examination books",
+      "text": "Look for the family in the parish's household examination books, where the Lutheran church listed its people household by household. They reach back to the late 1600s in some parishes. Moving-in and moving-out lists then show the parish someone came from.",
+      "sources": [{ "title": "Sweden, Household Examination Books", "publisher": "FamilySearch", "url": "https://www.familysearch.org/en/search/collection/2790465" }, { "title": "Genealogy", "publisher": "Riksarkivet, Swedish National Archives", "url": "https://sok.riksarkivet.se/en/amnesomrade/slaktforskning" }] },
+    "sicily": { "title": "Sicilian civil records",
+      "text": "Look for the birth, marriage or death in the town's civil register. Sicily kept these from 1820, and the Italian state's free Antenati site carries registers from Messina and Palermo provinces, which cover Milazzo and Corleone. A marriage or death after 1820 can help even when the birth was earlier.",
+      "sources": [{ "title": "State Archives of Messina", "publisher": "Portale Antenati", "url": "https://antenati.cultura.gov.it/archivio/state-archives-of-messina/?lang=en" }, { "title": "Digitized heritage", "publisher": "State Archives of Palermo", "url": "https://saassipa.cultura.gov.it/patrimonio-archivistico/patrimonio-digitalizzato/digitized-heritage/" }] },
+    "ireland": { "title": "Irish Catholic parish registers",
+      "text": "If the family was Catholic, look for a baptism or marriage in the parish registers, which the National Library of Ireland shows online free up to 1880. The home parish has to be found first; a gravestone, obituary or naturalization paper in America may name it.",
+      "sources": [{ "title": "Catholic parish registers at the NLI", "publisher": "National Library of Ireland", "url": "https://registers.nli.ie/about?locale=en" }] },
+    "germany": { "title": "German church books",
+      "text": "Look for the baptism or marriage in the church book. Protestant books from Baden and Württemberg are on Archion, which charges for access. The state archive's second copies of Württemberg church books, 1808 to 1875, are on Matricula. For earlier Catholic books, ask the parish or the diocese archive.",
+      "sources": [{ "title": "Protestant Archive of Baden and Württemberg", "publisher": "Archion", "url": "https://www.archion.de/en/all-archives/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-baden" }, { "title": "State archive records for family history (in German)", "publisher": "Landesarchiv Baden-Württemberg, via the Württemberg State Library", "url": "https://journals.wlb-stuttgart.de/index.php/an/article/download/18386/18408/35756" }] },
+    "us": { "title": "American census, land and probate records",
+      "text": "From 1790 to 1840 the census names only the head of each household, so a child's parents rarely show. The 1850 census was the first to name each person, and the 1880 census the first to ask how each was related to the head. Before 1850, wills, deeds and church books are the likelier places to find a parent named.",
+      "sources": [{ "title": "About census records", "publisher": "US National Archives", "url": "https://www.archives.gov/research/census/about" }, { "title": "1790 to 1890 census schedules", "publisher": "US National Archives", "url": "https://www.archives.gov/research/census/microfilm-catalog/1790-1890/part-01" }] }
+  }
+}

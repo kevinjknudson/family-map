@@ -9,7 +9,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%276%27 fill=%27%231fa187%27 stroke=%27%2314262e%27 stroke-width=%272%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="app">
+<body class="app following">
 <a class="skip" href="#people-search">Skip to the list of people</a>
 
 <header class="top">
@@ -61,10 +61,12 @@
 
     <section>
       <h2>Layers</h2>
-      <label><input type="checkbox" id="show-lines" checked> Lines from a parent's birthplace to a child's</label>
+      <label><input type="checkbox" id="show-lines"> Lines from a parent's birthplace to a child's</label>
+      <p class="hint">Lines are easiest to read with one family line chosen above.</p>
       <label><input type="checkbox" id="show-approx" checked> Places known only to a county or region</label>
       <label><input type="checkbox" id="show-country"> Places known only to a country</label>
       <ul class="key">
+        <li><span class="dot count"></span> several people, coloured by generation</li>
         <li><span class="dot solid"></span> placed at the exact town</li>
         <li><span class="dot ring"></span> county, region or country only</li>
         <li><span class="line"></span> parent's birthplace to child's birthplace</li>
@@ -75,13 +77,16 @@
   <div class="mapwrap">
     <div class="viewbar">
       <div class="segmented" role="group" aria-label="View">
-        <button type="button" id="view-map" aria-pressed="true">Map</button>
+        <button type="button" id="view-follow" aria-pressed="true">Follow a family</button>
+        <button type="button" id="view-map" aria-pressed="false">Everyone</button>
         <button type="button" id="view-tree" aria-pressed="false">Family tree</button>
       </div>
       <label for="tour-pick" class="visually-hidden">Guided tours</label>
-      <select id="tour-pick"><option value="">Take a guided tour…</option></select>
+      <select id="tour-pick" hidden><option value="">Take a guided tour…</option></select>
     </div>
     <div id="map" role="application" aria-label="Map of family events. Use the list of people to reach the same information by keyboard."></div>
+
+    <section id="follow" class="follow" aria-label="Follow a family"><p class="f-scroll">Loading…</p></section>
 
     <div id="tree" class="tree" hidden>
       <div class="treebar">
@@ -94,7 +99,7 @@
       <div id="tree-scroll" class="tree-scroll" tabindex="0" role="application" aria-label="Family tree chart. Use the arrow keys to move between people: up for a parent, down for the child, left and right along a generation. Press Enter to open a person."></div>
     </div>
     <section id="tour" class="tour" aria-label="Guided tour" aria-live="polite" hidden></section>
-    <section class="timeline" aria-label="Timeline">
+    <section class="timeline" hidden aria-label="Timeline">
       <button type="button" id="play" aria-label="Play through the years">Play</button>
       <output id="year-out" for="year" class="year">1850</output>
       <div class="slider">
@@ -124,6 +129,7 @@
 
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="js/app.js"></script>
+<script src="js/follow.js"></script>
 <script src="js/tree.js"></script>
 </body>
 </html>

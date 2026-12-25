@@ -10,8 +10,8 @@
     });
   };
   var people, places, context, eventsById = {}, gens = [], map, layer, lineLayer, hiLayer, renderer;
-  var state = { mode: 'all', year: 1850, hidden: {}, side: 'all', branch: 'all', lines: true, approx: true, country: false, selected: null, focus: null, view: 'map' };
-  var lastFocus = null, timer = null, tours = [], tour = null, hooks = [];
+  var state = { mode: 'all', year: 1850, hidden: {}, side: 'all', branch: 'all', lines: false, approx: true, country: false, selected: null, focus: null, view: 'follow' };
+  var lastFocus = null, timer = null, tours = [], tour = null, hooks = [], viewHooks = [];
 
   function genName(g) { var n = g - 3; return GEN_NAMES[g] || n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' great-grandparents'; }
   function color(g) { return GEN_COLORS[(gens.indexOf(g) + GEN_COLORS.length) % GEN_COLORS.length]; }
@@ -56,7 +56,11 @@
     var pts = pointsOf(p).filter(function (x) { return x.year; }).sort(function (a, b) { return a.year - b.year; });
     if (!pts.length) return null;
     var best = null;
-    pts.forEach(function (x) { if (x.year <= year) best = x; });
+    pts.forEach(function (x) {
+      if (x.year > year) return;
+      if (best && best.year === x.year && places[best.place].confidence === 'exact town' && places[x.place].confidence !== 'exact town') return;
+      best = x;
+    });
     return best || pts[0];
   }
 
@@ -91,15 +95,42 @@
     }
     return out;
   }
+  /* Dots that would overlap at this zoom are drawn as one ring, split by generation, with the number of people inside. */
+  function cluster(items) {
+    var cells = [], R = 46;
+    items.forEach(function (it) {
+      it.pt = map.latLngToLayerPoint([it.pl.lat, it.pl.lon]);
+      var c = null;
+      cells.some(function (x) { if (Math.abs(x.pt.x - it.pt.x) < R && Math.abs(x.pt.y - it.pt.y) < R) { c = x; return true; } return false; });
+      if (!c) { c = { pt: it.pt, items: [], people: {}, places: {} }; cells.push(c); }
+      c.items.push(it); c.people[it.p.id] = it; c.places[it.pl.id] = it.pl;
+    });
+    cells.forEach(function (c) {
+      var ids = Object.keys(c.people), pls = Object.keys(c.places);
+      if (ids.length === 1) {
+        pls.forEach(function (k) { var it = c.items.filter(function (x) { return x.pl.id === k; })[0]; dot([it.pl.lat, it.pl.lon], it.p, it.pl).bindPopup(popupHtml(it.p, it.pl, it.rows, it.heading)).addTo(layer); });
+        return;
+      }
+      var lat = 0, lon = 0, by = {}, at = 0, stops = [];
+      pls.forEach(function (k) { lat += c.places[k].lat / pls.length; lon += c.places[k].lon / pls.length; });
+      ids.forEach(function (id) { by[people[id].generation] = (by[people[id].generation] || 0) + 1; });
+      Object.keys(by).forEach(function (g) { var e = at + 360 * by[g] / ids.length; stops.push(color(+g) + ' ' + at + 'deg ' + e + 'deg'); at = e; });
+      var d = Math.round(Math.min(58, 24 + 5 * Math.sqrt(ids.length))), names = pls.map(function (k) { return c.places[k].modern_name.split(',')[0]; });
+      var title = names.slice(0, 2).join(', ') + (names.length > 2 ? ' and ' + (names.length - 2) + ' more places' : '');
+      var h = '<h3>' + esc(title) + '</h3><p class="then">' + ids.length + ' people</p><ul>' + ids.map(function (id) { return people[id]; }).sort(function (a, b) { return (a.birth_year || 0) - (b.birth_year || 0); })
+        .map(function (p) { return '<li>' + swatch(p.generation) + ' <button type="button" class="linkbtn" data-person="' + esc(p.id) + '">' + esc(p.name) + '</button> <small>' + esc(p.lifespan) + '</small></li>'; }).join('') + '</ul>' +
+        (pls.length > 1 && map.getZoom() < 12 ? '<p><button type="button" class="linkbtn" data-zoom="' + pls.join(' ') + '">Zoom in to separate these places</button></p>' : '');
+      L.marker([lat, lon], { icon: L.divIcon({ className: 'cluster', iconSize: [d, d], html: '<span style="background:conic-gradient(' + stops.join(',') + ')"><b>' + ids.length + '</b></span>' }), title: title + ': ' + ids.length + ' people', alt: title + ': ' + ids.length + ' people' })
+        .bindPopup(h, { maxWidth: 280 }).addTo(layer);
+    });
+  }
   function render() {
     layer.clearLayers(); lineLayer.clearLayers();
-    var perPlace = {}, shown = 0, alive = 0, byCountry = {};
-    function slot(pid) { perPlace[pid] = (perPlace[pid] || 0) + 1; return perPlace[pid] - 1; }
-    var order = Object.keys(people);
-    if (state.focus) order.sort(function (a, b) { return (state.focus[a] ? 1 : 0) - (state.focus[b] ? 1 : 0); });
-    order.forEach(function (id) {
+    if (state.view === 'follow') { hiLayer.clearLayers(); hooks.forEach(function (f) { f(); }); return; }
+    var items = [], seenAt = {}, alive = 0, byCountry = {};
+    Object.keys(people).forEach(function (id) {
       var p = people[id];
-      if (!personVisible(p)) return;
+      if (!personVisible(p) || (state.focus && !state.focus[id])) return;
       if (state.mode === 'year') {
         if (!p.cataloged || !p.birth_year || p.birth_year > state.year) return;
         var end = lastYear(p);
@@ -110,39 +141,41 @@
         var pl = places[w.place];
         byCountry[pl.modern_country] = (byCountry[pl.modern_country] || 0) + 1;
         if (!placeVisible(pl)) return;
-        var age = state.year - p.birth_year;
-        var rows = [esc(w.label) + (w.date ? ', ' + esc(w.date) : '') + ': ' + esc(w.recorded),
-          'About ' + age + ' years old in ' + state.year + (end.sure ? '' : ' (death date not recorded, so this is a guess that they were still alive)')];
-        dot(offsetLatLng(pl, slot(w.place)), p, pl).bindPopup(popupHtml(p, pl, rows, p.name + ' in ' + state.year)).addTo(layer);
-        shown++;
+        seenAt[id] = 1;
+        items.push({ p: p, pl: pl, heading: p.name + ' in ' + state.year, rows: [esc(w.label) + (w.date ? ', ' + esc(w.date) : '') + ': ' + esc(w.recorded),
+          'About ' + (state.year - p.birth_year) + ' years old in ' + state.year + (end.sure ? '' : ' (death date not recorded, so this is a guess that they were still alive)')] });
       } else {
         var groups = {};
         pointsOf(p).forEach(function (x) { (groups[x.place] = groups[x.place] || []).push(x); });
         Object.keys(groups).forEach(function (pid) {
           var pl = places[pid];
           if (!placeVisible(pl)) return;
-          var rows = groups[pid].map(function (x) { return esc(x.label) + (x.date ? ', ' + esc(x.date) : ''); });
-          dot(offsetLatLng(pl, slot(pid)), p, pl).bindPopup(popupHtml(p, pl, rows, p.name + ' at ' + pl.modern_name.split(',')[0])).addTo(layer);
-          shown++;
+          seenAt[id] = 1;
+          items.push({ p: p, pl: pl, heading: p.name + ' at ' + pl.modern_name.split(',')[0], rows: groups[pid].map(function (x) { return esc(x.label) + (x.date ? ', ' + esc(x.date) : ''); }) });
         });
       }
     });
-    if (state.lines) {
+    if (state.focus) {
+      var per = {};
+      items.forEach(function (it) { var n = per[it.pl.id] = (per[it.pl.id] || 0) + 1; dot(offsetLatLng(it.pl, n - 1), it.p, it.pl).bindPopup(popupHtml(it.p, it.pl, it.rows, it.heading)).addTo(layer); });
+    } else cluster(items);
+    if (state.lines || state.focus) {
       Object.keys(people).forEach(function (id) {
         var c = people[id];
-        if (!personVisible(c) || !c.birth || !c.birth.place || !c.birth.place.place_id) return;
+        if (!personVisible(c) || (state.focus && !state.focus[id]) || !c.birth || !c.birth.place || !c.birth.place.place_id) return;
         if (state.mode === 'year' && (!c.birth_year || c.birth_year > state.year)) return;
         var cp = places[c.birth.place.place_id];
         if (!cp || !placeVisible(cp)) return;
         c.parents.forEach(function (pid) {
           var par = people[pid];
+          if (state.focus && !state.focus[pid]) return;
           if (!par || !par.birth || !par.birth.place || !par.birth.place.place_id) return;
           var pp = places[par.birth.place.place_id];
           if (!pp || !placeVisible(pp) || pp.id === cp.id) return;
           var text = '<h3>' + esc(par.name) + ' to ' + esc(c.name) + '</h3><p>' + esc(par.name) + ' was born at ' + esc(pp.modern_name) +
             (par.birth.year ? ' (' + par.birth.year + ')' : '') + '. ' + (par.sex === 'Female' ? 'Her' : 'His') + ' child ' + esc(c.name) + ' was born at ' +
             esc(cp.modern_name) + (c.birth.year ? ' (' + c.birth.year + ')' : '') + '.</p><p><button type="button" class="linkbtn" data-person="' + esc(c.id) + '">Open ' + esc(c.name) + '</button></p>';
-          L.polyline(curve([pp.lat, pp.lon], [cp.lat, cp.lon]), { renderer: renderer, color: color(c.generation), weight: 2.2, opacity: state.focus && !(state.focus[c.id] || state.focus[par.id]) ? 0.12 : 0.75 })
+          L.polyline(curve([pp.lat, pp.lon], [cp.lat, cp.lon]), { renderer: renderer, color: color(c.generation), weight: 2.2, opacity: 0.6 })
             .bindPopup(text).addTo(lineLayer);
           L.circleMarker([cp.lat, cp.lon], { renderer: renderer, radius: 2.5, color: '#14262e', weight: 1, fillColor: '#fff', fillOpacity: 1, interactive: false }).addTo(lineLayer);
         });
@@ -157,10 +190,10 @@
         .map(function (k) { return byCountry[k] + ' in ' + (k === 'United States' ? 'the United States' : k === 'United Kingdom' ? 'the United Kingdom' : k); });
       $('year-summary').textContent = alive ? 'In ' + state.year + ', ' + alive + (alive === 1 ? ' ancestor in this view was alive' : ' ancestors in this view were alive') +
         (parts.length ? ': ' + parts.join(', ') + ' (by present-day borders).' : '.') : 'No one in this view is recorded as alive in ' + state.year + '.';
-      $('mode-hint').textContent = 'Each dot is one person, at the last place the tree records for them up to that year.';
+      $('mode-hint').textContent = 'Each person appears once, at the last place the tree records for them up to that year.';
     } else {
       $('year-summary').textContent = 'Move the slider or press Play to see who was alive, and where, in a given year.';
-      $('mode-hint').textContent = shown + ' dots. Each dot is one person at one place; select it to see what happened there.';
+      $('mode-hint').textContent = Object.keys(seenAt).length + ' people. A ring gathers everyone close together, with the number inside; select it for their names, or zoom in to split it up.';
     }
   }
   function highlight() {
@@ -207,6 +240,7 @@
       '<span class="chip">' + esc(p.sides.map(function (s) { return s === 'paternal' ? "father's side" : "mother's side"; }).join(' and ')) +
       (p.branches.length ? ', ' + esc(p.branches.join(' / ')) + ' line' : '') + '</span></p>';
     h += '<p><a href="' + esc(p.familysearch_url) + '" target="_blank" rel="noopener">Open ' + esc(p.name) + ' on FamilySearch</a> (' + esc(p.id) + '; a free account is needed)</p>';
+    h += '<p><button type="button" class="linkbtn" data-start-follow="' + esc(id) + '">Follow the family from ' + esc(p.name.split(' ')[0]) + '</button></p>';
     if (!p.cataloged) h += '<p class="note">Only this person\'s name and years are known so far, from a child\'s page. Their own FamilySearch page has not been read yet, so they are not on the map.</p>';
     h += '<h3>Facts from the tree</h3><dl>';
     h += '<dt>Born</dt><dd>' + placeLine(p.birth) + '</dd>';
@@ -324,11 +358,20 @@
   /* ---------- views ---------- */
   function setView(v) {
     state.view = v;
-    $('view-map').setAttribute('aria-pressed', String(v === 'map'));
-    $('view-tree').setAttribute('aria-pressed', String(v === 'tree'));
-    $('map').hidden = v !== 'map'; document.querySelector('.timeline').hidden = v !== 'map';
+    if (v !== 'map' && tour) endTour();
+    ['follow', 'map', 'tree'].forEach(function (k) { $('view-' + k).setAttribute('aria-pressed', String(v === k)); });
+    document.body.classList.toggle('following', v === 'follow');
+    $('follow').hidden = v !== 'follow'; $('tour-pick').hidden = v !== 'map';
+    $('map').hidden = v === 'tree'; document.querySelector('.timeline').hidden = v !== 'map';
     $('tree').hidden = v !== 'tree';
-    if (v === 'map') { map.invalidateSize(); render(); } else { stop(); hooks.forEach(function (f) { f(); }); }
+    map.closePopup(); if (v !== 'map') stop();
+    if (v !== 'tree') map.invalidateSize({ animate: false });
+    render();
+    viewHooks.forEach(function (f) { f(v); });
+    if (v === 'map' && !state.fitted) { state.fitted = true; map.fitBounds(allBounds(), { animate: false }); }
+  }
+  function allBounds() {
+    return L.latLngBounds(Object.keys(places).filter(function (k) { return places[k].confidence === 'exact town'; }).map(function (k) { return [places[k].lat, places[k].lon]; })).pad(0.05);
   }
 
   /* ---------- guided tours ---------- */
@@ -340,12 +383,13 @@
     $('mode-all').setAttribute('aria-pressed', String(state.mode === 'all'));
     $('mode-year').setAttribute('aria-pressed', String(state.mode === 'year'));
     var ll = st.places.map(function (k) { return [places[k].lat, places[k].lon]; });
-    if (ll.length === 1) map.setView(ll[0], 8); else if (ll.length) map.fitBounds(L.latLngBounds(ll).pad(0.35), { maxZoom: 9 });
+    var small = window.innerWidth <= 860;
+    if (ll.length) map.fitBounds(L.latLngBounds(ll).pad(0.15), { maxZoom: ll.length === 1 ? 8 : 9, animate: false, paddingTopLeft: [small ? 24 : 470, 30], paddingBottomRight: [30, small ? Math.round(map.getSize().y * 0.45) : 30] });
     render();
     h = '<p class="tour-name">' + esc(t.title) + '</p><h2>' + esc(st.title) + '</h2><p class="tour-count">Step ' + (tour.i + 1) + ' of ' + t.steps.length + (st.year ? ', the map shows ' + st.year : '') + '</p>';
     h += '<p>' + esc(st.text) + '</p>';
     var ev = st.event && eventsById[st.event];
-    if (ev) h += '<p class="tour-bg"><strong>Background: ' + esc(ev.title.charAt(0).toLowerCase() + ev.title.slice(1)) + '.</strong> ' + esc(ev.summary) + ' <span class="src">Source: ' +
+    if (ev) h += '<p class="tour-bg"><strong>Background: ' + esc(ev.title) + '.</strong> ' + esc(ev.summary) + ' <span class="src">Source: ' +
       ev.sources.map(function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.publisher) + '</a>'; }).join('; ') + '</span></p>';
     h += '<p class="tour-people">' + st.people.map(function (id) { return '<button type="button" class="linkbtn" data-person="' + esc(id) + '">' + esc(people[id].name) + '</button>'; }).join(', ') + '</p>';
     h += '<div class="tour-nav"><button type="button" id="tour-prev"' + (tour.i === 0 ? ' disabled' : '') + '>Back</button>' +
@@ -361,16 +405,17 @@
     state.hidden = {}; state.side = 'all'; state.branch = 'all';
     Array.prototype.forEach.call(document.querySelectorAll('#legend button'), function (b) { b.setAttribute('aria-pressed', 'true'); });
     document.querySelector('input[name=side][value=all]').checked = true; $('branch').value = 'all'; listPeople();
-    tour = { t: t, i: 0 }; showStep();
+    tour = { t: t, i: 0 }; state.fitted = true; $('tour-pick').value = id; showStep();
     var nb = $('tour-next'); if (nb) nb.focus({ preventScroll: true });
   }
   function endTour() {
     tour = null; state.focus = null; $('tour').hidden = true; $('tour').innerHTML = ''; $('tour-pick').value = '';
-    render(); $('tour-pick').focus();
+    render(); if (state.view === 'map') $('tour-pick').focus();
   }
 
   function wire() {
     $('view-map').addEventListener('click', function () { setView('map'); });
+    $('view-follow').addEventListener('click', function () { if (tour) endTour(); if (!$('panel').hidden) closePanel(); setView('follow'); });
     $('view-tree').addEventListener('click', function () { if (tour) endTour(); setView('tree'); });
     tours.forEach(function (t) { var o = document.createElement('option'); o.value = t.id; o.textContent = t.title; $('tour-pick').appendChild(o); });
     $('tour-pick').addEventListener('change', function () { if (this.value) startTour(this.value); else if (tour) endTour(); });
@@ -382,6 +427,8 @@
     });
     $('people-search').addEventListener('input', listPeople);
     document.addEventListener('click', function (e) {
+      var z = e.target.closest('[data-zoom]');
+      if (z) { map.closePopup(); map.fitBounds(L.latLngBounds(z.dataset.zoom.split(' ').map(function (k) { return [places[k].lat, places[k].lon]; })).pad(0.3), { maxZoom: Math.max(12, map.getZoom() + 2) }); return; }
       var b = e.target.closest('[data-person]');
       if (b) { showPerson(b.dataset.person, !!e.target.closest('.leaflet-popup')); if (window.innerWidth <= 860) $('controls').classList.remove('open'); }
     });
@@ -412,7 +459,7 @@
   /* ---------- start ---------- */
   function load(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }); }
   $('status').textContent = 'Loading the family data…';
-  map = L.map('map', { preferCanvas: true, worldCopyJump: true, minZoom: 2 }).setView([45, -40], 3);
+  map = L.map('map', { preferCanvas: true, worldCopyJump: true, minZoom: 1 }).setView([45, -40], 3);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
   }).addTo(map);
@@ -430,20 +477,17 @@
     gens = Object.keys(gset).map(Number).sort(function (a, b) { return a - b; });
     $('year').min = Math.min.apply(null, ys); $('year').max = Math.max.apply(null, ys);
     buildLegend(); wire(); listPeople();
-    var ll = [];
-    Object.keys(places).forEach(function (k) { if (places[k].confidence === 'exact town') ll.push([places[k].lat, places[k].lon]); });
-    map.fitBounds(L.latLngBounds(ll).pad(0.05));
-    render();
     $('status').textContent = '';
     var fromHash = function () {
       var m = /person=([A-Z0-9-]+)/.exec(decodeURIComponent(location.hash || ''));
-      if (m && people[m[1]]) showPerson(m[1]);
+      if (m && people[m[1]]) { if (state.view === 'follow') { state.fitted = true; setView('map'); } showPerson(m[1]); }
     };
+    window.familyMap = { state: state, people: people, places: places, gens: gens, showPerson: showPerson, render: render, color: color, genName: genName,
+      personVisible: personVisible, map: map, context: context, events: eventsById, tours: tours, esc: esc, closePanel: closePanel, onView: function (f) { viewHooks.push(f); }, startTour: startTour, setView: setView, onUpdate: function (f) { hooks.push(f); } };
+    setView('follow');
+    document.dispatchEvent(new Event('familymap-ready'));
     window.addEventListener('hashchange', fromHash);
     fromHash();
-    window.familyMap = { state: state, people: people, places: places, gens: gens, showPerson: showPerson, render: render, color: color, genName: genName,
-      personVisible: personVisible, startTour: startTour, setView: setView, onUpdate: function (f) { hooks.push(f); } };
-    document.dispatchEvent(new Event('familymap-ready'));
   }).catch(function (err) {
     $('status').textContent = 'The family data could not be loaded (' + err.message + '). If you opened this file directly from your computer, start a small web server instead: see the README.';
   });

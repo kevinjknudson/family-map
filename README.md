@@ -6,12 +6,13 @@ An interactive map of one family's ancestors: where each generation was born, li
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The map: dots for life events coloured by generation, lines from a parent's birthplace to a child's, a timeline slider with a Play button, filters by side of the family and by great-grandparent surname, and a panel for each person. It also has eight guided tours (one per family line) and a Family tree view: a fan chart of every ancestor that opens the same person panel. |
+| `index.html` | The site. It opens on **Follow a family**: pick a line, start with its oldest known ancestor and move one person at a time, back to a mother or father, on to a son or daughter, or across to a spouse. The map shows only that person's life and the path so far (`js/follow.js`). **Everyone** is the full map: people close together are gathered into numbered rings, with filters, a timeline slider and eight guided tours. **Family tree** is a fan chart of every ancestor (`js/tree.js`). |
 | `gaps.html` | "Gaps and questions": missing facts, conflicts and lines that end, for relatives who want to help. |
 | `data/people.json` | One entry per ancestor, keyed by FamilySearch ID. |
 | `data/places.json` | Every place on the map: name as recorded, modern name, coordinates, how exact the match is, and the country at the time. |
 | `data/context.json` | Historical background, each item with sources, linked to people and to places and years. |
 | `data/tours.json` | The guided tours. Each step has a title, a few sentences, a year, the people to highlight and the places to zoom to. Edit the wording directly in this file. |
+| `data/research.json` | Where to look next when a line ends, by country, each with a source. Shown on a person's card in Follow a family and on the Gaps page. |
 | `data/catalog.md` | A readable summary of the whole tree by generation, ending with the gaps. |
 | `data/gaps.json` | The same gaps as a data file, used by `gaps.html`. |
 | `scripts/` | The small Python scripts and the place list that produce the files in `data/`. |
