@@ -6,13 +6,15 @@ An interactive map of one family's ancestors: where each generation was born, li
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The site. It opens on **Follow a family**: pick a line, start with its oldest known ancestor and move one person at a time, back to a mother or father, on to a son or daughter, or across to a spouse. The map shows only that person's life and the path so far (`js/follow.js`). **Everyone** is the full map: people close together are gathered into numbered rings, with filters, a timeline slider and eight guided tours. **Family tree** is a fan chart of every ancestor (`js/tree.js`). |
+| `index.html` | The site. It opens on a classic **Family tree**, four generations at a time (`js/home.js`): select anyone to read their story, bring their ancestors into view, or see every fact. **Follow a family** tells one life at a time, with a map of just that life (`js/follow.js`). **Everyone map** shows all recorded places, grouped into numbered rings, with filters, a timeline and eight guided tours. A fan chart of the whole tree is linked from the opening page (`js/tree.js`). |
 | `gaps.html` | "Gaps and questions": missing facts, conflicts and lines that end, for relatives who want to help. |
 | `data/people.json` | One entry per ancestor, keyed by FamilySearch ID. |
 | `data/places.json` | Every place on the map: name as recorded, modern name, coordinates, how exact the match is, and the country at the time. |
 | `data/context.json` | Historical background, each item with sources, linked to people and to places and years. |
 | `data/tours.json` | The guided tours. Each step has a title, a few sentences, a year, the people to highlight and the places to zoom to. Edit the wording directly in this file. |
 | `data/research.json` | Where to look next when a line ends, by country, each with a source. Shown on a person's card in Follow a family and on the Gaps page. |
+| `data/findings.json` | What this site's own research found, kept apart from the FamilySearch data: probable ancestors who are added to the tree, possible leads, links that were ruled out, and missing details. Each has a source. |
+| `data/living.json` | Names for the two youngest generations. Empty by default, so the site shows "Kept private". Add someone only with their agreement. |
 | `data/catalog.md` | A readable summary of the whole tree by generation, ending with the gaps. |
 | `data/gaps.json` | The same gaps as a data file, used by `gaps.html`. |
 | `scripts/` | The small Python scripts and the place list that produce the files in `data/`. |

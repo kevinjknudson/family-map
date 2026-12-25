@@ -100,8 +100,8 @@
       if (us) t += sentence((/^before/.test(us[1]) ? 'this was ' : '') + us[1]);
       else if (col) t += sentence('this was then British colonial America');
       else if (then && bp && then !== 'United States' && then !== bp.modern_country && then !== 'Kingdom of ' + bp.modern_country) t += sentence('at the time this was ' + (/^(Kingdom of|Holy Roman|Kingdom|Duchy|Margraviate|United Kingdom|Grand Duchy)/.test(then) ? 'the ' : '') + then.replace(/ \(Holy Roman Empire\)$/, ', part of the Holy Roman Empire').replace(/ \((in union.*)\)$/, ', $1').replace(/^Further Austria.*/, 'Further Austria, a Habsburg territory in the Holy Roman Empire'));
-      if (!bp) t += sentence('the tree does not say where');
-    } else t += 'The tree does not say when or where ' + n + ' was born. ';
+      if (!bp) t += sentence('the place is not recorded');
+    } else t += 'No birth date or place is recorded for ' + n + '. ';
     var dated = [];
     var ms = (p.marriages || []).filter(function (m) { return m.year; });
     ms.slice(0, 2).forEach(function (m) {
@@ -147,6 +147,13 @@
     }
     return '<h3>What was going on</h3>' + one(ls[0]) + (ls.length > 1 ? '<details><summary>' + (ls.length - 1) + ' more from these years</summary>' + ls.slice(1).map(one).join('') + '</details>' : '');
   }
+  var TAG = { added: ['ok', 'Probable'], possible: ['thin', 'Possible'], 'ruled out': ['none', 'Ruled out'], detail: ['ok', 'New detail'] };
+  function found(p) {
+    var l = fm.findings[p.id] || []; if (!l.length) return '';
+    return '<h3>What our research found</h3>' + l.map(function (f) {
+      return '<p><span class="sure ' + TAG[f.status][0] + '">' + TAG[f.status][1] + '</span> <strong>' + esc(f.title) + '.</strong> ' + esc(f.text) + '</p><p class="src">Source: ' + sourcesHtml(f.sources) + '</p>';
+    }).join('');
+  }
   function region(p) {
     var evs = [p.birth, p.christening].concat(p.events || [], [p.death]);
     for (var i = 0; i < evs.length; i++) {
@@ -165,17 +172,19 @@
   function evidence(p) {
     var h = '<h3>How sure is this?</h3><p>', n = p.source_count, tag;
     if (!p.cataloged) return '';
-    if (!n) h += '<span class="sure none">Tree only</span> No record is attached to ' + esc(first(p)) + ' on FamilySearch. Treat everything here as unproven.';
+    if (p.research) h = '';
+    else if (!n) h += '<span class="sure none">Tree only</span> No record is attached to ' + esc(first(p)) + ' on FamilySearch. Treat everything here as unproven.';
     else {
       tag = n < 3 ? ['thin', 'Thin'] : ['ok', 'Has records'];
       h += '<span class="sure ' + tag[0] + '">' + tag[1] + '</span> ' + n + (n === 1 ? ' record is' : ' records are') + ' attached on FamilySearch. This site has not checked them one by one.';
     }
-    h += '</p>';
+    if (!p.research) h += '</p>';
+    h += found(p);
     var g = (gaps[p.id] || []);
     if (g.length) h += '<ul>' + g.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
     var ps = p.parents.length, r = ps < 2 && research.entries[region(p)];
     if (ps < 2) {
-      h += '<h3>Where the trail goes cold</h3><p>The tree names ' + (ps ? 'only one parent' : 'no parents') + ' for ' + esc(first(p)) + '.</p>';
+      h += '<h3>Where the trail goes cold</h3><p>' + (ps ? 'Only one parent is' : 'No parents are') + ' known for ' + esc(first(p)) + '.</p>';
       if (r) h += '<p><strong>Where to look next: ' + esc(r.title) + '.</strong> ' + esc(r.text) + '</p><p class="src">Source: ' + sourcesHtml(r.sources) + '</p>';
     }
     return h;
@@ -274,8 +283,8 @@
   function card(p) {
     p0 = p;
     var ps = parentsOf(p).sort(function (a, b) { return a.sex === 'Female' ? 1 : b.sex === 'Female' ? -1 : 0; }), cs = childrenOf(p), ms = spousesOf(p), h;
-    h = '<div class="f-scroll"><div class="f-top"><button type="button" class="linkbtn" id="f-back">' + (trail.length > 1 ? 'Back to ' + esc(first(P(trail[trail.length - 2]))) : 'Back to the start') + '</button>' +
-      (trail.length > 1 ? '<button type="button" class="linkbtn" id="f-restart">Start again</button>' : '') + '</div>';
+    h = '<div class="f-scroll"><div class="f-top"><button type="button" class="linkbtn" id="f-back">' + (trail.length > 1 ? 'Back to ' + esc(first(P(trail[trail.length - 2]))) : 'Back to the family tree') + '</button>' +
+      (trail.length > 1 ? '<button type="button" class="linkbtn" id="f-restart">Back to the family tree</button>' : '') + '</div>';
     h += '<h2 tabindex="-1" id="f-name">' + esc(p.name) + '</h2><p class="f-life">' + esc(p.lifespan) + '. One of the ' + esc(fm.genName(p.generation)) + '.</p>';
     h += '<p class="f-story">' + esc(story(p)) + '</p>';
     if (!anchor(p) && p.cataloged) h += '<p class="note">The tree gives no place exact enough to map for ' + esc(first(p)) + '.</p>';
@@ -290,7 +299,7 @@
   function start() {
     clearTimeout(settle); fm.map.stop(); if (anim) { cancelAnimationFrame(anim); anim = null; }
     trail = []; dir = null; shown = null; layer.clearLayers(); labels = [];
-    var ls = lines(), pts = [], h = '<div class="f-scroll"><h2 tabindex="-1" id="f-name">Follow one family at a time</h2><p>Pick a family. You start with its oldest known ancestor by that name and move forward one life at a time, or turn back to a mother or father whenever you like.</p><ul class="f-lines">';
+    var ls = lines(), pts = [], h = '<div class="f-scroll"><h2 tabindex="-1" id="f-name">Follow one family through time</h2><p>Pick a family. You start with its oldest known ancestor by that name and move forward one life at a time, or turn back to a mother or father whenever you like.</p><ul class="f-lines">';
     ls.forEach(function (l) {
       var a = anchor(l.top); if (a) { pts.push([a.lat, a.lon]); pin(a, 'main', l.name + ', ' + l.top.birth_year, 5, function () { begin(l.top.id, 'down'); }); }
       h += '<li><button type="button" class="f-line" data-begin="' + esc(l.top.id) + '" data-dir="down"><strong>' + esc(l.name) + '</strong><span>From ' + esc(clean(l.top.name)) + ', ' + esc(origin(l.top)) + '</span></button>' +
@@ -325,7 +334,7 @@
     if (fm.state.view !== 'follow') fm.setView('follow');
     go(id, d);
   }
-  function restart() { setHash(null); start(); var n = document.getElementById('f-name'); if (n) n.focus({ preventScroll: true }); }
+  function restart() { trail = []; shown = null; setHash(null); fm.setView('home'); document.getElementById('view-home').focus({ preventScroll: true }); }
   function fromUrl() {
     var m = /^#follow=([A-Z0-9-]+)$/.exec(location.hash);
     if (m && P(m[1])) {
@@ -336,11 +345,11 @@
       else if (q && [].concat(parentsOf(q), childrenOf(q), spousesOf(q)).indexOf(P(m[1])) >= 0) trail.push(m[1]);
       else { trail = [m[1]]; shown = null; }
       show(m[1], true);
-    } else if (!location.hash && shown && fm.state.view === 'follow') start();
+    } else if (shown) { trail = []; shown = null; }
   }
 
   function init() {
-    fm = window.familyMap; box = document.getElementById('follow'); layer = L.layerGroup();
+    fm = window.familyMap; window.familyLines = lines; window.followFrom = begin; box = document.getElementById('follow'); layer = L.layerGroup();
     ['mousedown', 'touchstart', 'wheel'].forEach(function (n) { fm.map.getContainer().addEventListener(n, function () { clearTimeout(settle); }, { passive: true }); });
     fm.map.on('zoomend moveend', function () { if (fm.state.view === 'follow') tidy(); });
     box.addEventListener('click', function (e) {
@@ -369,8 +378,8 @@
       if (d[0]) research = d[0];
       if (d[1]) ['conflicts', 'notes', 'places', 'missing'].forEach(function (k) { (d[1].gaps[k] || []).forEach(function (x) { (gaps[x.id] = gaps[x.id] || []).push(x.text); }); });
       if (/^#person=/.test(location.hash)) return;
-      if (fm.state.view === 'follow') fm.setView('follow');
-      fromUrl();
+      if (shown) show(shown);
+      if (/^#follow=/.test(location.hash)) fromUrl();
     });
   }
   if (window.familyMap) init(); else document.addEventListener('familymap-ready', init);

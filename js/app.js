@@ -10,7 +10,7 @@
     });
   };
   var people, places, context, eventsById = {}, gens = [], map, layer, lineLayer, hiLayer, renderer;
-  var state = { mode: 'all', year: 1850, hidden: {}, side: 'all', branch: 'all', lines: false, approx: true, country: false, selected: null, focus: null, view: 'follow' };
+  var state = { mode: 'all', year: 1850, hidden: {}, side: 'all', branch: 'all', lines: false, approx: true, country: false, selected: null, focus: null, view: 'home' };
   var lastFocus = null, timer = null, tours = [], tour = null, hooks = [], viewHooks = [];
 
   function genName(g) { var n = g - 3; return GEN_NAMES[g] || n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' great-grandparents'; }
@@ -126,7 +126,7 @@
   }
   function render() {
     layer.clearLayers(); lineLayer.clearLayers();
-    if (state.view === 'follow') { hiLayer.clearLayers(); hooks.forEach(function (f) { f(); }); return; }
+    if (state.view === 'follow' || state.view === 'home') { hiLayer.clearLayers(); hooks.forEach(function (f) { f(); }); return; }
     var items = [], seenAt = {}, alive = 0, byCountry = {};
     Object.keys(people).forEach(function (id) {
       var p = people[id];
@@ -239,10 +239,11 @@
     h += '<p><span class="chip">' + swatch(p.generation) + 'Generation ' + p.generation + ', ' + esc(genName(p.generation)) + '</span>' +
       '<span class="chip">' + esc(p.sides.map(function (s) { return s === 'paternal' ? "father's side" : "mother's side"; }).join(' and ')) +
       (p.branches.length ? ', ' + esc(p.branches.join(' / ')) + ' line' : '') + '</span></p>';
-    h += '<p><a href="' + esc(p.familysearch_url) + '" target="_blank" rel="noopener">Open ' + esc(p.name) + ' on FamilySearch</a> (' + esc(p.id) + '; a free account is needed)</p>';
+    if (p.research) h += '<p class="note">Added by this site\'s own research. This person is not in the FamilySearch tree, and the link is probable, not proven.</p>';
+    else h += '<p><a href="' + esc(p.familysearch_url) + '" target="_blank" rel="noopener">Open ' + esc(p.name) + ' on FamilySearch</a> (' + esc(p.id) + '; a free account is needed)</p>';
     h += '<p><button type="button" class="linkbtn" data-start-follow="' + esc(id) + '">Follow the family from ' + esc(p.name.split(' ')[0]) + '</button></p>';
     if (!p.cataloged) h += '<p class="note">Only this person\'s name and years are known so far, from a child\'s page. Their own FamilySearch page has not been read yet, so they are not on the map.</p>';
-    h += '<h3>Facts from the tree</h3><dl>';
+    h += '<h3>' + (p.research ? 'What was found' : 'Facts from the tree') + '</h3><dl>';
     h += '<dt>Born</dt><dd>' + placeLine(p.birth) + '</dd>';
     if (p.christening) h += '<dt>Christened</dt><dd>' + placeLine(p.christening) + '</dd>';
     (p.marriages || []).forEach(function (m) {
@@ -278,8 +279,10 @@
         '<p>' + esc(ev.summary) + '</p><p><span class="tag">' + tag + '.</span> ' + esc(l.note) + '</p><p class="src">Source' + (ev.sources.length > 1 ? 's' : '') + ': ' +
         ev.sources.map(function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>, ' + esc(s.publisher); }).join('; ') + '</p></div>';
     });
-    h += '<h3>Sources on FamilySearch</h3>';
-    if (p.source_count == null) h += '<p>Not counted yet.</p>';
+    (findings[id] || []).forEach(function (f) { h += '<h3>' + esc(f.title) + '</h3><p>' + esc(f.text) + '</p><p class="then">Source: ' + f.sources.map(function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>, ' + esc(s.publisher); }).join('; ') + '</p>'; });
+    if (!p.research) h += '<h3>Sources on FamilySearch</h3>';
+    if (p.research) h += '';
+    else if (p.source_count == null) h += '<p>Not counted yet.</p>';
     else if (p.source_count === 0) h += '<p>No sources are attached to this person. Everything above is unverified.</p>';
     else {
       h += '<p>' + p.source_count + ' source' + (p.source_count === 1 ? '' : 's') + ' attached' + (p.record_types.length ? ': ' + esc(p.record_types.join(', ').toLowerCase()) : '') + '.</p>';
@@ -359,13 +362,14 @@
   function setView(v) {
     state.view = v;
     if (v !== 'map' && tour) endTour();
-    ['follow', 'map', 'tree'].forEach(function (k) { $('view-' + k).setAttribute('aria-pressed', String(v === k)); });
-    document.body.classList.toggle('following', v === 'follow');
+    ['home', 'follow', 'map'].forEach(function (k) { $('view-' + k).setAttribute('aria-pressed', String(v === k || (k === 'home' && v === 'tree'))); });
+    document.body.classList.toggle('following', v === 'follow'); document.body.classList.toggle('homing', v === 'home');
+    $('home').hidden = v !== 'home';
     $('follow').hidden = v !== 'follow'; $('tour-pick').hidden = v !== 'map';
-    $('map').hidden = v === 'tree'; document.querySelector('.timeline').hidden = v !== 'map';
+    $('map').hidden = v === 'tree' || v === 'home'; document.querySelector('.timeline').hidden = v !== 'map';
     $('tree').hidden = v !== 'tree';
     map.closePopup(); if (v !== 'map') stop();
-    if (v !== 'tree') map.invalidateSize({ animate: false });
+    if (v === 'map' || v === 'follow') map.invalidateSize({ animate: false });
     render();
     viewHooks.forEach(function (f) { f(v); });
     if (v === 'map' && !state.fitted) { state.fitted = true; map.fitBounds(allBounds(), { animate: false }); }
@@ -416,7 +420,7 @@
   function wire() {
     $('view-map').addEventListener('click', function () { setView('map'); });
     $('view-follow').addEventListener('click', function () { if (tour) endTour(); if (!$('panel').hidden) closePanel(); setView('follow'); });
-    $('view-tree').addEventListener('click', function () { if (tour) endTour(); setView('tree'); });
+    $('view-home').addEventListener('click', function () { if (tour) endTour(); if (!$('panel').hidden) closePanel(); setView('home'); });
     tours.forEach(function (t) { var o = document.createElement('option'); o.value = t.id; o.textContent = t.title; $('tour-pick').appendChild(o); });
     $('tour-pick').addEventListener('change', function () { if (this.value) startTour(this.value); else if (tour) endTour(); });
     $('tour').addEventListener('click', function (e) {
@@ -456,6 +460,14 @@
     map.on('zoomend', function () { if (state.view === 'map') render(); });
   }
 
+  /* Ancestors found by this site's own research live in data/findings.json and join the tree here, marked as research. */
+  var findings = {};
+  function mergeFindings(f) {
+    findings = f.findings || {};
+    Object.assign(places, f.places || {}); Object.assign(people, f.people || {});
+    Object.keys(f.parents || {}).forEach(function (id) { if (people[id]) people[id].parents = f.parents[id]; });
+  }
+
   /* ---------- start ---------- */
   function load(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }); }
   $('status').textContent = 'Loading the family data…';
@@ -465,8 +477,8 @@
   }).addTo(map);
   renderer = L.canvas({ padding: 0.3, tolerance: 4 });
   lineLayer = L.layerGroup().addTo(map); layer = L.layerGroup().addTo(map); hiLayer = L.layerGroup().addTo(map);
-  Promise.all([load('data/people.json'), load('data/places.json'), load('data/context.json'), load('data/tours.json').catch(function () { return { tours: [] }; })]).then(function (d) {
-    people = d[0]; places = d[1]; context = d[2]; tours = d[3].tours || [];
+  Promise.all([load('data/people.json'), load('data/places.json'), load('data/context.json'), load('data/tours.json').catch(function () { return { tours: [] }; }), load('data/findings.json').catch(function () { return {}; })]).then(function (d) {
+    people = d[0]; places = d[1]; context = d[2]; tours = d[3].tours || []; mergeFindings(d[4]);
     context.events.forEach(function (e) { eventsById[e.id] = e; });
     var gset = {}, ys = [];
     Object.keys(people).forEach(function (id) {
@@ -480,11 +492,11 @@
     $('status').textContent = '';
     var fromHash = function () {
       var m = /person=([A-Z0-9-]+)/.exec(decodeURIComponent(location.hash || ''));
-      if (m && people[m[1]]) { if (state.view === 'follow') { state.fitted = true; setView('map'); } showPerson(m[1]); }
+      if (m && people[m[1]]) { if (state.view !== 'map') { state.fitted = true; setView('map'); } showPerson(m[1]); }
     };
     window.familyMap = { state: state, people: people, places: places, gens: gens, showPerson: showPerson, render: render, color: color, genName: genName,
-      personVisible: personVisible, map: map, context: context, events: eventsById, tours: tours, esc: esc, closePanel: closePanel, onView: function (f) { viewHooks.push(f); }, startTour: startTour, setView: setView, onUpdate: function (f) { hooks.push(f); } };
-    setView('follow');
+      personVisible: personVisible, map: map, context: context, events: eventsById, findings: findings, tours: tours, esc: esc, closePanel: closePanel, onView: function (f) { viewHooks.push(f); }, startTour: startTour, setView: setView, onUpdate: function (f) { hooks.push(f); } };
+    setView('home');
     document.dispatchEvent(new Event('familymap-ready'));
     window.addEventListener('hashchange', fromHash);
     fromHash();

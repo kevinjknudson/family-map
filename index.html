@@ -9,14 +9,14 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%276%27 fill=%27%231fa187%27 stroke=%27%2314262e%27 stroke-width=%272%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="app following">
+<body class="app homing">
 <a class="skip" href="#people-search">Skip to the list of people</a>
 
 <header class="top">
   <h1>Family map</h1>
   <p class="tagline">Where each generation was born, lived and died</p>
   <nav aria-label="Pages">
-    <a href="index.html" aria-current="page">Map</a>
+    <a href="index.html" aria-current="page">Home</a>
     <a href="gaps.html">Gaps<span class="wide"> and questions</span></a>
     <a href="#about" id="about-link">About the data</a>
   </nav>
@@ -77,16 +77,17 @@
   <div class="mapwrap">
     <div class="viewbar">
       <div class="segmented" role="group" aria-label="View">
-        <button type="button" id="view-follow" aria-pressed="true">Follow a family</button>
-        <button type="button" id="view-map" aria-pressed="false">Everyone</button>
-        <button type="button" id="view-tree" aria-pressed="false">Family tree</button>
+        <button type="button" id="view-home" aria-pressed="true">Family tree</button>
+        <button type="button" id="view-follow" aria-pressed="false">Follow a family</button>
+        <button type="button" id="view-map" aria-pressed="false">Everyone map</button>
       </div>
       <label for="tour-pick" class="visually-hidden">Guided tours</label>
       <select id="tour-pick" hidden><option value="">Take a guided tour…</option></select>
     </div>
-    <div id="map" role="application" aria-label="Map of family events. Use the list of people to reach the same information by keyboard."></div>
+    <section id="home" class="home" aria-label="Family tree"><p class="h-side">Loading…</p></section>
+    <div id="map" hidden role="application" aria-label="Map of family events. Use the list of people to reach the same information by keyboard."></div>
 
-    <section id="follow" class="follow" aria-label="Follow a family"><p class="f-scroll">Loading…</p></section>
+    <section id="follow" class="follow" hidden aria-label="Follow a family"><p class="f-scroll">Loading…</p></section>
 
     <div id="tree" class="tree" hidden>
       <div class="treebar">
@@ -121,6 +122,7 @@
 <dialog id="about" aria-labelledby="about-title">
   <h2 id="about-title">About the data</h2>
   <p>Everything here comes from the FamilySearch Family Tree, a shared tree that anyone can edit. Dates and places are shown as that tree records them, mistakes included. The <a href="gaps.html">Gaps<span class="wide"> and questions</span></a> page lists what is missing or doubtful.</p>
+  <p>A few ancestors and notes come from this site's own research instead. They are marked, and each gives its source.</p>
   <p>Places were located with OpenStreetMap. Each one is marked as an exact town, a county or region, or a country only. Old country names (for example "Kingdom of Württemberg") are worked out from the date of each event.</p>
   <p>The history notes are general background with a source for each. A note such as "this may explain" is a suggestion, not a finding. Nothing here says an ancestor took part in an event unless the tree records it.</p>
   <p>Living people, and anyone born in the last 100 years with no recorded death date, are left out.</p>
@@ -130,6 +132,7 @@
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="js/app.js"></script>
 <script src="js/follow.js"></script>
+<script src="js/home.js"></script>
 <script src="js/tree.js"></script>
 </body>
 </html>

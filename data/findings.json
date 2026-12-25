@@ -1,0 +1,702 @@
+{
+ "note": "Findings from this site's own research. These are not in the FamilySearch tree and stay in this separate file. Status: added (probable, shown in the tree), possible (a lead, not added), ruled out, detail (a missing fact found).",
+ "checked": "2026-12-24",
+ "places": {
+  "durham-ct": {
+   "id": "durham-ct",
+   "modern_name": "Durham, Connecticut, USA",
+   "lat": 41.4818,
+   "lon": -72.6812,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "litchfield-ct": {
+   "id": "litchfield-ct",
+   "modern_name": "Litchfield, Connecticut, USA",
+   "lat": 41.7473,
+   "lon": -73.1887,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  },
+  "groton-ny": {
+   "id": "groton-ny",
+   "modern_name": "Groton, Tompkins County, New York, USA",
+   "lat": 42.5879,
+   "lon": -76.3672,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
+  }
+ },
+ "people": {
+  "R-GUTHRIE-EPHRAIM": {
+   "id": "R-GUTHRIE-EPHRAIM",
+   "name": "Ephraim Guthrie",
+   "sex": "Male",
+   "generation": 9,
+   "lifespan": "1737–1809",
+   "birth_year": 1737,
+   "death_year": 1809,
+   "cataloged": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "MMMMMMMF"
+   ],
+   "sides": [
+    "maternal"
+   ],
+   "branches": [
+    "Journey"
+   ],
+   "birth": {
+    "date": "1 March 1737",
+    "estimated": false,
+    "year": 1737,
+    "place": {
+     "recorded": "Durham, Connecticut",
+     "place_id": "durham-ct",
+     "country_then": "British colonial America (Connecticut)"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "1809",
+    "estimated": false,
+    "year": 1809,
+    "place": {
+     "recorded": "Aurora, Cayuga County, New York",
+     "place_id": "aurora-ny",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "R-STONE-THANKFUL",
+     "spouse_name": "Thankful Stone",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [
+    "R-GUTHRIE-JOHN",
+    "R-COE-ABIGAIL"
+   ],
+   "children_in_line": [
+    "KN4M-1GC"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "The birth year is 1737 in one copy of the record and 1737/8 in another. No record of the marriage, death or burial has been found.",
+   "life_sketch": null,
+   "research": true,
+   "other_parent_sets": null
+  },
+  "R-STONE-THANKFUL": {
+   "id": "R-STONE-THANKFUL",
+   "name": "Thankful Stone",
+   "sex": "Female",
+   "generation": 9,
+   "lifespan": "1745–1819",
+   "birth_year": 1745,
+   "death_year": 1819,
+   "cataloged": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "MMMMMMMM"
+   ],
+   "sides": [
+    "maternal"
+   ],
+   "branches": [
+    "Journey"
+   ],
+   "birth": {
+    "date": "21 September 1745",
+    "estimated": false,
+    "year": 1745,
+    "place": {
+     "recorded": "Litchfield, Connecticut",
+     "place_id": "litchfield-ct",
+     "country_then": "British colonial America (Connecticut)"
+    }
+   },
+   "christening": null,
+   "death": {
+    "date": "8 March 1819",
+    "estimated": false,
+    "year": 1819,
+    "place": {
+     "recorded": "Groton, New York",
+     "place_id": "groton-ny",
+     "country_then": "United States"
+    }
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "R-GUTHRIE-EPHRAIM",
+     "spouse_name": "Ephraim Guthrie",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [
+    "R-STONE-JOSIAH",
+    "R-HANNAH-STONE"
+   ],
+   "children_in_line": [
+    "KN4M-1GC"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "research": true,
+   "other_parent_sets": null
+  },
+  "R-GUTHRIE-JOHN": {
+   "id": "R-GUTHRIE-JOHN",
+   "name": "John Guthrie",
+   "sex": "Male",
+   "generation": 10,
+   "lifespan": "1700–1756",
+   "birth_year": 1700,
+   "death_year": 1756,
+   "cataloged": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "MMMMMMMFF"
+   ],
+   "sides": [
+    "maternal"
+   ],
+   "branches": [
+    "Journey"
+   ],
+   "birth": {
+    "date": "1700",
+    "estimated": false,
+    "year": 1700,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "1756",
+    "estimated": false,
+    "year": 1756,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "R-COE-ABIGAIL",
+     "spouse_name": "Abigail Coe",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "R-GUTHRIE-EPHRAIM"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "His will of 29 June 1756 names Ephraim as a son.",
+   "life_sketch": null,
+   "research": true,
+   "other_parent_sets": null
+  },
+  "R-COE-ABIGAIL": {
+   "id": "R-COE-ABIGAIL",
+   "name": "Abigail Coe",
+   "sex": "Female",
+   "generation": 10,
+   "lifespan": "1702–1747",
+   "birth_year": 1702,
+   "death_year": 1747,
+   "cataloged": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "MMMMMMMFM"
+   ],
+   "sides": [
+    "maternal"
+   ],
+   "branches": [
+    "Journey"
+   ],
+   "birth": {
+    "date": "1702",
+    "estimated": false,
+    "year": 1702,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": "1747",
+    "estimated": false,
+    "year": 1747,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "R-GUTHRIE-JOHN",
+     "spouse_name": "John Guthrie",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "R-GUTHRIE-EPHRAIM"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "research": true,
+   "other_parent_sets": null
+  },
+  "R-STONE-JOSIAH": {
+   "id": "R-STONE-JOSIAH",
+   "name": "Josiah Stone Jr.",
+   "sex": "Male",
+   "generation": 10,
+   "lifespan": "?–?",
+   "birth_year": null,
+   "death_year": null,
+   "cataloged": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "MMMMMMMMF"
+   ],
+   "sides": [
+    "maternal"
+   ],
+   "branches": [
+    "Journey"
+   ],
+   "birth": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "R-HANNAH-STONE",
+     "spouse_name": "Hannah",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "R-STONE-THANKFUL"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": null,
+   "life_sketch": null,
+   "research": true,
+   "other_parent_sets": null
+  },
+  "R-HANNAH-STONE": {
+   "id": "R-HANNAH-STONE",
+   "name": "Hannah",
+   "sex": "Female",
+   "generation": 10,
+   "lifespan": "?–?",
+   "birth_year": null,
+   "death_year": null,
+   "cataloged": true,
+   "familysearch_url": null,
+   "other_names": [],
+   "paths": [
+    "MMMMMMMMM"
+   ],
+   "sides": [
+    "maternal"
+   ],
+   "branches": [
+    "Journey"
+   ],
+   "birth": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "christening": null,
+   "death": {
+    "date": null,
+    "estimated": false,
+    "year": null,
+    "place": null
+   },
+   "burial": null,
+   "marriages": [
+    {
+     "spouse_id": "R-STONE-JOSIAH",
+     "spouse_name": "Josiah Stone Jr.",
+     "spouse_lifespan": null,
+     "in_direct_line": true
+    }
+   ],
+   "events": [],
+   "facts": [],
+   "parents": [],
+   "children_in_line": [
+    "R-STONE-THANKFUL"
+   ],
+   "source_count": null,
+   "record_types": [],
+   "source_collections": {},
+   "notes": "Later family tradition gives her surname as Burroughs. No record is cited for it.",
+   "life_sketch": null,
+   "research": true,
+   "other_parent_sets": null
+  }
+ },
+ "parents": {
+  "KN4M-1GC": [
+   "R-GUTHRIE-EPHRAIM",
+   "R-STONE-THANKFUL"
+  ]
+ },
+ "findings": {
+  "KN4M-1GC": [
+   {
+    "status": "added",
+    "title": "Parents found: Ephraim Guthrie and Thankful Stone",
+    "text": "A family research site lists Laura among this couple's children. Four details match the tree independently: her birth on 8 July 1784, her marriage to James Newbury on 14 January 1810, their home in Ellery, New York, and a daughter Phoebe who married John Kennedy. The site cites no original record for Laura herself, so treat this as probable, not proven. It also gives her birthplace as Kent, Connecticut, and her death as 26 August 1860 in Ellery.",
+    "sources": [
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Guthrie Genealogy (family research site)",
+      "url": "https://guthriegenealogy.blog/2a-f-ephraim-guthrie/"
+     },
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Ancestry (public family tree)",
+      "url": "https://www.ancestry.com/genealogy/records/ephraim-guthrie-24-123jcz"
+     }
+    ]
+   }
+  ],
+  "R-GUTHRIE-EPHRAIM": [
+   {
+    "status": "added",
+    "title": "Added by this site's own research",
+    "text": "This person is not part of the FamilySearch tree this site is built from. His father's will names him, and his daughter Laura's link to him rests on matching dates and places. He enlisted from Connecticut in April 1758, during the French and Indian War.",
+    "sources": [
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Guthrie Genealogy (family research site)",
+      "url": "https://guthriegenealogy.blog/2a-f-ephraim-guthrie/"
+     }
+    ]
+   }
+  ],
+  "R-STONE-THANKFUL": [
+   {
+    "status": "added",
+    "title": "Added by this site's own research",
+    "text": "This person is not part of the FamilySearch tree this site is built from. Her birth is in the town records index for Litchfield. She is buried in Cobb Street Cemetery, Groton, New York.",
+    "sources": [
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Guthrie Genealogy (family research site)",
+      "url": "https://guthriegenealogy.blog/2a-f-ephraim-guthrie/"
+     }
+    ]
+   }
+  ],
+  "R-GUTHRIE-JOHN": [
+   {
+    "status": "added",
+    "title": "Added by this site's own research",
+    "text": "This person is not part of the FamilySearch tree this site is built from. His years come from an online family tree; his will survives and names his son Ephraim.",
+    "sources": [
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Guthrie Genealogy (family research site)",
+      "url": "https://guthriegenealogy.blog/2a-f-ephraim-guthrie/"
+     },
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Ancestry (public family tree)",
+      "url": "https://www.ancestry.com/genealogy/records/ephraim-guthrie-24-123jcz"
+     }
+    ]
+   }
+  ],
+  "R-COE-ABIGAIL": [
+   {
+    "status": "added",
+    "title": "Added by this site's own research",
+    "text": "This person is not part of the FamilySearch tree this site is built from. Her years come from an online family tree and have not been checked.",
+    "sources": [
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Guthrie Genealogy (family research site)",
+      "url": "https://guthriegenealogy.blog/2a-f-ephraim-guthrie/"
+     },
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Ancestry (public family tree)",
+      "url": "https://www.ancestry.com/genealogy/records/ephraim-guthrie-24-123jcz"
+     }
+    ]
+   }
+  ],
+  "R-STONE-JOSIAH": [
+   {
+    "status": "added",
+    "title": "Added by this site's own research",
+    "text": "This person is not part of the FamilySearch tree this site is built from. Named as a parent in the birth index entry for Thankful Stone.",
+    "sources": [
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Guthrie Genealogy (family research site)",
+      "url": "https://guthriegenealogy.blog/2a-f-ephraim-guthrie/"
+     }
+    ]
+   }
+  ],
+  "R-HANNAH-STONE": [
+   {
+    "status": "added",
+    "title": "Added by this site's own research",
+    "text": "This person is not part of the FamilySearch tree this site is built from. Named as a parent in the birth index entry for Thankful Stone.",
+    "sources": [
+     {
+      "title": "Ephraim Guthrie",
+      "publisher": "Guthrie Genealogy (family research site)",
+      "url": "https://guthriegenealogy.blog/2a-f-ephraim-guthrie/"
+     }
+    ]
+   }
+  ],
+  "MCRC-LJP": [
+   {
+    "status": "possible",
+    "title": "Possible parents: James Clements and Sarah Ricker",
+    "text": "An online tree gives these parents to a Jesse Clements who died on the same day and in the same place, 2 March 1854 in Heath, Michigan. It puts his birth in New Hampshire about 1786, where this tree says Massachusetts in 1787. No record is cited, so they have not been added.",
+    "sources": [
+     {
+      "title": "Jesse Clements records",
+      "publisher": "Ancestry (public family trees)",
+      "url": "https://www.ancestry.com/genealogy/records/results?firstName=jesse&lastName=clements"
+     }
+    ]
+   }
+  ],
+  "9WQS-K2Y": [
+   {
+    "status": "possible",
+    "title": "Possible father: Hugh Gordon of Washington County, Kentucky",
+    "text": "A Barlow family site lists an Elizabeth among the children of a Hugh Gordon. But a Gordon DNA project describes an Elizabeth Gordon who married a Barlow, was born in 1792 in Virginia and died in Illinois. That does not fit this Elizabeth, born in 1796 and later in Iowa. There may have been two women with the same name.",
+    "sources": [
+     {
+      "title": "Barlow Descendants and Allied Families",
+      "publisher": "RootsWeb",
+      "url": "http://homepages.rootsweb.com/~vlbar/pafg05.htm"
+     },
+     {
+      "title": "Kit 311324",
+      "publisher": "The Gordon DNA Project",
+      "url": "http://www.thegordondnaproject.com/311324.html"
+     }
+    ]
+   }
+  ],
+  "LLMV-523": [
+   {
+    "status": "possible",
+    "title": "Possible parents: John and Elizabeth Vanderver",
+    "text": "One online tree names them, without a record. The surname is written many ways (Vandiver, Vandever, Vandover), so a search should try them all.",
+    "sources": [
+     {
+      "title": "Thomas Vandover",
+      "publisher": "Geni",
+      "url": "https://www.geni.com/people/Thomas-Vandover/6000000010069521886"
+     }
+    ]
+   }
+  ],
+  "LXSG-J1S": [
+   {
+    "status": "possible",
+    "title": "Her surname may have been Pollard",
+    "text": "Two other trees call her Nancy Clayton Pollard, which would make Clayton a middle name. It was also her son Seward's middle name. Neither gives a record.",
+    "sources": [
+     {
+      "title": "Thomas Sumner",
+      "publisher": "WikiTree",
+      "url": "https://www.wikitree.com/wiki/Sumner-2250"
+     },
+     {
+      "title": "Seward Clayton Sumner",
+      "publisher": "Geni",
+      "url": "https://www.geni.com/people/Seward-Sumner/6000000020267396282"
+     }
+    ]
+   }
+  ],
+  "9K6G-FZS": [
+   {
+    "status": "possible",
+    "title": "An older William Crawford in the same townland",
+    "text": "The surviving 1851 census pages for Carncastle list a William Crawford, farmer, aged 78, at Lisnahay South. The place and age would suit a father or uncle, but Crawford was a common name there and nothing yet ties the two together.",
+    "sources": [
+     {
+      "title": "1851 census fragments, Carncastle",
+      "publisher": "Ancestor Search",
+      "url": "http://www.searchforancestors.com/locality/ireland/census1851/carncastle.html"
+     }
+    ]
+   }
+  ],
+  "LX7R-3L6": [
+   {
+    "status": "ruled out",
+    "title": "Do not use: Ard Warner and Elizabeth Porter",
+    "text": "Many online trees give Asahel these parents. They married in January 1764 and had a daughter that September, so a son born that May does not fit. Their own son Asahel was baptized in 1783.",
+    "sources": [
+     {
+      "title": "Descendants of Michael Taintor",
+      "publisher": "WikiTree",
+      "url": "https://www.wikitree.com/genealogy/Taintor-Descendants-5"
+     },
+     {
+      "title": "Asahel Warner",
+      "publisher": "WikiTree",
+      "url": "https://www.wikitree.com/wiki/Warner-116"
+     }
+    ]
+   }
+  ],
+  "KZ45-LRH": [
+   {
+    "status": "ruled out",
+    "title": "Probably not a daughter of James Ashley",
+    "text": "A James Ashley from Massachusetts also died in Greenfield, Ohio, which makes him tempting. He married in 1767, six years after Anna was born in New Jersey.",
+    "sources": [
+     {
+      "title": "James Ashley",
+      "publisher": "WikiTree",
+      "url": "https://www.wikitree.com/wiki/Ashley-2237"
+     }
+    ]
+   }
+  ],
+  "9FW7-KBS": [
+   {
+    "status": "detail",
+    "title": "Death and burial found",
+    "text": "Sarah died on 22 June 1866 and is buried in Mallory Cemetery, Allegan, Michigan. The tree has no death date for her. Her parents are still unknown.",
+    "sources": [
+     {
+      "title": "Sarah Turrell Belden",
+      "publisher": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/29902385"
+     }
+    ]
+   }
+  ],
+  "L526-44F": [
+   {
+    "status": "detail",
+    "title": "Place of death found",
+    "text": "A grave index gives his place of death as Bellevue, Iowa. The tree has only the date. His parents are still unknown.",
+    "sources": [
+     {
+      "title": "John Brady, death records",
+      "publisher": "Ancestry (Find a Grave index)",
+      "url": "https://www.ancestry.com/search/categories/bmd_death/?name=John_Brady&death=1882"
+     }
+    ]
+   }
+  ],
+  "GPS9-MKT": [
+   {
+    "status": "detail",
+    "title": "Stops on the way to Omaha",
+    "text": "Online trees place the birth of a daughter Mary in Louisiana in 1898 and a daughter Josephine in Topeka, Kansas, in 1905. If they are right, the family moved north in stages. Those towns' church and marriage records may name the parents of Leoluca and Antonina.",
+    "sources": [
+     {
+      "title": "Mary Baglio record",
+      "publisher": "Ancestry (public family trees)",
+      "url": "https://www.ancestry.com/genealogy/records/results?firstName=mario&lastName=paguio"
+     },
+     {
+      "title": "Josephine Baglio record",
+      "publisher": "Ancestry (public family trees)",
+      "url": "https://www.ancestry.com/genealogy/records/results?firstName=joesphine&lastName=paglia"
+     }
+    ]
+   }
+  ],
+  "GPSM-KCZ": [
+   {
+    "status": "detail",
+    "title": "Stops on the way to Omaha",
+    "text": "Online trees place the birth of a daughter Mary in Louisiana in 1898 and a daughter Josephine in Topeka, Kansas, in 1905. If they are right, the family moved north in stages. Those towns' church and marriage records may name the parents of Leoluca and Antonina.",
+    "sources": [
+     {
+      "title": "Mary Baglio record",
+      "publisher": "Ancestry (public family trees)",
+      "url": "https://www.ancestry.com/genealogy/records/results?firstName=mario&lastName=paguio"
+     },
+     {
+      "title": "Josephine Baglio record",
+      "publisher": "Ancestry (public family trees)",
+      "url": "https://www.ancestry.com/genealogy/records/results?firstName=joesphine&lastName=paglia"
+     }
+    ]
+   }
+  ]
+ }
+}
