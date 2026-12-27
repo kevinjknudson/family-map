@@ -92,7 +92,7 @@
   function sentence(s) { s = s.replace(/\s+/g, ' ').replace(/ ,/g, ',').trim(); return s.charAt(0).toUpperCase() + s.slice(1) + '. '; }
   function story(p) {
     if (p.living) {
-      var sp0 = spousesOf(p)[0], kid0 = childrenOf(p)[0], pl0 = anchor(p), w = [];
+      var sp0 = spousesOf(p)[0], kid0 = childrenOf(p)[0], pl0 = (p.events || []).filter(function (e) { return e.type === 'Residence'; }).map(placeOf).filter(Boolean).pop() || home(p), w = [];
       if (pl0) w.push('lives in ' + where(pl0));
       if (sp0) w.push('is married to ' + clean(sp0.name));
       if (kid0) w.push('is ' + pro(p, 'the mother', 'the father', 'a parent') + ' of ' + first(kid0));
@@ -137,7 +137,7 @@
     if (p.death_year || dp) {
       var a = p.death_year && p.birth_year ? p.death_year - p.birth_year : 0;
       t += sentence(he + ' died ' + when(p.death, p.death_year) + (dp ? ' in ' + where(dp) : '') + (a > 0 ? ', aged about ' + a : ''));
-    } else if (!p.living) t += 'No death is recorded. ';
+    } else if (!p.living) t += 'No death date has been found. ';
     var c = childrenOf(p)[0], h = home(p), ch = c && home(c);
     if (c && h && ch && h.id !== ch.id && !broad(h) && !broad(ch) && miles(h, ch) >= 25)
       t += sentence(his + ' ' + kinWord(c, 'child') + ' ' + first(c) + ' was born ' + (c.birth_year ? 'in ' + c.birth_year + ' ' : '') + 'in ' + where(ch) + ', about ' + far(miles(h, ch)) + ' miles from ' + n + '\'s own birthplace');

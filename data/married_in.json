@@ -125,6 +125,18 @@
    "countries_at_time": [],
    "source": "entered by hand",
    "note": null
+  },
+  "brooklyn": {
+   "id": "brooklyn",
+   "modern_name": "Brooklyn, New York City, New York, USA",
+   "lat": 40.6782,
+   "lon": -73.9442,
+   "confidence": "exact town",
+   "modern_country": "United States",
+   "recorded_names": [],
+   "countries_at_time": [],
+   "source": "entered by hand",
+   "note": null
   }
  },
  "people": {
@@ -2153,11 +2165,11 @@
   },
   "R-VERDEROSA-ROCKY": {
    "id": "R-VERDEROSA-ROCKY",
-   "name": "Rocky Verderosa",
+   "name": "Rocco \"Rocky\" Verderosa",
    "sex": "Male",
    "generation": 3,
-   "lifespan": "Deceased",
-   "birth_year": null,
+   "lifespan": "about 1937–Deceased",
+   "birth_year": 1937,
    "death_year": null,
    "cataloged": true,
    "research": true,
@@ -2172,10 +2184,14 @@
     "Verderosa"
    ],
    "birth": {
-    "date": null,
-    "estimated": false,
-    "year": null,
-    "place": null
+    "date": "about 1937",
+    "estimated": true,
+    "year": 1937,
+    "place": {
+     "recorded": "Brooklyn, Kings, New York, United States",
+     "place_id": "brooklyn",
+     "country_then": "United States"
+    }
    },
    "christening": null,
    "death": {
@@ -2188,30 +2204,21 @@
    "living": false,
    "marriages": [
     {
-     "date": null,
+     "date": "1958",
      "estimated": false,
-     "year": null,
-     "place": null,
+     "year": 1958,
+     "place": {
+      "recorded": "Brooklyn, New York City, New York, United States",
+      "place_id": "brooklyn",
+      "country_then": "United States"
+     },
      "spouse_id": "R-VERDEROSA-MARLENE",
      "spouse_name": "Marlene Verderosa",
      "spouse_lifespan": null,
      "in_direct_line": true
     }
    ],
-   "events": [
-    {
-     "date": null,
-     "estimated": false,
-     "year": null,
-     "place": {
-      "recorded": "New York, New York, United States",
-      "place_id": "nyc",
-      "country_then": "United States"
-     },
-     "type": "Residence",
-     "label": null
-    }
-   ],
+   "events": [],
    "facts": [],
    "parents": [],
    "children_in_line": [
@@ -2220,7 +2227,7 @@
    "source_count": null,
    "record_types": [],
    "source_collections": {},
-   "notes": "Known in the family as Rocky. His given name is not recorded here yet.",
+   "notes": "Known in the family as Rocky.",
    "life_sketch": null,
    "other_parent_sets": null
   },
@@ -2256,10 +2263,14 @@
    "living": true,
    "marriages": [
     {
-     "date": null,
+     "date": "1958",
      "estimated": false,
-     "year": null,
-     "place": null,
+     "year": 1958,
+     "place": {
+      "recorded": "Brooklyn, New York City, New York, United States",
+      "place_id": "brooklyn",
+      "country_then": "United States"
+     },
      "spouse_id": "R-VERDEROSA-ROCKY",
      "spouse_name": "Rocky Verderosa",
      "spouse_lifespan": null,
@@ -2481,9 +2492,33 @@
   ],
   "R-VERDEROSA-ROCKY": [
    {
+    "status": "added",
+    "title": "Found in the records: a Brooklyn marriage in 1958",
+    "text": "A New York City marriage licence index entry for 1958 records a Rocco Verderosa marrying in Brooklyn, with a wife whose first name matches Marlene. Rocky is the usual nickname for Rocco. The index gives no ages or parents, so this rests on the name, the city and the year fitting the family’s account.",
+    "sources": [
+     {
+      "title": "Rocco Verderosa, marriage licence index entry, 1958",
+      "publisher": "FamilySearch, New York City Marriage Licenses Index, 1950-1995",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QLS1-9LP2"
+     }
+    ]
+   },
+   {
+    "status": "possible",
+    "title": "Possible parents: Rocco A. Verderosa and Marie G.",
+    "text": "The 1950 census lists a Rocco A. Verderosa, a truck driver of 36 on East 8th Street in Brooklyn, with his wife Marie G. and a son Rocco aged 13, born about 1937 in New York. A son of that age would be about 21 in 1958. The census notes that the elder Rocco’s father was born in Italy, which would put the family’s arrival a further generation back. Nothing yet proves this Brooklyn household is the right one, so they are not added to the tree.",
+    "sources": [
+     {
+      "title": "Rocco A Verderosa household, 1950 census, Brooklyn",
+      "publisher": "FamilySearch, United States Census, 1950",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6XT1-778V"
+     }
+    ]
+   },
+   {
     "status": "family",
-    "title": "Remembered by the family, not yet in any record",
-    "text": "Matthew's father, of New York City. Nothing here comes from a record: FamilySearch has no page for either of them, and the only Verderosa listings found online were people-search sites, which this project does not use. A death notice or a marriage record would confirm the names and add dates. Matthew or Cathleen may know the borough, the parish, or where Rocky worked, which would be enough to find him.",
+    "title": "What the family remembers",
+    "text": "Matthew’s father, known as Rocky, of New York City, married to Marlene. He has died. No death record has been found: the public indexes thin out for recent years.",
     "sources": [
      {
       "title": "Told by the family",
@@ -2496,13 +2531,13 @@
   "R-VERDEROSA-MARLENE": [
    {
     "status": "family",
-    "title": "Remembered by the family, not yet in any record",
-    "text": "Matthew's mother, of New York City. Nothing here comes from a record: FamilySearch has no page for either of them, and the only Verderosa listings found online were people-search sites, which this project does not use. A death notice or a marriage record would confirm the names and add dates. Matthew or Cathleen may know the borough, the parish, or where Rocky worked, which would be enough to find him.",
+    "title": "Remembered by the family, not yet confirmed by a record",
+    "text": "Matthew’s mother, of New York City. She appears in the 1958 marriage licence index as the bride, under her maiden name, which is kept off this page because she is living.",
     "sources": [
      {
-      "title": "Told by the family",
-      "publisher": "Kevin Knudson, December 2026",
-      "url": null
+      "title": "Rocco Verderosa, marriage licence index entry, 1958",
+      "publisher": "FamilySearch, New York City Marriage Licenses Index, 1950-1995",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QLS1-9LP2"
      }
     ]
    }
