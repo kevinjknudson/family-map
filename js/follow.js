@@ -126,7 +126,7 @@
     var im = (p.events || []).filter(function (e) { return e.year && /^(immigration|emigration)/i.test(e.label || e.type); }).map(function (e) { return e.year; });
     if (im.length) {
       var lo = Math.min.apply(null, im), hi = Math.max.apply(null, im);
-      dated.push([lo, lo === hi ? sentence('the tree records ' + his + ' immigration in ' + lo) : sentence('the tree gives more than one year for ' + his + ' immigration, between ' + lo + ' and ' + hi)]);
+      dated.push([lo, lo === hi ? sentence((p.research ? 'a census records ' : 'the tree records ') + his + ' arrival in ' + lo) : sentence('the records give more than one year for ' + his + ' arrival, between ' + lo + ' and ' + hi)]);
     }
     dated.sort(function (a, b) { return a[0] - b[0]; }).forEach(function (x) { t += x[1]; });
     var dp = placeOf(p.death), known = {}, mids = [];
